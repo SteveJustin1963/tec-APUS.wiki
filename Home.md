@@ -9,7 +9,7 @@ Welcome to the 16.3-tecAPUS wiki!
 Title
 TEC-1 Arithmetic Processing Unit AM9511 and Async MC68B50P Serial I/O
 
-Abstract
+## Abstract
 TEC1, PC
 AM9511-A (4Mhz)
 UART, MAX232, DB-9
@@ -20,7 +20,7 @@ Maths code
 Terminal
 
 
-Introduction 
+## Introduction 
 PCB addon for the TEC-1 Arithmetic Processing Unit the AM9511 and 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 Supporting ASM drivers and Forth user code
 
@@ -66,29 +66,29 @@ Run
 Code subs
 
 
-Observe and Question 
+## Observe and Question 
 
-Theory - testable
+## Theory - testable
 
-Prediction
+## Prediction
 
-Method 
+## Method 
 
-Test
+## Test
 
-Report, figures, tables
+## Report, figures, tables
 
 
-Results
+## Results
 
-Discuss objectively, scientific significance 
+## Discuss objectively, scientific significance 
 
-Conclusion 
+## Conclusion 
 
-Acknowledgements
+## Acknowledgements
 
-References
+## References
 http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
 http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/ 
 
-Iterate, new hypotheses or predictions
+## Iterate, new hypotheses or predictions
