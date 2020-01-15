@@ -1,6 +1,6 @@
 Welcome to the 16.3-tecAPUS wiki!
-
-
+![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/am9511%20logo.png)
+![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/mathsymbols.png)
 
 
 
