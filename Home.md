@@ -18,14 +18,12 @@ Floating-point code
 
 ## Introduction 
 
-PCB addon for the TEC-1 with Arithmetic Processing Unit 
-the AM9511 and 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
-Supporting ASM drivers and Forth user code
+PCB addon for the TEC-1 
+with Arithmetic Processing Unit the AM9511 
+and 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 
-
-Now that we have Forth running on the TEC1 
-it has become easier to do engineering and scientific projects. 
-Iterating through long code to perform 
+It become easier to do engineering and scientific projects. 
+Reduce long code iterating through long code to perform 
 floating point transcendental subroutines 
 in both assembler and Forth sap CPU time and RAM. 
 
