@@ -22,13 +22,21 @@ A PCB addon for the TEC-1
 with Arithmetic Processing Unit the AM9511 
 and 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 
+
+
+
+## Observe and Question 
+
+Offloading maths work to another cpu 
+will boost performance 
+,reduce memory 
+and use less code? 
+
 It become easier to do engineering and scientific projects. 
 It will reduce long code iterations to do floating point transcendental subroutines. 
 It will save CPU time and RAM. 
 Using Scientific-Forth libraries can make use of it.
 
-Would offloading maths work to another cpu 
-boost performance and reduce memory with less code? 
 
 Is there a cheap and easy option available from the Z80 era? 
 
@@ -57,9 +65,6 @@ Smoke test
 Code it
 Run
 Code subs
-
-
-## Observe and Question 
 
 ## Theory - testable
 
