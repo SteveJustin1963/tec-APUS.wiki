@@ -13,11 +13,7 @@ TEC-1 Arithmetic Processing Unit AM9511 and Async MC68B50P Serial I/O
 TEC1, PC
 AM9511-A (4Mhz)
 UART, MAX232, DB-9
-Oshonsoft
-Forth code
 Floating-point code
-Maths code
-Terminal
 
 
 ## Introduction 
