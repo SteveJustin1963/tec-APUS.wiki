@@ -18,17 +18,14 @@ Floating-point code
 
 ## Introduction 
 
-PCB addon for the TEC-1 
+A PCB addon for the TEC-1 
 with Arithmetic Processing Unit the AM9511 
 and 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 
 It become easier to do engineering and scientific projects. 
-Reduce long code iterating through long code to perform 
-floating point transcendental subroutines 
-in both assembler and Forth sap CPU time and RAM. 
-
-Also using Scientific-Forth libraries 
-makes heavy use of higher mathematics for scientific and engineering projects. 
+It will reduce long code iterations to do floating point transcendental subroutines. 
+It will save CPU time and RAM. 
+Using Scientific-Forth libraries can make use of it.
 
 Would offloading maths work to another cpu 
 boost performance and reduce memory with less code? 
@@ -88,3 +85,5 @@ http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
 http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/ 
 
 ## Iterate, new hypotheses or predictions
+
+
