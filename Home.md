@@ -21,19 +21,13 @@ Floating-point code
 A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and a 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 
 
-
-
 ## Observe and Question 
-
-Offloading maths work to another cpu 
-will boost performance 
-,reduce memory 
-and use less code? 
-
-It become easier to do engineering and scientific projects. 
-It will reduce long code iterations to do floating point transcendental subroutines. 
-It will save CPU time and RAM. 
-Using Scientific-Forth libraries can make use of it.
+"The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems."
+Will it;
+* be come make forth engineering and scientific coding better, faster? 
+* reduce long code iterations such as floating point and transcendental subroutines?
+* save CPU time and RAM space? 
+* can it integrate with Scientific-Forth libraries?
 
 
 Is there a cheap and easy option available from the Z80 era? 
