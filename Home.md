@@ -30,6 +30,8 @@ Can it;
 * can Scientific-Forth libraries code for the AM9511?
 
 
+## Theory - testable
+
 Is there a cheap and easy option available from the Z80 era? 
 
 Well the “successful and famous Arithmetic Processing Unit the AM9511 from 1977 was. 
@@ -58,7 +60,7 @@ Code it
 Run
 Code subs
 
-## Theory - testable
+
 
 ## Prediction
 
