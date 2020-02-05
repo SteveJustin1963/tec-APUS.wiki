@@ -18,9 +18,7 @@ Floating-point code
 
 ## Introduction 
 
-A PCB addon for the TEC-1 
-with Arithmetic Processing Unit the AM9511 
-and 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
+A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and a 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 
 
 
