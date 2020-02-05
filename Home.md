@@ -17,7 +17,6 @@ Floating-point code
 
 A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and a 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 
-
 ## Observe and Question 
 Firth of Forth needs a UART port to run a serial terminal session. "Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." (https://github.com/jhlagado/firth)
 
@@ -29,19 +28,18 @@ Can it;
 * save CPU time and RAM space? 
 * can Scientific-Forth libraries code for the AM9511?
 
-
 ## Theory - testable
+### Featued
+* A “successful and famous Arithmetic Processing Unit from 1977 was the AM9511. 
+* It has 14 floating point instructions in hardware on a single chip
+* Its a scientific calculator
+* 32 bit double precision math (via 16 bit stack/registers) 
+* supports ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, and PWR.  
+* Speeds 4-MHz on -A version
+* Can interface with any cpu or mcu
+* Designed as a peripheral 
 
-Is there a cheap and easy option available from the Z80 era? 
 
-Well the “successful and famous Arithmetic Processing Unit the AM9511 from 1977 was. 
-It has 14 floating point  instructions in hardware on a single chip.... 
-Its a scientific calculator … 
-32 bit double precision math (via 16 bit stack/registers) supports… 
-ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, and PWR.  
-Speeds run up to 4-MHz on -A version… 
-it can interface with any cpu or mcu… 
-designed as a peripheral 
 so the cpu assigns a task 
 while the AM9511 crunches the maths 
 then returns via an interrupt or dma”. 
