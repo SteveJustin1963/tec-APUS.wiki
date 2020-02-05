@@ -1,13 +1,10 @@
 Welcome to the 16.3-tecAPUS wiki!
 
 ![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/am9511%20logo.png)
-
 ![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/mathsymbols.png)
 
-
-
 ## Title
-TEC-1 Arithmetic Processing Unit AM9511 and Async MC68B50P Serial I/O
+The tecAPUS is a TEC-1 add for Arithmetic Processing and Async IO using the AM9511 and MC68B50P chip set.
 
 ## Abstract
 TEC1, PC,
