@@ -36,25 +36,14 @@ TEC-1 needs a way to make maths faster under Firth of Forth;
 
 
 ## Theory - testable
-### Features
-* A “successful and famous Arithmetic Processing Unit from 1977 was the AM9511. 
-* It has 14 floating point instructions in hardware on a single chip
-* Its a scientific calculator
-* 32 bit double precision math (via 16 bit stack/registers) 
-* supports ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, and PWR.  
-* Speeds 4-MHz on -A version
-* Can interface with any cpu or mcu
-* Designed as a peripheral 
 
-### Operation
-Cpu assigns a task to AM9511, 
-then returns via an interrupt or dma”. 
+* 14 floating point instructions, 32 bit double precision 
+* ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR  
 
-After making the addon APU board, 
-Speed test 
-
-Compare ASM subroutines vs AM9511 
-
+Speed test
+* ASM code
+* Forth code
+* AM9511 calls
 
 ## Prediction
 
