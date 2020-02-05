@@ -4,7 +4,7 @@ Welcome to the 16.3-tecAPUS wiki!
 ![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/mathsymbols.png)
 
 ## Title
-The tecAPUS is a TEC-1 add for Arithmetic Processing and Async IO using the AM9511 and MC68B50P chip set.
+The tecAPUS Arithmetic and UART addon for the TEC-1.
 
 ## Abstract
 TEC1, PC,
