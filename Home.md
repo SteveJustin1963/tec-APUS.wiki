@@ -29,7 +29,7 @@ Can it;
 * can Scientific-Forth libraries code for the AM9511?
 
 ## Theory - testable
-### Featued
+### Features
 * A “successful and famous Arithmetic Processing Unit from 1977 was the AM9511. 
 * It has 14 floating point instructions in hardware on a single chip
 * Its a scientific calculator
@@ -39,12 +39,10 @@ Can it;
 * Can interface with any cpu or mcu
 * Designed as a peripheral 
 
-
-so the cpu assigns a task 
-while the AM9511 crunches the maths 
+### Operation
+Cpu assigns a task to AM9511, 
 then returns via an interrupt or dma”. 
 
-It’s a no boner for the AM9511 to outperform the Z80 running raw subroutines codes. 
 After making the addon APU board, 
 a side by test will show by how much its faster. 
 The best part this chip is it’s still available and cheap. 
