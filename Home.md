@@ -19,7 +19,8 @@ A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and 
 
 
 ## Observe and Question 
-"The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems."
+"The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)
+
 Can it;
 * make forth code for engineering and scientific smaller and faster? 
 * reduce long code iterations eg, floating point and transcendentals?
