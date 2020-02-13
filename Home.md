@@ -38,6 +38,8 @@ Load and boot Firth of Forth
 "Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." 
 https://github.com/jhlagado/firth
 
+Load code https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
+Test code
 
 ## Test
  
