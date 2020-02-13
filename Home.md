@@ -15,6 +15,7 @@ The TEC-1 is slow, underpowered and lacks memory; it needs to be more efficient.
 * Firth of Forth, easy and efficient coding
 * Perform Floating point transcendental code
 * Integrate Scientific-Forth libraries
+https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC
  
 ## Theory - testable
 CPU cycles will reduce, RAM requirements reduced.
