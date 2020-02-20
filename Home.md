@@ -128,8 +128,8 @@ yep its not too hard. it'll mainly be about waiting until the chip is ready befo
 
 
 ## Iterate, new hypotheses or predictions
- 
- 
+other chips to try ?
+
 
 
 
