@@ -53,8 +53,6 @@ Test code
 http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
 http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
 
-# Chat
-https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=286958434
 
 ## Iterate, new hypotheses or predictions
 other chips to try ?
