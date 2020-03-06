@@ -34,7 +34,7 @@ Speed test
 ## Method
 1. desgin cct
 2. breadboard or deadbug
-3. connect tec1
+3. connect tec1, smoke test
 4. john code load, test code, how ?
 5. logic analyser on pins
 
@@ -49,7 +49,7 @@ Speed test
 
 
 
-3. connect to tec-1
+3. connect to tec-1, smoke test
 
 4. test johns code.
 https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
