@@ -36,13 +36,11 @@ Speed test
 2. breadboard or deadbug
 3. connect tec1
 4. john code load
-5. i/p what ?
-6. logic analyser
+5. test code, how ?
+6. logic analyser on pins
 
-Test code
 
 ## Test Journal
-
 1. circuit
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
 * check missing lines, done. not sure about the design. ask 
@@ -62,9 +60,7 @@ https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
 
 
 
-
 ## Report, figures, tables
- 
  
 ## Results
  
