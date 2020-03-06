@@ -36,7 +36,7 @@ breadboard or deadbug cct
 Load code https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
 Test code
 
-## Test
+## Test Journal
  
 ## Report, figures, tables
  
