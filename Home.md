@@ -42,9 +42,12 @@ Speed test
 ## Test Journal
 1. circuit
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
-* check missing lines, done. not sure about the design. ask 
+* check missing lines, done. 
+2. made breadboard cct. done. solder pins into block of 20 above speed pot, solderd across from jumper points over to block of 20. 1=/INT, 
 
-2. breadboard done, next link to tec-1, or thru ribbon
+
+
+
 
 3. connect to tec-1
 
