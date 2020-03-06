@@ -35,9 +35,8 @@ Speed test
 1. desgin cct
 2. breadboard or deadbug
 3. connect tec1
-4. john code load
-5. test code, how ?
-6. logic analyser on pins
+4. john code load, test code, how ?
+5. logic analyser on pins
 
 
 ## Test Journal
@@ -53,12 +52,11 @@ Speed test
 https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
 * main.z80.lst
 * main.z80.hex
-
 * load thru https://github.com/SteveJustin1963/tec-ROM-EM-BG
 * looking at what "intel hex" files are. when compiling firth at asm80.com, it creates .lst, .hex
 (http://www.keil.com/support/docs/1584/). q; do i need to convert to raw hex ?
 
-
+5. logic decode
 
 ## Report, figures, tables
  
