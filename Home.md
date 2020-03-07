@@ -48,7 +48,7 @@ AM9511 features
 1. circuit
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
 * check missing lines, done. 
-2. made breadboard cct. done. solder pins into block of 20 above speed pot, soldered across from jumper points over to block of 20. 1=/INT (white square), which pins is 2? 
+2. made breadboard cct. done. solder pins into block of 20 above speed pot, soldered across from jumper points over to block of 20. 1=/INT (white square), which pins is 2? ( read https://github.com/KiCad/kicad-library/issues/1451) 
 
 3. connect to tec-1, smoke test
 
