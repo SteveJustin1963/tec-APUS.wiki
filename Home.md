@@ -12,14 +12,14 @@ A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and 
 "The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part this chip is it’s still available and cheap”.
 
 ## Observe and Question
-For intensive computation the TEC-1 is slow compare to 2020
-
-https://en.wikipedia.org/wiki/Instructions_per_second
+TEC-1 speed (ref1);
 * Z80, 0.580 MIPS at 4.000 MHz
 * 6502, 0.430 MIPS at 1.000 MHz
 * 6809, 0.420 MIPS at 1.000 MHz
 * 8086, 0.330 MIPS at 5.000 MHz
 * 8051, one instruction per clock cycle, at 50 MHz, 50 Mips
+
+
 
 Z80
 * for maths is underpowered but ok for calculators #r1
@@ -33,7 +33,7 @@ Z80
 * Access and use https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC
  
 ## Theory - testable
-* ASM Z80 Maths r2
+* ASM Z80 Maths (ref3)
 * Forth code easier to code than ASM
 
 
@@ -92,9 +92,11 @@ https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
 ## Acknowledgements
  
 ## References
-r1 https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
+ref1 https://en.wikipedia.org/wiki/Instructions_per_second
 
-r2 https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
+ref2 https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
+
+ref3 https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
 
 http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
 
