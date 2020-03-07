@@ -12,38 +12,28 @@ A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and 
 "The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part this chip is it’s still available and cheap”.
 
 ## Observe and Question
-TEC-1 speed (ref1); Z80, 0.580 MIPS at 4.000 MHz
+CPU speed (ref1); 
+* Z80, 0.580 MIPS at 4.000 MHz
 * 6502, 0.430 MIPS at 1.000 MHz
 * 6809, 0.420 MIPS at 1.000 MHz
 * 8086, 0.330 MIPS at 5.000 MHz
 * 8051, one instruction per clock cycle, at 50 MHz, 50 Mips
 
-
-
-Z80
-* for maths is underpowered but ok for calculators #r1
-
-* lacks memory, max 14k in classic design
-
-; it needs to be more efficient. The additions of the following will improve these issues;
-
-* Firth of Forth, easy and efficient coding
-* Perform Floating point transcendental code
-* Access and use https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC
+Z80 mips correlate to maths ASM code speed, passing maths code to 9511 will speed up effecive mips. Running maths in asm code uses alot of ram. recoding in forth may reduce ram, coding task is easier.
  
 ## Theory - testable
-* ASM Z80 Maths (ref3)
-* Forth code easier to code than ASM
+* Using forth and 9511 will be more efficient and easie coding. 
+* Access Floating point and transcendental calls
+* Easier to use https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC for complex maths
 
-
-* AM9511 code calls
-  * 14 floating point instructions, 32 bit double precision
-  * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
-
+AM9511 features
+* 14 floating point instructions, 32 bit double precision
+* ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
 
  
 ## Prediction
-* CPU cycles will reduce, RAM requirements reduced.
+* Reduced CPU cycles ASM vs Forth + 9511
+* Reduced RAM use
 
  
 ## Method
