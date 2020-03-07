@@ -12,8 +12,7 @@ A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and 
 "The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part this chip is it’s still available and cheap”.
 
 ## Observe and Question
-TEC-1 speed (ref1);
-* Z80, 0.580 MIPS at 4.000 MHz
+TEC-1 speed (ref1); Z80, 0.580 MIPS at 4.000 MHz
 * 6502, 0.430 MIPS at 1.000 MHz
 * 6809, 0.420 MIPS at 1.000 MHz
 * 8086, 0.330 MIPS at 5.000 MHz
