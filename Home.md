@@ -5,22 +5,41 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 ![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/mathsymbols.png)
  
 ## Abstract
-TEC1, PC, AM9511-A (4Mhz), MC68B50P UART, Floating-point code
+APU, UART, 9511, 6850, Floating-point
  
 ## Introduction
 A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and a 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
 "The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part this chip is it’s still available and cheap”.
 
 ## Observe and Question
-The TEC-1 is slow, underpowered and lacks memory; it needs to be more efficient. The additions of the following will improve these issues;
+For intensive computation the TEC-1 is slow compare to 2020
+
+https://en.wikipedia.org/wiki/Instructions_per_second
+* Z80, 0.580 MIPS at 4.000 MHz
+* 6502, 0.430 MIPS at 1.000 MHz
+* 6809, 0.420 MIPS at 1.000 MHz
+* 8086, 0.330 MIPS at 5.000 MHz
+* 8051, one instruction per clock cycle, at 50 MHz, 50 Mips
+
+Z80
+* for maths is underpowered but ok for calculators #r1
+
+* lacks memory, max 14k in classic design
+
+; it needs to be more efficient. The additions of the following will improve these issues;
+
 * Firth of Forth, easy and efficient coding
 * Perform Floating point transcendental code
 * Access and use https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC
  
 ## Theory - testable
-AM9511 code calls
-* 14 floating point instructions, 32 bit double precision
-* ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
+* ASM Z80 Maths r2
+* Forth code easier to code than ASM
+
+
+* AM9511 code calls
+  * 14 floating point instructions, 32 bit double precision
+  * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
 
 
  
@@ -73,8 +92,14 @@ https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
 ## Acknowledgements
  
 ## References
+r1 https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
+
+r2 https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
+
 http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
+
 http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
+
 
 
 ## Iterate, new hypotheses or predictions
