@@ -18,16 +18,15 @@ The TEC-1 is slow, underpowered and lacks memory; it needs to be more efficient.
 * Access and use https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC
  
 ## Theory - testable
-* CPU cycles will reduce, RAM requirements reduced.
+AM9511 code calls
 * 14 floating point instructions, 32 bit double precision
 * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
-* Speed test
-  * ASM code
-  * Forth code
-  * AM9511 calls
+
+
  
 ## Prediction
-* will improve
+* CPU cycles will reduce, RAM requirements reduced.
+
  
 ## Method
 1. desgin cct
@@ -43,10 +42,6 @@ The TEC-1 is slow, underpowered and lacks memory; it needs to be more efficient.
 * check missing lines, done. 
 2. made breadboard cct. done. solder pins into block of 20 above speed pot, solderd across from jumper points over to block of 20. 1=/INT, 
 
-
-
-
-
 3. connect to tec-1, smoke test
 
 4. test johns code.
@@ -60,8 +55,16 @@ https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
 5. logic decode
 
 ## Report, figures, tables
+* Speed test
+  * ASM code
+  * Forth code
+  * 9511 code
  
 ## Results
+* Speed test
+  * ASM code
+  * Forth code
+  * 9511 code
  
 ## Discuss objectively, scientific significance
  
