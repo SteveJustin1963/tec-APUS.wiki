@@ -39,8 +39,8 @@ AM9511 features
 ## Method
 1. design cct
 2. breadboard or dead bug
-3. connect tec1, smoke test
-4. John code load, test code, how ?
+3. connect tec1, smoke test, connect USB-TTL cable (used in https://github.com/SteveJustin1963/tec-BANG) 
+4. John code load, test code, steps ?
 5. logic analyser on pins
 
 
