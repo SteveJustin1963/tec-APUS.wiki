@@ -9,7 +9,7 @@ APU, UART, 9511, 6850, Floating-point
  
 ## Introduction
 A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and a 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
-"The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part this chip is it’s still available and cheap”.
+"The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part of this chip is it’s still available and cheap”.
 
 ## Observe and Question
 CPU speed (ref1); 
@@ -19,7 +19,7 @@ CPU speed (ref1);
 * 8086, 0.330 MIPS at 5.000 MHz
 * 8051, one instruction per clock cycle, at 50 MHz, 50 Mips
 
-Z80 mips correlate to maths ASM code speed, passing maths code to 9511 will speed up effecive mips. Running maths in asm code uses alot of ram. recoding in forth may reduce ram, coding task is easier.
+Z80 mips correlate to maths ASM code speed, passing maths code to 9511 will speed up effective mips. Running maths in asm code uses a lot of ram, coding in forth may reduce ram, coding task is easier.
  
 ## Theory - testable
 * Using forth and 9511 will be more efficient and easie coding. 
@@ -37,10 +37,10 @@ AM9511 features
 
  
 ## Method
-1. desgin cct
-2. breadboard or deadbug
+1. design cct
+2. breadboard or dead bug
 3. connect tec1, smoke test
-4. john code load, test code, how ?
+4. John code load, test code, how ?
 5. logic analyser on pins
 
 
@@ -48,7 +48,7 @@ AM9511 features
 1. circuit
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
 * check missing lines, done. 
-2. made breadboard cct. done. solder pins into block of 20 above speed pot, solderd across from jumper points over to block of 20. 1=/INT, 
+2. made breadboard cct. done. solder pins into block of 20 above speed pot, soldered across from jumper points over to block of 20. 1=/INT, 
 
 3. connect to tec-1, smoke test
 
@@ -103,5 +103,6 @@ https://gist.github.com/jhlagado/1e13592eb960ebf51b1f03d92b513d65?fbclid=IwAR3TM
 
 ## Chat
 https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=286958434
+
 
 
