@@ -59,7 +59,6 @@ AM9511 features
 
 
 ## Test Journal
-## Method
 1. Use GS design, adapt to TEC-1
 * use GS design per Firth readme.md
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
@@ -68,13 +67,13 @@ AM9511 features
 2. Breadboard
 * wire up
   * done
-* connect
- * solder pins into block of 20 above speed pot
- * soldered across from jumper points over to block of 20. 1=/INT (white square), which pins is 2? 
- * read https://github.com/KiCad/kicad-library/issues/1451
- * not booting with power. oops need to increase voltage before regulator above 9v. 
- * found short cct's between pin 1-2, 3-4, etc. have to cut stupid links. board damaged. repairing.  
- * Smoke test, connect tec-APUS to tec-1. lifted tracks repairing 
+* connect, 
+  * solder pins into block of 20 above speed pot
+  * soldered across from jumper points over to block of 20. 1=/INT (white square), which pins is 2? 
+  * read https://github.com/KiCad/kicad-library/issues/1451
+  * not booting with power. oops need to increase voltage before regulator above 9v. 
+  * found short cct's between pin 1-2, 3-4, etc. have to cut stupid links. board damaged. repairing.  
+  * Smoke test, connect tec-APUS to tec-1. lifted tracks repairing 
 * smoke test
 
 3. Serial test
