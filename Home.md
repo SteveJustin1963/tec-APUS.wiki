@@ -38,9 +38,10 @@ AM9511 features
  
 ## Method
 1. Use GS design, adapt to TEC-1
+* draw in easyEDA, share
 2. Breadboard
 * wire up
-* connect
+* connect to tec-1
 * smoke test
 
 3. Serial test
@@ -66,19 +67,13 @@ AM9511 features
 
 2. Breadboard
 * wire up
-  * done
-* connect, 
-  * solder pins into block of 20 above speed pot
-  * soldered across from jumper points over to block of 20. 1=/INT (white square), which pins is 2? 
-  * read https://github.com/KiCad/kicad-library/issues/1451
-  * not booting with power. oops need to increase voltage before regulator above 9v. 
-  * found short cct's between pin 1-2, 3-4, etc. have to cut stupid links. board damaged. repairing.  
-  * Smoke test, connect tec-APUS to tec-1. lifted tracks repairing 
-* smoke test
+done
+* connect to tec-1 
+solder control lines to block of 20 above speed pot, from jumper points over to block of 20. 1=/INT (white square), which pins is 2? read https://github.com/KiCad/kicad-library/issues/1451. not booting with power. oops need to increase voltage before regulator above 9v. found short cct's between pin 1-2, 3-4, etc. have to cut stupid links. board damaged. repairing.  connect tec-APUS to tec-1. lifted tracks repairing 
 
 3. Serial test
 * compile echo-Z80
-  * https://github.com/jhlagado/echo-Z80
+https://github.com/jhlagado/echo-Z80
 
 * transfer over EMU
   * EMU load https://github.com/SteveJustin1963/tec-ROM-EM-BG
