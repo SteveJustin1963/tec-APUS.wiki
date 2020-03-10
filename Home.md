@@ -61,44 +61,28 @@ AM9511 features
 
 ## Test Journal
 1. Use GS design, adapt to TEC-1
-use GS design per Firth readme.md
-https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
-check missing lines, done. 
+* use GS design per Firth readme.md
+* https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
+* check missing lines, done. 
 
 2. Breadboard
-wire up, done.
-connect to tec-1. 
-solder control lines to block of 20 above speed pot, from jumper points over to block of 20. 
+* wire up, done.
+* connect to tec-1. 
+* solder control lines to block of 20 above speed pot, from jumper points over to block of 20. 
 1=/INT (white square), which pins is 2? 
 read https://github.com/KiCad/kicad-library/issues/1451. 
-not booting with power. 
+* not booting with power. 
 oops need to increase voltage before regulator above 9v. 
-found short cct's between pin 1-2, 3-4, etc. 
-cut stupid links. 
-board damaged. 
-repairing.  
-connect tec-APUS to tec-1. 
-lifted tracks 
-repairing 
+* found short cct's between pin 1-2, 3-4, etc. cut stupid links. board damaged. repairing.  
+* connect tec-APUS to tec-1. lifted tracks. repairing 
 
 3. Serial test
-compile echo-Z80
-https://github.com/jhlagado/echo-Z80
-
-transfer over EMU
-EMU load https://github.com/SteveJustin1963/tec-ROM-EM-BG.
-compile firth at asm80.com, creates .lst, .hex.
-the .hex file is a intel hex files, http://www.keil.com/support/docs/1584/ .
-need .bin file. 
-white list the site asm80.com. 
-select Download BIN. 
-main.z80.bin should download to default folder. 
-loop test USB-TTL cable.
-
-
-
-
-
+* compile echo-Z80 https://github.com/jhlagado/echo-Z80
+* transfer over EMU
+  * EMU load https://github.com/SteveJustin1963/tec-ROM-EM-BG.
+  * compile firth at asm80.com, creates .lst, .hex. file is intel hex files, http://www.keil.com/support/docs/1584/ , need .bin file. 
+* white list the site asm80.com. select Download BIN. main.z80.bin downloads. 
+* loop test USB-TTL cable.
 
 
 4. Firth test
@@ -107,15 +91,12 @@ loop test USB-TTL cable.
 * run Firth commands to terminal
 
 5. 9511 test
--compile 9511 code, https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm.
--transfer over EMU
--run test
-
+* compile 9511 code, https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm.
+* transfer over EMU
+* run test
 
 6. logic analyser on pins
 
-
- 
 
 ## Report, figures, tables
 * Speed test
