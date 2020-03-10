@@ -48,11 +48,15 @@ AM9511 features
 1. circuit
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
 * check missing lines, done. 
-2. made breadboard cct. done. solder pins into block of 20 above speed pot, soldered across from jumper points over to block of 20. 1=/INT (white square), which pins is 2? ( read https://github.com/KiCad/kicad-library/issues/1451). not booting with power. oops need to increase voltage before regulator above 9v. found short cct between pin 1-2, 3-4, etc. have to cut stupid links.  
+2. made breadboard cct. done. solder pins into block of 20 above speed pot, soldered across from jumper points over to block of 20. 1=/INT (white square), which pins is 2? ( read https://github.com/KiCad/kicad-library/issues/1451). not booting with power. oops need to increase voltage before regulator above 9v. found short cct between pin 1-2, 3-4, etc. have to cut stupid links. board damaged. repairing.  
 
 3. connect to tec-1, smoke test
 
 4. test johns code.
+new test
+https://github.com/jhlagado/echo-Z80
+
+
 https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
 * main.z80.lst
 * main.z80.hex
