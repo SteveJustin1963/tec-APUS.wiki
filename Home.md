@@ -66,9 +66,8 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b
 check missing lines, done. 
 
 2. Breadboard
-wire up
-done
-connect to tec-1 
+wire up, done.
+connect to tec-1. 
 solder control lines to block of 20 above speed pot, from jumper points over to block of 20. 
 1=/INT (white square), which pins is 2? 
 read https://github.com/KiCad/kicad-library/issues/1451. 
@@ -106,22 +105,17 @@ loop test USB-TTL cable.
 * compile Firth
 * transfer over EMU
 * run Firth commands to terminal
+
 5. 9511 test
-* compile 9511 code
-* transfer over EMU
-* run test
+-compile 9511 code, https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm.
+-transfer over EMU
+-run test
+
+
 6. logic analyser on pins
 
 
-
-xxxxxxxxxxxxx
-
  
-4. 9511 Test 
-* https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm
-
-5. Logic probe
-
 
 ## Report, figures, tables
 * Speed test
