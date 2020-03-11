@@ -80,10 +80,10 @@ AM9511 features
   * BG; "4049 has 2 free, my board, none . solder the 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or Its nothing a BC547 and two resistors couldn't handle."
   * now am worried the clock is too slow for baud rate. ques to JH; hi what baurd rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low.
   * JH; "the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code".
-
+ ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4215.jpg)
   * powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in spkr.
-  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4215.jpg)
-
+  * https://youtu.be/SsekAw4Nzeg
+ 
 
 
 
