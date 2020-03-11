@@ -80,7 +80,8 @@ oops need to increase voltage before regulator above 9v.
 * compile echo-Z80 https://github.com/jhlagado/echo-Z80
 * transfer over EMU
   * EMU load https://github.com/SteveJustin1963/tec-ROM-EM-BG.
-  * compile firth at asm80.com, creates .lst, .hex. file is intel hex files, http://www.keil.com/support/docs/1584/ , need .bin file. white list the site asm80.com. select "Download BIN", then main.z80.bin downloaded to pc. also "Download SNA" and "Download TAP" appear there, SNA looks like https://www.reviversoft.com/file-extensions/sna and TAP looks like tape file format https://www.worldofspectrum.org/formats.html.
+  * compile firth at asm80.com, creates .lst, .hex. file is intel hex files, http://www.keil.com/support/docs/1584/ , need .bin file. white list the site asm80.com. select "Download BIN", then main.z80.bin downloaded to pc. also "Download SNA" and "Download TAP" appear there, SNA looks like https://www.reviversoft.com/file-extensions/sna and TAP looks like tape file format https://www.worldofspectrum.org/formats.html. ok made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin .
+
 * loop test USB-TTL cable.
 
 
