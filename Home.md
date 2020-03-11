@@ -66,11 +66,10 @@ AM9511 features
 * check missing lines, done. 
 
 2. Breadboard
-* wire up, done.
-* connect to tec-1. 
+* wire up, done. connect to tec-1. 
 * solder control lines to block of 20 above speed pot, from jumper points over to block of 20. 
-1=/INT (white square), which pins is 2? 
-read https://github.com/KiCad/kicad-library/issues/1451. 
+  * 1=/INT (white square), which pins is 2? 
+  * read https://github.com/KiCad/kicad-library/issues/1451. 
 * not booting with power. 
 oops need to increase voltage before regulator above 9v. 
 * found short cct's between pin 1-2, 3-4, etc. cut stupid links. board damaged. repairing.  
