@@ -82,7 +82,7 @@ AM9511 features
   * JH; "the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code".
 
   * powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in spkr.
-  
+  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4215.jpg)
 
 
 
