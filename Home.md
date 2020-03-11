@@ -76,7 +76,9 @@ AM9511 features
   * i need to plug EMU into expansion sock and also draw all those pins over to the breadboard, cant do both, need jumper pin rows off top of EMU.
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
-  *  i need to run /IORQ into the 6850 inverted, theres no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. the 6850 takes active high. guessing yes 
+  *  i need to run /IORQ into the 6850 inverted, theres no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. the 6850 takes active high. guessing yes. "4049 has 2 free, my board, none" (BG). now am worried the clock is too slow for baud rate. ques to JH; hi what baurd rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low.
+
+
 
 
 
