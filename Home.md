@@ -76,6 +76,13 @@ AM9511 features
   * i need to plug EMU into expansion sock and also draw all those pins over to the breadboard, cant do both, need jumper pin rows off top of EMU.
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4207.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4208.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4210.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4211.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4212.jpg)
+
+
+
 
 
 3. Serial test
