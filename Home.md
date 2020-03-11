@@ -74,7 +74,7 @@ AM9511 features
   * connect tec-APUS to tec-1. lifted tracks. repairing 
   * 11 march
 
-3. Seri al test
+3. Serial test
 * compiled echo-Z80 https://github.com/jhlagado/echo-Z80   with    SERIALMODE      equ 6850
 * compile creates .lst, .hex. file is intel hex files
   * http://www.keil.com/support/docs/1584/ 
