@@ -72,7 +72,7 @@ AM9511 features
   * read https://github.com/KiCad/kicad-library/issues/1451. 
   * found short cct's between pin 1-2, 3-4, etc. cut stupid links. board damaged. repairing.  
   * connect tec-APUS to tec-1. lifted tracks. repairing 
-  * i need to plug EMU into expansion sock and also draw all those pins over to the breadboard, cant do both, need a splitter. making splitter.
+  * i need to plug EMU into expansion sock and also draw all those pins over to the breadboard, cant do both, need a splitter. making splitter. too hard. make a socket2socket jumper cable and take to breadboard.
 
 3. Serial test
 * compiled echo-Z80 https://github.com/jhlagado/echo-Z80   with    SERIALMODE      equ 6850
