@@ -136,10 +136,7 @@ JH; I'm operating in the dark and so are you, So following the Grant Searle circ
 * jh Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue.
 
 
-
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
+xxxxxxxxx last entry bar xxxxxxxxxxxxxxxxxxxxxx
 
 * run ECHO 
   * loop test from terminal to tec 6850 port via USB-TTL cable.
