@@ -119,8 +119,15 @@ AM9511 features
 
 * load driver and transfer ECHO file..worked..pass
 * placed emu into ram...wrong...needs to go in rom socket
-* BG; eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you need RAM, the eprom emulator only emulates the eprom, if you fit the emulator in the eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating, [with johns code] You'll need to get in touch with him, unless you have my serial board? [i ordered your serial but u said tba] ok, not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good?  
-
+* BG; 
+  * eprom socket is 0000-07FF, 
+  * RAM is 800-0FFF, 
+  * expansion socket is 1000-17FF, 
+* you need RAM, the eprom emulator only emulates the eprom, 
+* if you fit the emulator in the eprom socket, it will place your code from 0000, 
+* when you code in the assembler, you'll usually want to tell it where your code is originating, 
+* [with johns code] You'll need to get in touch with him, unless you have my serial board? not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good?  
+*
 * moving to rom socket, loose power means i have to reload the emu again ..yes
 * BG yeah, it'll default to the mon1b/2 roms internally, that is the monitor running. if you have the reset line soldered to my emulator, and you load a rom to it, it'll restart and load the new rom, ok so whatever you pushed to it, is running, 
 it'll default to the mon1b/2 roms internally 
@@ -142,16 +149,20 @@ It will be extremely simple so you could modify it. [i press reset on the tec-1,
 * JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.
 
 > ROM_SIZE        equ     $800
+
 > RAM_SIZE        equ     $800
 
-I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation is asm.80, the mycomputer.emu file should have the lines
+* I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation is asm.80, the mycomputer.emu file should have the lines
 
 > memory.rom.from 0x0000
+
 > memory.rom.to 0x7ff
+
 > memory.ram.from 0x800
+
 > memory.ram.to 0x1000
 
-This may not solve the problem but it's one source of bugs. ALSO I created another file in the same file. It does one thing: prints "Hello World!" over and over. simple.z80
+* This may not solve the problem but it's one source of bugs. ALSO I created another file in the same file. It does one thing: prints "Hello World!" over and over. simple.z80
   * left: main.z80
   * right: simple.z80
 * btw I changed the name of "simple.z80" to "hello.z80"
