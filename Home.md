@@ -116,10 +116,13 @@ AM9511 features
 
 * transfer over EMU
   * https://github.com/SteveJustin1963/tec-ROM-EM-BG
-  
-
+![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
+  * load driver and transfer ECHO file..worked..pass
+  * check 
 * run ECHO 
   * loop test from terminal to tec 6850 port via USB-TTL cable.
+  * run putty com 10
+
 
 
 4. Firth test
