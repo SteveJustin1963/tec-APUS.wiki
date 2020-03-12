@@ -87,7 +87,9 @@ AM9511 features
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4216.jpg)
   * moved wiring around, tec-1 boots nice, no strange sounds, all smooth, 
   * breadboard wiring finished
-xx
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
+
   * USB-TTL cable (has FT232R or PL2303TA) get from ebay
    * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
   * current limit resistors ignore
