@@ -2,8 +2,8 @@ Welcome to the 16.3-tecAPUS wiki!
 The tecAPUS Arithmetic and UART addon for the TEC-1.
     
 
-![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/am9511%20logo.png)
-![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/mathsymbols.png)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/am9511%20logo.png)
+![](https://github.com/SteveJustin1963/16.3-tecAPUS/blob/master/pics/mathsymbols.png)
  
 ## Abstract
 APU, UART, 9511, 6850, Floating-point
