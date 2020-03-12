@@ -121,10 +121,22 @@ AM9511 features
   * placed emu into ram...wrong...needs to go in rom socket
   * "eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you need RAM, the eprom emulator only emulates the eprom, if you fit the emulator in the eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating, [using johns code], Oh you're trying that code?
 You'll need to get in touch with him, unless you have my serial board? [i made grant searl cct per JH info, i ordered a serial but u said tba] ok, not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good? " (BG) 
+* moving to rom socket, loose power means i have to reload the emu again ? yes
+* yeah, it'll default to the mon1b/2 roms internally, that is the monitor running .if you have the reset line soldered to my emulator, and you load a rom to it, it'll restart and load the new rom, ok so whatever you pushed to it, is running, 
+it'll default to the mon1b/2 roms internally BG
+* reboot, load echo, ...good
+* putty, shows nothing, ask JH
+* sj, emu code loaded, 6850 all wired in, putty running 9600, nothing echo back, i press a key down there is soft clicking in spk and leds faintly flash.
+It should print out "Echo 2020" at the start.
+* ill swap tx and rx over. 
+JH; I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.
+* whats baud rate?
+* JH I don't know. Nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?
+* sj yep, usb to ttl cable driver loads as com11, chnages but its ok, loop test wrked. no R, straint onto tx tx of 6850, ben emu loaded, async need baud hard set, autoboarding is fancy code
+* jh Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue.
 
- 
 
-* moving it over
+
 
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
