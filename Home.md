@@ -13,12 +13,14 @@ A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and 
 "The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part of this chip is it’s still available and cheap”.
 
 ## Observe and Question
-CPU speed (ref1); 
+Not only do we need a serial port to talk to tecFORTH aka Johns Firth of Forth, assuming thats the easy part (never is), we want to also speed up math functions in forth as we loose some speed running Forth. Did I mentional all the code becomes very small and efficient. 
+
+## comparisons of CPU speed (ref1); 
 * Z80, 0.580 MIPS at 4.000 MHz
-* 6502, 0.430 MIPS at 1.000 MHz
-* 6809, 0.420 MIPS at 1.000 MHz
-* 8086, 0.330 MIPS at 5.000 MHz
-* 8051, one instruction per clock cycle, at 50 MHz, 50 Mips
+* 6502, 0.430 MIPS at 1.000 MHz, hey of this was 4 times fast then better than Z80, well no, Z80 has a better instruction set, maybe
+* 6809, 0.420 MIPS at 1.000 MHz, better instruction set for sure, well look at this in https://github.com/SteveJustin1963/tec-6809
+* 8086, 0.330 MIPS at 5.000 MHz, forget it
+* 8051, one instruction per clock cycle, at 50 MHz, 50 Mips, impressive but ...
 
 Z80 mips correlate to maths ASM code speed, passing maths code to 9511 will speed up effective mips. Running maths in asm code uses a lot of ram, coding in forth may reduce ram, coding task is easier.
  
