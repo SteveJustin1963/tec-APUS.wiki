@@ -13,7 +13,7 @@ A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and 
 "The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part of this chip is it’s still available and cheap”.
 
 ## Observe and Question
-Not only do we need a serial port to talk to tecFORTH aka Johns Firth of Forth, assuming thats the easy part (never is), we want to also speed up math functions in forth as we loose some speed running Forth. Did I mentional all the code becomes very small and efficient. 
+Not only do we need a serial port to talk to tecFORTH aka Johns Firth of Forth, assuming that's the easy part (never is), we want to also speed up math functions in forth as we lose some speed running Forth. Did I mention all the code becomes very small and efficient. 
 
 ## comparisons of CPU speed (ref1); 
 * Z80, 0.580 MIPS at 4.000 MHz
@@ -22,11 +22,10 @@ Not only do we need a serial port to talk to tecFORTH aka Johns Firth of Forth, 
 * 8086, 0.330 MIPS at 5.000 MHz, forget it
 * 8051, one instruction per clock cycle, at 50 MHz, 50 Mips, impressive but ...
 
-Z80 mips correlate to maths ASM code speed, passing maths code to 9511 will speed up effective mips. Running maths in asm code uses a lot of ram, coding in forth may reduce ram, coding task is easier.
- 
+
 ## Theory - testable
-* Using forth and 9511 will be more efficient and easie coding. 
-* Access Floating point and transcendental calls
+* Z80 mips correlate to maths ASM code speed, passing maths code to 9511 will speed up effective mips. Running maths in asm code uses a lot of ram, coding in forth WILL reduce ram a lot and make coding easier!
+* Access Floating point and transcendental calls, changes and simplifies algorithms
 * Easier to use https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC for complex maths
 
 AM9511 features
@@ -70,22 +69,22 @@ AM9511 features
 
 2. Breadboard
 * wire up, connect to tec-1. 
-  * solder control lines to block of 20 above speed pot, from jumper points over to block of 20. 
+  * solder control lines to block of 20 above the speed pot, from jumper points over to block of 20. 
   * 1=/INT (white square), which pins is 2? 
   * read https://github.com/KiCad/kicad-library/issues/1451. 
   * found short cct's between pin 1-2, 3-4, etc. cut stupid links. board damaged. repairing.  
   * connect tec-APUS to tec-1. lifted tracks. repairing 
-  * i need to plug EMU into expansion sock and also draw all those pins over to the breadboard, cant do both, need jumper pin rows off top of EMU.
+  * i need to plug EMU into the expansion sock and also draw all those pins over to the breadboard, can't do both, need jumper pin rows off top of EMU.
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
-*  i need to run /IORQ into the 6850 inverted, theres no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. the 6850 takes active high. guessing yes. 
+*  I need to run /IORQ into the 6850 inverted, there's no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. The 6850 takes active high. guessing yes. 
 * BG; "4049 has 2 free, my board, none . solder the 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or Its nothing a BC547 and two resistors couldn't handle."
-* now am worried the clock is too slow for baud rate. ques to JH; hi what baurd rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low.
+* now I am worried the clock is too slow for baud rate. ques to JH; hi what baud rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low.
 * JH; "the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code".
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4215.jpg)
-* powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in spkr.
+* powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in speaker.
 * https://youtu.be/SsekAw4Nzeg
-* here a problem, the breadboard rails dont run the length. made in china!
+* here a problem, the breadboard rails don't run the length. made in china!
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4216.jpg)
 
 * moved wiring around, tec-1 boots nice, no strange sounds, all smooth, 
@@ -113,7 +112,7 @@ AM9511 features
 * select "Download BIN", then main.z80.bin downloaded to pc. 
 * also "Download SNA" and "Download TAP" appear there, 
 * SNA looks like https://www.reviversoft.com/file-extensions/sna 
-* TAP looks like tape file format https://www.worldofspectrum.org/formats.html. 
+* TAP looks like a tape file format https://www.worldofspectrum.org/formats.html. 
 * made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin..pass
 * transfer over EMU
 * https://github.com/SteveJustin1963/tec-ROM-EM-BG
@@ -128,7 +127,7 @@ AM9511 features
 * you need RAM, the eprom emulator only emulates the eprom, 
 * if you fit the emulator in the eprom socket, it will place your code from 0000, 
 * when you code in the assembler, you'll usually want to tell it where your code is originating, 
-* [with johns code] You'll need to get in touch with him, unless you have my serial board? not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good?  
+* [with john's code] You'll need to get in touch with him, unless you have my serial board? not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good?  
 *
 * moving to rom socket, loose power means i have to reload the emu again ..yes
 * BG yeah, it'll default to the mon1b/2 roms internally, that is the monitor running. if you have the reset line soldered to my emulator, and you load a rom to it, it'll restart and load the new rom, ok so whatever you pushed to it, is running, 
@@ -139,16 +138,16 @@ it'll default to the mon1b/2 roms internally
 * JH It should print out "Echo 2020" at the start.
 * run ECHO, load..yes
 * check USB-TTL cable to 6850 port tx rx ..yes
-* putty com 11, nothing echo, hold key down, soft pipping on speaker and all leds soft flashing 
+* putty com 11, nothing echo, hold key down, soft piping on speaker and all leds soft flashing 
 * JH I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.
-* whats the baud rate?
+* what's the baud rate?
 * JH I don't know. Nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?
-* yep, usb to ttl cable driver loads as com11, changes but its ok, loop test enfof cable on itself worked. no Resistors in the line, straint onto tx tx of 6850, BG emu loaded ok, maybe async needs baud hard set, autoboarding is fancy code
+* yep, usb to ttl cable driver loads as com11, changes but it's ok, loop test end of cable on itself worked. no Resistors in the line, straint onto tx tx of 6850, BG emu loaded ok, maybe async needs baud hard set, autoboarding is fancy code
 * JH Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue. 
-* JH So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope. [yes both] You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong too many variables. And I guess the 6850 is good.
+* JH So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope. [yes both] You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good.
 I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. 
-It will be extremely simple so you could modify it. [i press reset on the tec-1, noting ? hung code ?] It should do nothing. It doesn't have a monitor. [ok] We can add code to display stuff but the idea is to be really simple.
-* JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.
+It will be extremely simple so you could modify it. [I press reset on the tec-1, nothing ? hung code ?] It should do nothing. It doesn't have a monitor. [ok] We can add code to display stuff but the idea is to be really simple.
+* JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.
 
 > ROM_SIZE        equ     $800
 
@@ -227,6 +226,7 @@ https://gist.github.com/jhlagado/1e13592eb960ebf51b1f03d92b513d65?fbclid=IwAR3TM
 
 ## Chat
 https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=286958434
+
 
 
 
