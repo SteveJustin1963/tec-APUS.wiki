@@ -105,58 +105,72 @@ AM9511 features
 3. Serial test
 * compiled echo-Z80 https://github.com/jhlagado/echo-Z80   with    SERIALMODE      equ 6850
 * compile creates .lst, .hex. file is intel hex files
-  * http://www.keil.com/support/docs/1584/ 
-  * need .bin file. 
-  * white list the site asm80.com
-  * select "Download BIN", then main.z80.bin downloaded to pc. 
-  * also "Download SNA" and "Download TAP" appear there, 
-  * SNA looks like https://www.reviversoft.com/file-extensions/sna 
-  * TAP looks like tape file format https://www.worldofspectrum.org/formats.html. 
+* http://www.keil.com/support/docs/1584/ 
+* need .bin file. 
+* white list the site asm80.com
+* select "Download BIN", then main.z80.bin downloaded to pc. 
+* also "Download SNA" and "Download TAP" appear there, 
+* SNA looks like https://www.reviversoft.com/file-extensions/sna 
+* TAP looks like tape file format https://www.worldofspectrum.org/formats.html. 
 * made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin..pass
-
 * transfer over EMU
-  * https://github.com/SteveJustin1963/tec-ROM-EM-BG
+* https://github.com/SteveJustin1963/tec-ROM-EM-BG
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
-  * load driver and transfer ECHO file..worked..pass
-  * placed emu into ram...wrong...needs to go in rom socket
-  * "eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you need RAM, the eprom emulator only emulates the eprom, if you fit the emulator in the eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating, [using johns code], Oh you're trying that code?
-You'll need to get in touch with him, unless you have my serial board? [i made grant searl cct per JH info, i ordered a serial but u said tba] ok, not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good? " (BG) 
-* moving to rom socket, loose power means i have to reload the emu again ? yes
-* yeah, it'll default to the mon1b/2 roms internally, that is the monitor running .if you have the reset line soldered to my emulator, and you load a rom to it, it'll restart and load the new rom, ok so whatever you pushed to it, is running, 
-it'll default to the mon1b/2 roms internally BG
+
+* load driver and transfer ECHO file..worked..pass
+* placed emu into ram...wrong...needs to go in rom socket
+* BG; eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you need RAM, the eprom emulator only emulates the eprom, if you fit the emulator in the eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating, [with johns code] You'll need to get in touch with him, unless you have my serial board? [i ordered your serial but u said tba] ok, not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good?  
+
+* moving to rom socket, loose power means i have to reload the emu again ..yes
+* BG yeah, it'll default to the mon1b/2 roms internally, that is the monitor running. if you have the reset line soldered to my emulator, and you load a rom to it, it'll restart and load the new rom, ok so whatever you pushed to it, is running, 
+it'll default to the mon1b/2 roms internally 
 * reboot, load echo, ...good
-* putty, shows nothing, ask JH
-* sj, emu code loaded, 6850 all wired in, putty running 9600, nothing echo back, i press a key down there is soft clicking in spk and leds faintly flash.
-It should print out "Echo 2020" at the start.
-* ill swap tx and rx over. 
-JH; I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.
-* whats baud rate?
+* putty, shows nothing, 
+* ask JH, emu code loaded, 6850 all wired in, putty running 9600, nothing echo back, i press a key down there is soft clicking in spk and leds faintly flash.
+* JH It should print out "Echo 2020" at the start.
+* run ECHO, load..yes
+* check USB-TTL cable to 6850 port tx rx ..yes
+* putty com 11, nothing echo, hold key down, soft pipping on speaker and all leds soft flashing 
+* JH I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.
+* whats the baud rate?
 * JH I don't know. Nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?
-* sj yep, usb to ttl cable driver loads as com11, chnages but its ok, loop test wrked. no R, straint onto tx tx of 6850, ben emu loaded, async need baud hard set, autoboarding is fancy code
-* jh Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue.
+* yep, usb to ttl cable driver loads as com11, changes but its ok, loop test enfof cable on itself worked. no Resistors in the line, straint onto tx tx of 6850, BG emu loaded ok, maybe async needs baud hard set, autoboarding is fancy code
+* JH Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue. 
+* JH So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope. [yes both] You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong too many variables. And I guess the 6850 is good.
+I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. 
+It will be extremely simple so you could modify it. [i press reset on the tec-1, noting ? hung code ?] It should do nothing. It doesn't have a monitor. [ok] We can add code to display stuff but the idea is to be really simple.
+* JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.
 
+> ROM_SIZE        equ     $800
+> RAM_SIZE        equ     $800
 
-* run ECHO 
-  * loop test from terminal to tec 6850 port via USB-TTL cable.
-  * run putty com 11, nothing echo
+I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation is asm.80, the mycomputer.emu file should have the lines
 
+> memory.rom.from 0x0000
+> memory.rom.to 0x7ff
+> memory.ram.from 0x800
+> memory.ram.to 0x1000
 
-xxxxxxxxx last entry bar xxxxxxxxxxxxxxxxxxxxxx
+This may not solve the problem but it's one source of bugs. ALSO I created another file in the same file. It does one thing: prints "Hello World!" over and over. simple.z80
+  * left: main.z80
+  * right: simple.z80
+* btw I changed the name of "simple.z80" to "hello.z80"
 
- v
+xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 
 
 4. Firth test
-* compile Firth
+* compile Firth, back .bin
 * transfer over EMU
-* run Firth commands to terminal
+* run Firth commands in terminal
 
 5. 9511 test
-* compile 9511 code, https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm.
+* compile test 9511 code, make .bin  
+  * https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm.
 * transfer over EMU
-* run test
+* run tests
 
-6. logic analyser on pins
+ 
 
 
 ## Report, figures, tables
