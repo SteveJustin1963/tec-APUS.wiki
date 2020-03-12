@@ -85,7 +85,7 @@ AM9511 features
   * https://youtu.be/SsekAw4Nzeg
   * here a problem, the breadboard rails dont run the length. made in china!
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4216.jpg)
-
+  * moved wiring around, tec-1 boots nice, no strange sounds, all smooth
 
 
 3. Serial test
