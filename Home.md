@@ -118,7 +118,9 @@ AM9511 features
   * https://github.com/SteveJustin1963/tec-ROM-EM-BG
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
   * load driver and transfer ECHO file..worked..pass
-  * check 
+  * placed emu into ram...wrong...needs to go in rom socket
+  * "eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF" (BG)
+  * moving it over
 * run ECHO 
   * loop test from terminal to tec 6850 port via USB-TTL cable.
   * run putty com 10
