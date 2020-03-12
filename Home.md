@@ -76,32 +76,30 @@ AM9511 features
   * i need to plug EMU into expansion sock and also draw all those pins over to the breadboard, cant do both, need jumper pin rows off top of EMU.
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
-  *  i need to run /IORQ into the 6850 inverted, theres no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. the 6850 takes active high. guessing yes. 
-  * BG; "4049 has 2 free, my board, none . solder the 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or Its nothing a BC547 and two resistors couldn't handle."
-  * now am worried the clock is too slow for baud rate. ques to JH; hi what baurd rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low.
-  * JH; "the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code".
+*  i need to run /IORQ into the 6850 inverted, theres no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. the 6850 takes active high. guessing yes. 
+* BG; "4049 has 2 free, my board, none . solder the 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or Its nothing a BC547 and two resistors couldn't handle."
+* now am worried the clock is too slow for baud rate. ques to JH; hi what baurd rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low.
+* JH; "the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code".
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4215.jpg)
-  * powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in spkr.
-  * https://youtu.be/SsekAw4Nzeg
-  * here a problem, the breadboard rails dont run the length. made in china!
+* powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in spkr.
+* https://youtu.be/SsekAw4Nzeg
+* here a problem, the breadboard rails dont run the length. made in china!
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4216.jpg)
-  * moved wiring around, tec-1 boots nice, no strange sounds, all smooth, 
-  * breadboard wiring finished
+
+* moved wiring around, tec-1 boots nice, no strange sounds, all smooth, 
+* breadboard wiring finished
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
-  * USB-TTL cable (has FT232R or PL2303TA) get from ebay
-   * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
+* USB-TTL cable (has FT232R or PL2303TA) from ebay
+  * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
   * current limit resistors ignore
-  * PnP loads drivers, verify; 
-    * message com10 loaded
-    * or see device manager or >cmd >mode 
-    * Loopback test, load putty, link TX-RX (white green) cable, typing ..echo to screen..pass !
+  * PnP loads drivers, verify.. pass
+  * message COM10 loaded..pass
+  * or see device manager or >cmd >mode ..pass
+  * Loopback test, load putty, link TX-RX (white green) cable, typing ..echo to screen..pass !
   * connect cable TX, RX,5v,gnd on 6850. powered up, oops powered up from USB. disconnect usb.
-
-
-TEC-1 and GND,run TTY or PUTTY etc, link com port or USB-TTL-cable to free io line on TEC-1,  
- 
 
 
 3. Serial test
@@ -112,15 +110,16 @@ TEC-1 and GND,run TTY or PUTTY etc, link com port or USB-TTL-cable to free io li
   * white list the site asm80.com
   * select "Download BIN", then main.z80.bin downloaded to pc. 
   * also "Download SNA" and "Download TAP" appear there, 
-    * SNA looks like https://www.reviversoft.com/file-extensions/sna 
-    * TAP looks like tape file format https://www.worldofspectrum.org/formats.html. 
-* made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin
-* 
+  * SNA looks like https://www.reviversoft.com/file-extensions/sna 
+  * TAP looks like tape file format https://www.worldofspectrum.org/formats.html. 
+* made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin..pass
+
 * transfer over EMU
-  * https://github.com/SteveJustin1963/tec-ROM-EM-BG.
+  * https://github.com/SteveJustin1963/tec-ROM-EM-BG
   
 
-* loop test USB-TTL cable.
+* run ECHO 
+  * loop test from terminal to tec 6850 port via USB-TTL cable.
 
 
 4. Firth test
