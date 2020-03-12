@@ -83,7 +83,8 @@ AM9511 features
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4215.jpg)
   * powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in spkr.
   * https://youtu.be/SsekAw4Nzeg
- 
+  * here a problem, the breadboard rails dont run the length. made in china!
+ ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4216.jpg)
 
 
 
