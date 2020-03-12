@@ -96,7 +96,7 @@ AM9511 features
   * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
   * current limit resistors ignore
   * PnP loads drivers, verify.. pass
-  * message COM10 loaded..pass
+  * message COM10 appears..good
   * or see device manager or >cmd >mode ..pass
   * Loopback test, load putty, link TX-RX (white green) cable, typing ..echo to screen..pass !
   * connect cable TX, RX,5v,gnd on 6850. powered up, oops powered up from USB. disconnect usb.
