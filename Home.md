@@ -85,7 +85,20 @@ AM9511 features
   * https://youtu.be/SsekAw4Nzeg
   * here a problem, the breadboard rails dont run the length. made in china!
  ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4216.jpg)
-  * moved wiring around, tec-1 boots nice, no strange sounds, all smooth
+  * moved wiring around, tec-1 boots nice, no strange sounds, all smooth, 
+  * breadboard wiring finished
+  * USB-TTL cable (has FT232R or PL2303TA) get from ebay
+   * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
+  * current limit resistors ignore
+  * PnP loads drivers, verify; 
+    * message com10 loaded
+    * or see device manager or >cmd >mode 
+    * Loopback test, load putty, link TX-RX (white green) cable, typing ..echo to screen..pass !
+  * connect cable TX, RX,5v,gnd on 6850. powered up, oops powered up from USB. disconnect usb.
+
+
+TEC-1 and GND,run TTY or PUTTY etc, link com port or USB-TTL-cable to free io line on TEC-1,  
+ 
 
 
 3. Serial test
