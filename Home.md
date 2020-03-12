@@ -17,7 +17,7 @@ Not only do we need a serial port to talk to tecFORTH aka Johns Firth of Forth, 
 
 ## comparisons of CPU speed (ref1); 
 * Z80, 0.580 MIPS at 4.000 MHz
-* 6502, 0.430 MIPS at 1.000 MHz, hey of this was 4 times fast then better than Z80, well no, Z80 has a better instruction set, maybe
+* 6502, 0.430 MIPS at 1.000 MHz, if this was 4 times fast, then is it better than the Z80? well no, Z80 has a better instruction set, maybe..
 * 6809, 0.420 MIPS at 1.000 MHz, better instruction set for sure, well look at this in https://github.com/SteveJustin1963/tec-6809
 * 8086, 0.330 MIPS at 5.000 MHz, forget it
 * 8051, one instruction per clock cycle, at 50 MHz, 50 Mips, impressive but ...
