@@ -119,8 +119,16 @@ AM9511 features
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
   * load driver and transfer ECHO file..worked..pass
   * placed emu into ram...wrong...needs to go in rom socket
-  * "eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF" (BG)
-  * moving it over
+  * "eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you need RAM, the eprom emulator only emulates the eprom, if you fit the emulator in the eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating, [using johns code], Oh you're trying that code?
+You'll need to get in touch with him, unless you have my serial board? [i made grant searl cct per JH info, i ordered a serial but u said tba] ok, not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good? " (BG) 
+
+ 
+
+* moving it over
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
 * run ECHO 
   * loop test from terminal to tec 6850 port via USB-TTL cable.
   * run putty com 10
