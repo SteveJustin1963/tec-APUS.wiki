@@ -168,6 +168,10 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
   * right: simple.z80
 * btw I changed the name of "simple.z80" to "hello.z80"
 
+## reflect on last steps
+* is the breadboard reliable? it has loose connections, inserting wires disturbes previous connecitons, pin ends if different splay clamp to different width, causeing thinner pins to intermitant
+* making veroboard version
+
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 
