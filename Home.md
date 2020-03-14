@@ -147,13 +147,13 @@ it'll default to the mon1b/2 roms internally
 * JH So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope. [yes both] You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good.
 I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. 
 It will be extremely simple so you could modify it. [I press reset on the tec-1, nothing ? hung code ?] It should do nothing. It doesn't have a monitor. [ok] We can add code to display stuff but the idea is to be really simple.
-* JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e. ...[31420.1]
+* JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
 
 > ROM_SIZE        equ     $800
 
 > RAM_SIZE        equ     $800
 
-* I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file should have the lines.....[31420.2]
+* I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file should have the lines 
 
 > memory.rom.from 0x0000
 
@@ -216,7 +216,7 @@ C:\Users\steve>
 * pull all out, replace emu with standard rom, and standard power, 12v...pass
 * pull rom, put emu back with no connections, no usb, and standard power, 12v...pass..boots 0800
 * pull emu out, sit on bench and connect usb to pc, see if driver loads...nope.. not sure this is right.. ignore
-* put emu back with usb... "usb not recognised"..fail..dont trust anymore..BG to test..send back ?.........[3141131]
+* put emu back with usb... "usb not recognised"..fail..dont trust anymore..BG to test..send back ? ..................
 * pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else
 * buzz out usb sock...pass, power up 12v, now works. wtf.
 * ic sockets and push in wires fall out, rewire breadboard, at least its spring clamps pin tips in
