@@ -212,8 +212,8 @@ C:\Users\steve>
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/314953.png)
 
 * remove hub, same problem, put back in
-* power emu, now dead, soft clock and no rom load, leds all off
-* pull all out, replace emu with standard rom, and standard pwoer, 12v...fail
+* power up emu, no boot, soft click in speaker, blue light flashthen off on emu, no rom load, all leds off
+* pull all out, replace emu with standard rom, and standard power, 12v...still fail
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
