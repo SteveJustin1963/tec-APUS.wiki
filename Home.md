@@ -213,9 +213,7 @@ C:\Users\steve>
 
 * remove hub, same problem, put back in
 * power emu, now dead, soft clock and no rom load, leds all off
-
-
-
+* pull all out, replace emu with standard rom, and standard pwoer, 12v...fail
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
