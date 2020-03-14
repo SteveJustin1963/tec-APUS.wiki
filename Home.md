@@ -179,7 +179,10 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 * says; "throughput that is lower than the throughput of the UART (baud rate, parity, and stop bits) setting or the risk of potential data loss or module reset is accepted by the developer, then the CTS input line can be pulled to 0v/Gnd [GS design] and RTS output line allowed to float ".. ok leave float
 * retest same code, same result
 
-![](
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/143650.png)
+* review code parameters
+
+
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 
