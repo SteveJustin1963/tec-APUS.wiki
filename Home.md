@@ -205,7 +205,11 @@ C:\Users\steve>
 * ok trying
 * BG Oh dual power?, Power the emu first
 * power only coming into emu
-* need USB trace
+* use USB trace tool [not wireshark lol],  try https://freeusbanalyzer.com/ , [or  http://www.sysnucleus.com/]
+* disconnect usb hub and put emu direct to pc usb, it work!! wtf. put hub back in, and it sill works. omg. flaky.
+* skip usb trace
+* trying hello.z80 again
+* 
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
