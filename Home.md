@@ -187,6 +187,43 @@ lo.z80.bin"
 USB Hardware not found
 
 C:\Users\steve>
+* Ask BG; 
+* i dont know why driver for emu wont load, i reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43)
+* BG What windows version?
+* 7 64 bit, worked yeserday and this morning
+* BG What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware? 
+* is that the driver for emu?
+* BG The firmware file I uploaded. If you didn't download it then that's not the issue
+* nope, i didnt, emu boots 0900 and 0800
+* BG Same USB port? Usb2.0?
+* yes
+* BG And the cable is fine / USB socket not torn off?
+* still sitting on bench, no mechanical stress
+* BG Perhaps unplug it from the pcb? Very unusual. The CPU is running so it must be the USB port or cable
+* ill unistall and redoit, it just cant see hw. i noticed at some stage it would not reboot, i had to cycle the pc psu
+* BG If it's not in device manager, the software won't talk to it. Try in another PC? You could also probe resistance from the USB cable to the maple board
+* ok trying
+
+
+
+Oh dual power?
+
+
+Power the emu first
+
+
+power only coming into emu
+
+
+
+Ok
+
+
+will see with wireshark
+
+
+Chat Conversation End
+Type a message...
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
