@@ -218,7 +218,8 @@ C:\Users\steve>
 * pull emu out, sit on bench and connect usb to pc, see if driver loads...nope.. not sure this is right.. ignore
 * put emu back with usb... "usb not recognised"..fail
 * pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else
-* buss out usb sock...pass, power up 12v, now works. wtf.
+* buzz out usb sock...pass, power up 12v, now works. wtf.
+* ic sockets and push in wires fall out, rewire breadboard,at least it spring clamps pin tips
 
 
 
