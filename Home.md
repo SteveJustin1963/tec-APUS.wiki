@@ -181,7 +181,12 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/143650.png)
 * trying hello.z80
+* C:\Users\steve>"C:\Users\steve\Documents\Talking Electronics\tec-EMU-BG\rar-file
+s\z80upload.exe" "C:\Users\steve\Documents\Talking Electronics\tec-APUS\echo\hel
+lo.z80.bin"
+USB Hardware not found
 
+C:\Users\steve>
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
