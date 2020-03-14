@@ -208,10 +208,13 @@ C:\Users\steve>
 * use USB trace tool [not wireshark lol],  try https://freeusbanalyzer.com/ , [or  http://www.sysnucleus.com/]
 * disconnect usb hub and put emu direct to pc usb, it work!! wtf. put hub back in, and it sill works. omg. flaky.
 * skip usb trace
-* trying hello.z80 again
-
+* trying hello.z80 again...fail
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/314953.png)
-* remove hub
+
+* remove hub, same problem, put back in
+* power emu, now dead, soft clock and no rom load, leds all off
+
+
 
 
 
