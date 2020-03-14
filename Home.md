@@ -214,6 +214,7 @@ C:\Users\steve>
 * remove hub, same problem, put back in
 * power up emu, no boot, soft click in speaker, blue light flashthen off on emu, no rom load, all leds off
 * pull all out, replace emu with standard rom, and standard power, 12v...pass
+* pull rom, put emu back with no connections...pass
 
 
 
