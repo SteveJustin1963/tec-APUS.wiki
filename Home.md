@@ -180,8 +180,15 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 * retest same code, same result
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/143650.png)
-* review code parameters
+* trying;
 
+memory.rom.from 0x0000
+
+memory.rom.to 0x7ff
+
+memory.ram.from 0x800
+
+memory.ram.to 0x1000
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
