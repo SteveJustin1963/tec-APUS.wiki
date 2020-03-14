@@ -209,7 +209,10 @@ C:\Users\steve>
 * disconnect usb hub and put emu direct to pc usb, it work!! wtf. put hub back in, and it sill works. omg. flaky.
 * skip usb trace
 * trying hello.z80 again
-* 
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/314953.png)
+* remove hub
+
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
