@@ -180,7 +180,8 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 * retest same code, same result
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/143650.png)
-* trying  
+* trying hello.z80
+
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
