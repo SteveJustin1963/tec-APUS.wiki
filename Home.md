@@ -64,7 +64,7 @@ AM9511 features
 ## Test Journal
 1. Use GS design, adapt to TEC-1
 * use GS design per Firth readme.md
-* https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd|931a6b1ace9941d0b3c049926cddb5ca
+* https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 * check missing lines, done. 
 
 2. Breadboard
@@ -171,7 +171,8 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 ## reflect on last steps
 * is the breadboard reliable? it has loose connections, inserting wires disturbes previous connecitons, pin ends if different splay clamp to different width, causeing thinner pins to intermitant
 * making veroboard version
-
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4229.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4230.jpg)
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 
