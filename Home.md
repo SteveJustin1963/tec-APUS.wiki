@@ -81,7 +81,7 @@ AM9511 features
 * BG; "4049 has 2 free, my board, none . solder the 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or Its nothing a BC547 and two resistors couldn't handle."
 * now I am worried the clock is too slow for baud rate. ques to JH; hi what baud rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low.
 * JH; "the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code".
- ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4215.jpg)
+  
 * powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in speaker.
 * https://youtu.be/SsekAw4Nzeg
 * here a problem, the breadboard rails don't run the length. made in china!
@@ -172,9 +172,8 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 * is the breadboard reliable? it has loose connections, inserting wires disturbes previous connecitons, pin ends if different splay clamp to different width, causeing thinner pins to intermitant
 * making veroboard version
 
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4229.jpg)
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4230.jpg)
-
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4231.jpg)
+ 
 * change to 4049 16pin, not 7404 14 pin, cct updated
 * GS design CTS is GND, am no using max232 as direct usb-ttl cable, RTS is floating. need to pull. read http://www.summitdata.com/blog/uart-flow-control-rtscts-necessary-proper-operation-wireless-modules/
   * says; "throughput that is lower than the throughput of the UART (baud rate, parity, and stop bits) setting or the risk of potential data loss or module reset is accepted by the developer, then the CTS input line can be pulled to 0v/Gnd and RTS output line allowed to float ".. ok leave float
