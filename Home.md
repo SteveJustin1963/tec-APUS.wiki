@@ -147,13 +147,13 @@ it'll default to the mon1b/2 roms internally
 * JH So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope. [yes both] You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good.
 I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. 
 It will be extremely simple so you could modify it. [I press reset on the tec-1, nothing ? hung code ?] It should do nothing. It doesn't have a monitor. [ok] We can add code to display stuff but the idea is to be really simple.
-* JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.
+* JH One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e. ...[31420.1]
 
 > ROM_SIZE        equ     $800
 
 > RAM_SIZE        equ     $800
 
-* I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation is asm.80, the mycomputer.emu file should have the lines
+* I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file should have the lines.....[31420.2]
 
 > memory.rom.from 0x0000
 
@@ -180,15 +180,7 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 * retest same code, same result
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/143650.png)
-* trying;
-
-memory.rom.from 0x0000
-
-memory.rom.to 0x7ff
-
-memory.ram.from 0x800
-
-memory.ram.to 0x1000
+* trying  
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
