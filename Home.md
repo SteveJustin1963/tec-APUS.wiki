@@ -177,7 +177,9 @@ It will be extremely simple so you could modify it. [I press reset on the tec-1,
 * change to 4049 16pin, not 7404 14 pin, cct updated
 * GS design CTS is GND, am not using max232 but direct usb-ttl cable, output from 6850 RTS is floating. need to pull? read http://www.summitdata.com/blog/uart-flow-control-rtscts-necessary-proper-operation-wireless-modules/
 * says; "throughput that is lower than the throughput of the UART (baud rate, parity, and stop bits) setting or the risk of potential data loss or module reset is accepted by the developer, then the CTS input line can be pulled to 0v/Gnd [GS design] and RTS output line allowed to float ".. ok leave float
-* 
+* retest same code, same result
+
+![](
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 
