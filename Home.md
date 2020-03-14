@@ -219,7 +219,7 @@ C:\Users\steve>
 * put emu back with usb... "usb not recognised"..fail..dont trust anymore..BG to test..send back ? ..................
 * pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else
 * buzz out usb sock...pass, power up 12v, now works. wtf.
-* ic sockets and push in wires fall out, rewire breadboard, at least its spring clamps pin tips in
+* ic sockets and push in wires fall out, rewire breadboard, at least its spring clamps the wire tip
 * replace expansion port with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
