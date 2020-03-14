@@ -216,15 +216,17 @@ C:\Users\steve>
 * pull all out, replace emu with standard rom, and standard power, 12v...pass
 * pull rom, put emu back with no connections, no usb, and standard power, 12v...pass..boots 0800
 * pull emu out, sit on bench and connect usb to pc, see if driver loads...nope.. not sure this is right.. ignore
-* put emu back with usb... "usb not recognised"..fail
+* put emu back with usb... "usb not recognised"..fail..dont trust anymore..BG to test..send back ?.........[3141131]
 * pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else
 * buzz out usb sock...pass, power up 12v, now works. wtf.
-* ic sockets and push in wires fall out, rewire breadboard,at least it spring clamps pin tips
-
-
-
+* ic sockets and push in wires fall out, rewire breadboard, at least its spring clamps pin tips in
+* replace expansion port with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
+* connect breadboard cct to tec1
+* hand enter hello.z80 hex into tec-1
+
+
 
 
 4. Firth test
