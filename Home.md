@@ -203,27 +203,9 @@ C:\Users\steve>
 * ill unistall and redoit, it just cant see hw. i noticed at some stage it would not reboot, i had to cycle the pc psu
 * BG If it's not in device manager, the software won't talk to it. Try in another PC? You could also probe resistance from the USB cable to the maple board
 * ok trying
-
-
-
-Oh dual power?
-
-
-Power the emu first
-
-
-power only coming into emu
-
-
-
-Ok
-
-
-will see with wireshark
-
-
-Chat Conversation End
-Type a message...
+* BG Oh dual power?, Power the emu first
+* power only coming into emu
+* need USB trace
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
