@@ -223,8 +223,11 @@ C:\Users\steve>
 * pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else
 * buzz out usb sock...pass, power up 12v, now works. wtf.
 * ic sockets and push in wires fall out, rewire breadboard, at least its spring clamps the wire tip
-* replace expansion port with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
 
+* ask BG;
+  * i cant get my standard rom to boot, i think ive cooked something. if i pull the rom aram clock runs4mz, put back in clock is 2.00538. do u have a diagnostic i can run on the emu to see if its ok ?
+
+* next; replace expansion port with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 * connect breadboard cct to tec1
 * hand enter hello.z80 hex into tec-1
