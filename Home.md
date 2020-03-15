@@ -219,6 +219,7 @@ C:\Users\steve>
 * put emu back with usb... "usb not recognised"..fail..dont trust anymore..BG to test..send back ? 
   * this is the micro controller on the EMU, later hack in to see whats going on..
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/IMG_4236.jpg)
+see https://github.com/OliviliK/STM32F103/wiki/F103CB
 
 * pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else
 * buzz out usb sock...pass, power up 12v, now works. wtf.
