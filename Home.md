@@ -227,48 +227,61 @@ see https://github.com/OliviliK/STM32F103/wiki/F103CB
 
 * ask [BG]; i cant get my standard rom to boot, i think ive cooked something. if i pull the rom aram clock runs4mz, put back in clock is 2.00538. do u have a diagnostic i can run on the emu to see if its ok ? if ur willing [do you have an EPROM? Rom should have no affect on clock. How's your 5v looking? ] yes got 5v, changes another rom, ram and z80, all no effect, must of burnt something out. with them clock drops to half weird. [What are you measuring with] the clock ? [Yeah]
 oh, right, my cro has clock measure bulit in, set trig so smooth and then it gives value [And you're sure it's halving? Confirmed visually? Via waveform]
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837910_604757340079419_6422182843006320640_n.png)
 [That's my clock board?] pin 6 z80 [But using my oscillator? Or TEC original] ur 4mg xtl [And without the CPU?] pull cpu out ? [Yeah] 3.99977mhz [Very odd! And your TEC is dead?] yep, no go with orig rom an dno go emu [What's on the 7seg?] blank, hit rest, no 0800 or 0900, with cpu in of cors , i thought i cooked the emu, but after try orig rom, weird [Best guess KB IC or address decoder , KB has the clk going to it] which pin ? [ Not sure, in bed. Should be in the schematics? Or maybe not... I remember cap pads for low and high speed clks] pin 5 6 has caps, 7 is bounce mask [Ok It's confusing why the clock is halving, Unless....An address line is shorted. Is the clk still a square wave?] yes with cpu out or in- is square, 5 p-p [Sooooo weird! A xtal doesn't usually just change its freq. Either way, it's not the issue] ok so buzz out the address lines ? ill pull thr ram and rom and put in my NOP chip with the cpu [Sounds like a plan. With NOPs you should see freq /2 4,8 etc, Check RST, NMI, int, halt]
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89913630_1425447987631079_9043715582087659520_n.png)
-[Should all be high .Nice!] omg...the clock wire i soldered to the back to take to the 6850; its insulation was impaled by a another pin from the z80, i removed the spike thru and glued the wire not move around, and the clock jumped up to 4mhz!! the nop shows freq doubling. seems good [thumbs up] new day.. mornin, it boots rom from emu but it wont register in device manager. i cycle the connection to the usb [ via a usb extender- i dont touch the emu end] in and out and watch device mgr, it apeared only once in 50 trys and no more. [have you probed continuity between the middle two pins of the usb cable end, and the pins labeled DP and DM? ] not yet, ill try [and have you added any wiring to your tec which could affect the eprom socket?] all wires stripped off, its vanilla [ok] buzz the line in usb... all ok. i elliminted the usb hub so direct usb cable to pc. 
 
-got this.. 
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89913630_1425447987631079_9043715582087659520_n.png)
+[Should all be high .Nice!] omg...the clock wire i soldered to the back to take to the 6850; its insulation was impaled by a another pin from the z80, i removed the spike thru and glued the wire not move around, and the clock jumped up to 4mhz!! the nop shows freq doubling. seems good [thumbs up] new day.. mornin, it boots rom from emu but it wont register in device manager. i cycle the connection to the usb [ via a usb extender- i dont touch the emu end] in and out and watch device mgr, it apeared only once in 50 trys and no more. [have you probed continuity between the middle two pins of the usb cable end, and the pins labeled DP and DM? ] not yet, ill try [and have you added any wiring to your tec which could affect the eprom socket?] all wires stripped off, its vanilla [ok] buzz the line in usb... all ok. i elliminted the usb hub so direct usb cable to pc. got this.. 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89789539_1132245403805066_3364674021021974528_n.png) 
 
 then tried upload got this...
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89487915_543395129938896_6445054823757774848_n.png)
  
 going to work now so have to leave it here. as always BIG thankyou for ur help!! later....[It's On a usb2 port, not 3?] yes
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90432001_624784698078698_1472059470442921984_n.png)
 
 no usb 3 in this motherbord [it could  have been damaged, or the usb port is broken, or cable is bad, either way, send it back and I'll take a look, or if you can desolder that mcu board, I can send another programmed board] {thanks} so usb 1.1 no good, must be 2.0 and never 3.0, just now driver selfloaded ok, then i tried send file said ok. JH code took over, then reboot tec-1 by psu cycle, but now cant repeat it, weird, now this
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837914_637419460374686_4924841966698496000_n.png)
 
 [have you tried another usb cable?] not yet. do that now, just took out external hub [ok] cant find another so instead i uninstall "unkown driver" reinstall per ur .rar, then reboot and look
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89734863_210309730063959_5004646303053905920_n.png)
 
 if i do one upload it will work then kill the dirver off, here goes, nope failed 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89692128_198631294752868_507530491457437696_n.png)
 
 [I'd suggest swap cables as a good first step, data cable, not charge cable! no data lines on a charge cable] ok.. all 4 pins active. found one in junk box, near new. trying...look mum
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89789089_143927083603501_6027488954960314368_n.png)
 
 [happy face, throw that other one away!] acid test see if repeatable, ok, 5 times both usb ports on pc. 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89721962_219255152463685_5231738086035030016_n.png)
 
 [back on track!] finally lol, thanks for ur help. ques, any ideas to check if 6850 chip i got is real or fake ? thats the other issue working up to testing then wasting time on a fake [clean it with acetone / nail polish remover, if it all comes off, then its fake, or at least re-branded] ok [is your xtal a baud freq?] not sure, clock4mhx goes into 6850 direct, JH said his code not dependant on clock, i ques that as weird. putty set to 9600, so maybe his code autobauds, no idea [that chip im 99% sure needs a baud z80 clk, ill look, his design must use the baud xtal...first hit was how to implement it in fpga, clock must be 1,16 or 64 times the baud freq, so 4mhz will not work, or at least the freq will be so far out of whack the pc wont know whats going on] 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89767375_482465632631749_5902936123147026432_n.png)
 
 [yup, thats a baud xtal, 11.059mhz, 1.384mhz, my serial board comes with a 1.384mhz xtal for that exact reason, ] wht sud i do consider tec1 runs 4mhz [johns stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal] well i order and paid for one, send when u can. ok ill drop one in. but GS desin freq is 7.3728, faster than tec1 4m, is that ok ? [hmmmm. yes and no, it depends on what chips you have fitted, for example, if your z80 is a 6PEC it won't run reliably past 6mhz , likewise for your eprom/sram/logic decoding] 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90470483_3003618259658629_4999888711945551872_n.png)
 
 all other chips need to match ? [if thats genuine, that'll be fine, eeprom emu is fast enough for 50mhz] i have a ram in ther as well [sram should be fine i think] 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89374721_196179325152221_1237691110919241728_n.png) 
 
 [70ns should be ok, ~15mhz] so keep the 4mhz main clock and feed baud clk to 6850 indepdntly? [you can't with that chip, the entire system must run at the same frequency, which is why i prefer a cpld implementation, there is no way for you to run slower clock speeds without breaking serial comms] can u make me a upgraded xtl drop in for that baud freq ? [I have 14.7456mhz xtals here i could pop on a board, which would double the baud of whatever the code you're running is supposed to output] the tec1 will die at high rate ? [ill try one here see if the tec boots, it won't die, it just wont boot if there's an issue, i'll pop in a 10pec, and test it, Success, 10pec CPU, 70ns sram, emulator board..(works)] 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89693502_188955612528196_3403526402555772928_n.jpg)
 
 [now we know!] where did u plug thaty xtl in ? 
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89666142_206106090626606_4776108666577223680_n.jpg)
 
 JH advocates S 7.3728 , shud i stick to that ? or just assum 2x baud [what is his baud?] dont knw [on the serial port? the code? doesn't specify? as long as 2x the baud is a real baud, then it's fine. and the extra cpu speed is always welcome
