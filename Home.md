@@ -255,7 +255,9 @@ nothing on RS, not the right size anyway, element14 has them https://au.element1
 
 * put emu in rom socket, boot. load code, so it loads at 0000. monitor is knocked out. what if code calls monitor ? ask ben.... ur notes say it loads code at 0000, uploading code will start there, and this means the monitor stop being there ?
 [Yes] oh, ok, how to write code that calls the monitor ? [Use the EPROM emu in a different socket, with monitor in EPROM socket] 
-* ask jh if echo uses monitor calls..
+* ask jh if echo uses monitor calls...hi John, hope ur well. its tough times... ques, bens emu loads at 0000 so in rom socket once code loads it replaces monitor.. my ques is..does echo-Z80 make any monitor calls? [Hi there. Yeah weird times we're living right now. Echo is a replacement for the monitor and starts at zero. It has no dependencies on anything else.
+Whether it works is the problem to work out. It does in emulation but that's all I know so far. this book looks interesting. i hadn't read it before. It's from 1981 https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQnFgWzX0AC_text.pdf  It has an interest circuit in chapter 4 for single stepping the Z80. you wont be able to see the internal registers but it might help trace the program as it goes through the steps of setting up the 6850 ] i tried clocking the tec-1 below 19k and it crashes the spec for z80 says shud handle down to dc steps, but not sure what my issues was. [Interesting. yeah i think you should be able to single step it. I think I did this way back in those days but I cant remember. Another possibility is to use JMON and I could change echo to run in RAM. I think it has single stepping] i didnt think of that. in this idea of single stepping, also add light up the add and data bus with leds, that book is like a digital school. [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
+
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
