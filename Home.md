@@ -253,6 +253,9 @@ JH advocates S 7.3728 , shud i stick to that ? or just assum 2x baud [what is hi
 you can either grab a 7.3xxxxmhz xtal or i can provide the 14mhz or a 1.8mhz one or both! if you're set on the 7.xxx I can order one from RS] so weight this up, 1.8 is going backwards so not that, 14 depends on chp compatablity, 7xx is mid way, ok can i order both 14 and 7xx ? [let me see if RS stocks them ic] got the can type with me, too big, u like smd [yeah, 
 nothing on RS, not the right size anyway, element14 has them https://au.element14.com/w/c/crystals-oscillators/oscillators/prl/results?oscillator-case=smd-3.2mm-x-2.5mm&st=7.3728 6.14$ a piece plus postage] ok can i order then xtal drop in with that freq ? worry 14m later [yeah, you're ok with smd? ] nope. i meant make a whole xtl pcb dropin lke u sent me last time. have a mini reflow heatgun but i know ill bugger it. or ill post my xtl pcb back [ok well let me know if you need me to install it or anything ] have u sold out all ur xtl boards ? [no, 2 bare left, the rest are all 4mhz] ill order chip from E14 and post to u then u can send me back a made up one, is that ok ? [yeah thats fine] case size = case=smd-3.2mm-x-2.5mm ?? order 2 and post to u [yes, ok]
 
+* put emu in rom socket, boot. load code, so it loads at 0000. monitor is knocked out. what if code calls monitor ? ask ben.... ur notes say it loads code at 0000, uploading code will start there, and this means the monitor stop being there ?
+[Yes] oh, ok, how to write code that calls the monitor ? [Use the EPROM emu in a different socket, with monitor in EPROM socket] 
+* ask jh if echo uses monitor calls..
 
 
 xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
