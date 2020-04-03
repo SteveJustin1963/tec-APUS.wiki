@@ -9,7 +9,7 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 Forth, 9511, APU, 6850, UART, Z80, Putty, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
  
 ## Introduction
-The goal of running Forth on the TEC-1 will need a fast serial port and added maths ability to do serious work. Rather than slow bitbang serial, which is possible, I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and simple" with a top throughput of 1mbits/ we will run at 115,200bps...and the old AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...and is still available and cheap” and runs hot as a soldering iron.  
+The goal of running Forth on the TEC-1 will need a fast serial port and added maths ability to do serious work. Rather than slow bitbang serial, which is possible, I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and simple" with up to 1.0 Mbps, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16) ...and the old AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...its still available and cheap” and runs as hot as a dog. 
 
 ## Observe and Question
 The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8x8 matrix. Adding a serial terminal will expand its visual display. With Forth, coding will be easier but sacrifice some speed. Adding an APU will improve math speed and simplify code. 
