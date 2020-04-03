@@ -95,29 +95,28 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 
 * [I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file should have the lines 
   * memory.rom.from 0x0000
-  * memory.rom.to 0x7ff
+  * memory.rom.to     0x7FF
   * memory.ram.from 0x800
-  * memory.ram.to 0x1000
+  * memory.ram.to     0x1000
 
-xxx
+* [This may not solve the problem but it's one source of bugs. Also I created another file in the same folder. It does one thing: prints "Hello World!" over and over. simple.z80
+  * left:   main.z80
+  * right: hello.z80" 
 
-
-* This may not solve the problem but it's one source of bugs. ALSO I created another file in the same file. It does one thing: prints "Hello World!" over and over. simple.z80
-  * left: main.z80
-  * right: simple.z80
-* btw I changed the name of "simple.z80" to "hello.z80" ]
-
-## reflect on last steps
-* Is the breadboard reliable? it has loose connections, inserting wires disturbes previous connections, pin ends if different splay clamp to different width, causing thinner pins to intermittent
+## Iterate
+* Is the breadboard reliable? It has loose connections, inserting wires disturbes previous connections. If pin ends if different thickness it splays clamp to different width, causing thinner pins to be intermittent
 * making veroboard version
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4233.jpg)
  
-* change to 4049 16pin, not 7404 14 pin, cct updated
-* GS design CTS is GND, am not using max232 but direct usb-ttl cable, output from 6850 RTS is floating. need to pull? read http://www.summitdata.com/blog/uart-flow-control-rtscts-necessary-proper-operation-wireless-modules/
-* says; "throughput that is lower than the throughput of the UART (baud rate, parity, and stop bits) setting or the risk of potential data loss or module reset is accepted by the developer, then the CTS input line can be pulled to 0v/Gnd [GS design] and RTS output line allowed to float ".. ok leave float
-* retest same code, same result
+* In GS design, CTS is GND, I am not using MAX232 but direct USB-TTL cable, output from 6850 RTS is floating. need to pull? 
 
+http://www.summitdata.com/blog/uart-flow-control-rtscts-necessary-proper-operation-wireless-modules/
+
+* says; "throughput that is lower than the throughput of the UART (baud rate, parity, and stop bits) setting or the risk of potential data loss or module reset is accepted by the developer, then the CTS input line can be pulled to 0v/Gnd [GS design] and RTS output line allowed to float ".. ok leave floating.
+
+* retest same code, same result
+xxx
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/143650.png)
 
 * trying hello.z80
