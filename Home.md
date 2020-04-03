@@ -64,12 +64,12 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
 3. Serial test
-* My 4049 clock is low around 24khz, too low, 4mhz board is fast but bit a standard baud rate. Need baud rate xtal. Confirm with JH what baud rate is needed.
+* My 4049 clock is low around 24khz, too low, 4mhz board not a standard baud rate seed. Need baud rate xtal. Confirm with JH baud rate is needed and BG for xtal.
 * [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as fast as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check Grant Searle pages, eg his MS Basic ROM which has similar code]. Baud rate set by xtal and divisor. 
 * use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but I ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed. 
-* load https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
+* load instal Putty, https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
 * loopback test, connect TX to RX (white green), typing anything.. echo character back to screen
-* disconnect usb, connect tx rx, 5v ,gnd to breadboard 6850. 
+* disconnect USB, connect TX RX, 5V ,GND to breadboard 6850. 
 * compiled echo-Z80 https://github.com/jhlagado/echo-Z80 with SERIALMODE equ 6850
 * compile creates .lst and .hex file , presume is intel, http://www.keil.com/support/docs/1584/ 
 * need .bin file, select Download BIN, then main.z80.bin downloads to pc after white list the site asm80.com
@@ -78,7 +78,6 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 * powerup EMU and transfer 
 
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
-
 
 * load driver and transfer ECHO file..worked..pass
 * placed emu into ram...wrong...needs to go in rom socket
