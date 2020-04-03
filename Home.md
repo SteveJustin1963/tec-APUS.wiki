@@ -58,6 +58,9 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 2. Breadboard
 * Make breadboard wiring. 
 * there's no /IORQ and CLK jumper pin on TEC-1, solder jumper leads to back of PCB.
+* modify EMU with jumper pins
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
@@ -76,8 +79,7 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 * powerup EMU and transfer 
 
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
+
 
 * load driver and transfer ECHO file..worked..pass
 * placed emu into ram...wrong...needs to go in rom socket
