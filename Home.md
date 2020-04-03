@@ -64,8 +64,8 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
 3. Serial test
-* My 4049 clock is low around 24khz, too low. Confirm with JH what baud rate is needed.
-* [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as fast as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check Grant Searle pages, eg his MS Basic ROM which has similar code]
+* My 4049 clock is low around 24khz, too low, 4mhz board is fast but bit a standard baud rate. Need baud rate xtal. Confirm with JH what baud rate is needed.
+* [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as fast as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check Grant Searle pages, eg his MS Basic ROM which has similar code]. Baud rate set by xtal and divisor. 
 * use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but I ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed. 
 * load https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
 * loopback test, connect TX to RX (white green), typing anything.. echo character back to screen
