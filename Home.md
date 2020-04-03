@@ -51,16 +51,16 @@ AM9511 features
 * compile echo-Z80
 * transfer over EMU
 * loop test, USB-TTL cable
+
 4. Firth test
 * compile Firth
 * transfer over EMU
 * run Firth commands to terminal
+
 5. 9511 test
 * compile 9511 code
 * transfer over EMU
-* run test
-6. logic analyser on pins
-
+* run test see if echo and see logic with analyser
 
 ## Test Journal
 Use GS design, adapt to TEC-1
@@ -77,33 +77,29 @@ Make schematic https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 * ask JH; what baud rate is test code or what clock speed is it based on ? I may can use inverter from 4049 clock there is so low. 
 * [the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code]
 
-xxxx
-
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
-* USB-TTL cable (has FT232R or PL2303TA) from ebay
-  * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
-  * current limit resistors ignore
-  * PnP loads drivers, verify.. pass
-  * message COM10 appears..good
-  * or see device manager or >cmd >mode ..pass
-  * Loopback test, load putty, link TX-RX (white green) cable, typing ..echo to screen..pass !
-  * connect cable TX, RX,5v,gnd on 6850. powered up, oops powered up from USB. disconnect usb.
-
 3. Serial test
-* compiled echo-Z80 https://github.com/jhlagado/echo-Z80   with    SERIALMODE      equ 6850
-* compile creates .lst, .hex. file is intel hex files
-* http://www.keil.com/support/docs/1584/ 
-* need .bin file. 
-* white list the site asm80.com
-* select "Download BIN", then main.z80.bin downloaded to pc. 
-* also "Download SNA" and "Download TAP" appear there, 
-* SNA looks like https://www.reviversoft.com/file-extensions/sna 
-* TAP looks like a tape file format https://www.worldofspectrum.org/formats.html. 
+* get USB-TTL cable (FT232R or PL2303TA) from ebay
+* 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
+* current limit resistors ignore
+* insert to usb, PnP loads drivers, verify.. pass
+* message COMxx appears, mine says COM11..pass
+* also see device manager and C:cmd C:mode ..pass
+* Loopback test, load putty, link TX-RX (white green) cable, typing .. yes echo character to screen..pass
+* disconnect usb, connect tx rx, 5v ,gnd to 6850. 
+* compiled echo-Z80 
+  * https://github.com/jhlagado/echo-Z80   
+  * SERIALMODE equ 6850
+* compile creates .lst, .hex (intel) http://www.keil.com/support/docs/1584/ 
+* need .bin file, white list the site asm80.com, 
+* select "Download BIN", then main.z80.bin downloads to pc. 
+  * not Download SNA (https://www.reviversoft.com/file-extensions/sna )
+  * not Download TAP (https://www.worldofspectrum.org/formats.html ) 
 * made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin..pass
-
+xxx
 
 * transfer over EMU  https://github.com/SteveJustin1963/tec-ROM-EM-BG
 
