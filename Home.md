@@ -78,8 +78,9 @@ AM9511 features
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
 3. Serial test
-* use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but i ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. see device manager yes its there. see C:cmd C:mode, yes listed. 
-* loopback test, load putty, connect TX to RX (white green), typing anything.. echo character back to screen
+* use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but i ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed. 
+* load https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
+* loopback test, connect TX to RX (white green), typing anything.. echo character back to screen
 * disconnect usb, connect tx rx, 5v ,gnd to breadboard 6850. 
 * compiled echo-Z80 https://github.com/jhlagado/echo-Z80 with SERIALMODE equ 6850
 * compile creates .lst and .hex file , presume is intel, http://www.keil.com/support/docs/1584/ 
