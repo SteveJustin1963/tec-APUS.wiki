@@ -69,26 +69,15 @@ Use "hardware arrangement by Grant Searle. See circuit diagram below ..6850 ACIA
 Make schematic https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 
 2. Breadboard
-Make prototype, and connect to TEC-1. 
+* Make breadboard wiring
+* I need to run /IORQ into the 6850 inverted, there's no pin on the pcb. solder jumper to back of pcb.
+* has the 4049 or 4mhz plug got a free inverters? The 6850 takes active high. guessing yes. 
+* ask BG [4049 has 2 free, my board none, solder 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
+* now worried the clock is too slow for baud rate. 
+* ask JH; what baud rate is test code or what clock speed is it based on ? I may can use inverter from 4049 clock there is so low. 
+* [the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code]
 
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
-
-xxxxxxx
-
-
-*  I need to run /IORQ into the 6850 inverted, there's no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. The 6850 takes active high. guessing yes. 
-
-* ques to [BG] [4049 has 2 free, my board, none . solder the 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or Its nothing a BC547 and two resistors couldn't handle] now I am worried the clock is too slow for baud rate. 
-
-* ques to [JH]; hi what baud rate is ur test or what clock speed is it based on ? i am pinching an inverter from the 4049 but my clock there is so low. [the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code]
-  
-* powered up from EMU and the 6850 drained all the current and its buzzed the power rail, bad sound in speaker. https://youtu.be/SsekAw4Nzeg   heres a problem, the breadboard rails don't run the length. made in china!
-
- ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4216.jpg)
-
-* moved wiring around, tec-1 boots nice, no strange sounds, all smooth, breadboard wiring finished
+xxxx
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 
@@ -114,10 +103,17 @@ xxxxxxx
 * SNA looks like https://www.reviversoft.com/file-extensions/sna 
 * TAP looks like a tape file format https://www.worldofspectrum.org/formats.html. 
 * made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin..pass
-* transfer over EMU
-* https://github.com/SteveJustin1963/tec-ROM-EM-BG
+
+
+* transfer over EMU  https://github.com/SteveJustin1963/tec-ROM-EM-BG
 
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
+
+make pins for links
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
+
 
 * load driver and transfer ECHO file..worked..pass
 * placed emu into ram...wrong...needs to go in rom socket
