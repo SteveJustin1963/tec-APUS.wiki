@@ -132,7 +132,6 @@ lo.z80.bin"
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89767375_482465632631749_5902936123147026432_n.png)
 
-
 * [yup, thats a baud xtal, 11.059mhz, 1.384mhz, my serial board comes with a 1.384mhz xtal for that exact reason, ] 
 * what should I do considering my TEC1 runs your 4Mhz board. 
 * [John’s stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal] * I ordered your serial board, pls send when you can, but GS design freq is 7.3728, faster than current 4Mhz, is that ok ? 
