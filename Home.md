@@ -44,30 +44,14 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 
  
 ## Method
-1. Use GS design, adapt to TEC-1
-* draw in easyEDA, share
-2. Breadboard
-* wire up
-* connect to tec-1
-* smoke test
-
-3. Serial test
-* compile echo-Z80
-* transfer over https://github.com/SteveJustin1963/tec-EMU-BG
-* loop test, USB-TTL cable
-
-4. Firth test
-* compile Firth
-* transfer over EMU
-* run Firth commands to terminal
-
-5. 9511 test
-* compile 9511 code
-* transfer over EMU
-* run test see if echo and see logic with analyser
+1. Using GS design, adapt to TEC-1 and make easyEDA drawing, share
+2. Breadboard, wire up, connect to TEC-1, smoke test
+3. Serial test, JH test UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then loop test “echo-Z80”
+4. Forth test, compile Forth, transfer over EMU, run Forth commands in terminal
+5. 9511 test, compile 9511 test code, transfer over EMU, run test 
 
 ## Test Journal
-1. Use circuit diagram in https://github.com/jhlagado/firth 
+1. Use circuit diagram in https://github.com/jhlagado/Forth 
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 * invert /IORQ to make active high into 6850, 
 * [BG; 4049 has 2 free, my xtal board none, u can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
@@ -104,7 +88,7 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 * [BG eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you still need RAM, EMU only emulates eprom, if EMU in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. default to mon1b/2 roms internally, reset line to EMU then after code load it'll restart and load the new rom]
 * reboot, load echo, run putty 9600, shows nothing [JH It should print out "Echo 2020" at the start.] run ECHO, load..yes
 * check USB-TTL cable to 6850 port tx rx ..yes, putty com 11, nothing echo, hold key down, soft piping on speaker and all leds soft flashing 
-* [JH I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] what's the baud rate? [I don't know. Nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?] yep, usb to ttl cable driver loads as com11, changes but it's ok, loop test end of cable on itself worked. no Resistors in the line, straint onto tx tx of 6850, BG emu loaded ok, maybe async needs baud hard set, autoboarding is fancy code [Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue. So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope] yes both [You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good. I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. It will be extremely simple so you could modify it] I press reset on the tec-1, nothing ? hung code ? [It should do nothing. It doesn't have a monitor] ok [We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
+* [JH I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] what's the baud rate? [I don't know. Nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?] yep, usb to ttl cable driver loads as com11, changes but it's ok, loop test end of cable on itself worked. no Resistors in the line, straint onto tx tx of 6850, BG emu loaded ok, maybe async needs baud hard set, autoboarding is fancy code [Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue. So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope] yes both [You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good. I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. It will be extremely simple so you could modify it] I press reset on the TEC-1, nothing ? hung code ? [It should do nothing. It doesn't have a monitor] ok [We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
 
 > ROM_SIZE        equ     $800
 
@@ -181,7 +165,7 @@ going to work now so have to leave it here. as always BIG thankyou for ur help!!
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90432001_624784698078698_1472059470442921984_n.png)
 
-no usb 3 in this motherboard [it could  have been damaged, or the usb port is broken, or cable is bad, either way, send it back and I'll take a look, or if you can desolder that mcu board, I can send another programmed board] {thanks} so usb 1.1 no good, must be 2.0 and never 3.0, just now driver selfloaded ok, then i tried send file said ok. JH code took over, then reboot tec-1 by psu cycle, but now cant repeat it, weird, now this
+no usb 3 in this motherboard [it could  have been damaged, or the usb port is broken, or cable is bad, either way, send it back and I'll take a look, or if you can desolder that mcu board, I can send another programmed board] {thanks} so usb 1.1 no good, must be 2.0 and never 3.0, just now driver selfloaded ok, then i tried send file said ok. JH code took over, then reboot TEC-1 by psu cycle, but now cant repeat it, weird, now this
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837914_637419460374686_4924841966698496000_n.png)
 
@@ -233,7 +217,7 @@ ask jh if echo uses monitor calls...hi John, hope ur well. its tough times... qu
 Whether it works is the problem to work out. It does in emulation but that's all I know so far. this book looks interesting. i hadn't read it before. It's from 1981 
 https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQnFgWzX0AC_text.pdf  
 
-It has an interest circuit in chapter 4 for single stepping the Z80. you wont be able to see the internal registers but it might help trace the program as it goes through the steps of setting up the 6850 ] i tried clocking the tec-1 below 19k and it crashes the spec for z80 says shud handle down to dc steps, but not sure what my issues was. [Interesting. yeah i think you should be able to single step it. I think I did this way back in those days but I cant remember. Another possibility is to use JMON and I could change echo to run in RAM. I think it has single stepping] i didn't think of that. in this idea of single stepping, also add light up the add and data bus with leds, that book is like a digital school. [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
+It has an interest circuit in chapter 4 for single stepping the Z80. you wont be able to see the internal registers but it might help trace the program as it goes through the steps of setting up the 6850 ] i tried clocking the TEC-1 below 19k and it crashes the spec for z80 says shud handle down to dc steps, but not sure what my issues was. [Interesting. yeah i think you should be able to single step it. I think I did this way back in those days but I cant remember. Another possibility is to use JMON and I could change echo to run in RAM. I think it has single stepping] i didn't think of that. in this idea of single stepping, also add light up the add and data bus with leds, that book is like a digital school. [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
 
 
 
@@ -243,15 +227,15 @@ xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 
 
 * connect breadboard cct to tec1
-* hand enter hello.z80 hex into tec-1
+* hand enter hello.z80 hex into TEC-1
 
 
 
 
-4. Firth test
-* compile Firth, back .bin
+4. Forth test
+* compile Forth, back .bin
 * transfer over EMU
-* run Firth commands in terminal
+* run Forth commands in terminal
 
 5. 9511 test
 * compile test 9511 code, make .bin  
