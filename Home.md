@@ -60,7 +60,6 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 * there's no /IORQ and CLK jumper pin on TEC-1, solder jumper leads to back of PCB.
 * modify EMU with jumper pins
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
