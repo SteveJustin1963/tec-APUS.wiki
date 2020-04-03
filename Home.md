@@ -69,6 +69,7 @@ AM9511 features
 2. Breadboard
 * Make breadboard wiring
 * invert /IORQ to make active high into 6850, there's no pin on pcb, solder jumper lead to back of pcb.
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 * [BG; 4049 has 2 free, my xtal board none, u can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
 * worried clock is too slow for baud rate. ask JH what baud rate is needed for test code and what clock speed its based on? The 4049 clock is low, mine around 29khz. 
 * [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as far (??) as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, eg his MS Basic ROM which has similar code]
@@ -87,7 +88,7 @@ AM9511 features
 * dont need SNA or TAP, https://www.reviversoft.com/file-extensions/sna , https://www.worldofspectrum.org/formats.html 
 * save bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin
 * powerup EMU and transfer 
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
+
 
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
