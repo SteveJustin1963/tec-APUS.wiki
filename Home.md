@@ -35,12 +35,17 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
  
 ## Method
 1. Using GS design, adapt to TEC-1 and make easyEDA drawing, share
-2. Breadboard, wire up, connect to TEC-1, smoke test
-3. Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then loop test “echo-Z80”
-4. Forth test, compile Forth, transfer over EMU, run Forth commands in terminal
-5. 9511 test, compile 9511 test code, transfer over EMU, run test
-6. Test all 9511 features, 14 floating point instructions, in 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
- 
+2. Breadboard UART cct only, connect to TEC-1, smoke test
+3. Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then run “echo-Z80”. At this don't expect it to work so will need to integrate and examine with logic analyser.
+4. When serial port work we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
+5. Breadboard 9511 into circuit, re connect to TEC-1, smoke test
+5. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
+6. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
+7.  Speed test and tabulate
+* ASM math < Forth math < Forth + 9511 
+* Code cycles; ASM math > Forth math > Forth + 9511 
+* Code length; ASM math > Forth math > Forth + 9511 
+
 
 ##  Journal
 1. Used circuit diagram in https://github.com/jhlagado/Forth 
@@ -283,10 +288,5 @@ https://gist.github.com/jhlagado/1e13592eb960ebf51b1f03d92b513d65?fbclid=IwAR3TM
 
 ## Chat
 https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=286958434
-
-
-
-
-
 
 
