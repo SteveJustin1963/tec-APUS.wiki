@@ -63,19 +63,15 @@ AM9511 features
 * run test see if echo and see logic with analyser
 
 ## Test Journal
-Use GS design, adapt to TEC-1
-Use "hardware arrangement by Grant Searle. See circuit diagram below ..6850 ACIA chip is wired up"  https://github.com/jhlagado/firth 
-
-Make schematic https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
+1. Use circuit diagram in https://github.com/jhlagado/firth 
+* https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 
 2. Breadboard
 * Make breadboard wiring
-* I need to run /IORQ into the 6850 inverted, there's no pin on the pcb. solder jumper to back of pcb.
-* has the 4049 or 4mhz plug got a free inverters? The 6850 takes active high. guessing yes. 
-* ask BG [4049 has 2 free, my board none, solder 4049 to my board and lift the gates you need. keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
-* now worried the clock is too slow for baud rate. 
-* ask JH; what baud rate is test code or what clock speed is it based on ? I may can use inverter from 4049 clock there is so low. 
-* [the code doesn't specify. The receiver is interrupt driven and the output will be as far as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, for example his ms basic rom which has similar code]
+* invert /IORQ to make active high into 6850, there's no pin on pcb, solder jumper lead to back of pcb.
+* BG [4049 has 2 free, my xtal board none, u can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
+* worried clock is too slow for baud rate. ask JH what baud rate is needed for test code and what clock speed its based on? The 4049 clock is low, mine around 29khz. 
+* JH [the code doesn't specify. The receiver is interrupt driven and the output will be as far (??) as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, eg his MS Basic ROM which has similar code]
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 
