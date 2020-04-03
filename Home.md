@@ -39,12 +39,12 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 3. Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then run “echo-Z80”. At this stage don't expect it to work, need to integrate and examine with logic analyser till perfect.
 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
 5. Breadboard 9511 into circuit, re connect to TEC-1, smoke test
-5. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
-6. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
-7.  Speed test and tabulate
-* ASM math < Forth math < Forth + 9511 
-* Code cycles; ASM math > Forth math > Forth + 9511 
-* Code length; ASM math > Forth math > Forth + 9511 
+6. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
+7. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
+8. Speed Test
+  * ASM math < Forth math < Forth + 9511 
+  * Code cycles; ASM math > Forth math > Forth + 9511 
+  * Code length; ASM math > Forth math > Forth + 9511 
 
 ##  Journal
 1. Used circuit diagram in https://github.com/jhlagado/Forth 
@@ -191,15 +191,19 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 
 
 **************last entry********************
-
-
- 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
+4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
 5. Breadboard 9511 into circuit, re connect to TEC-1, smoke test
-5. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
-6. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
+* suspect clock rate is way too fast, need a divider circuit. Iterate 
+
+6. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
+7. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
+8. Speed Test
+  * ASM math < Forth math < Forth + 9511 
+  * Code cycles; ASM math > Forth math > Forth + 9511 
+  * Code length; ASM math > Forth math > Forth + 9511 
 
 ## Report, figures, tables
-7.  Speed test and tabulate
+8. Speed Test
 * ASM math < Forth math < Forth + 9511 
 * Code cycles; ASM math > Forth math > Forth + 9511 
 * Code length; ASM math > Forth math > Forth + 9511 
