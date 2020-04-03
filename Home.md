@@ -75,7 +75,6 @@ AM9511 features
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
 3. Serial test
 * use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but i ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed. 
@@ -88,6 +87,8 @@ AM9511 features
 * dont need SNA or TAP, https://www.reviversoft.com/file-extensions/sna , https://www.worldofspectrum.org/formats.html 
 * save bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin
 * powerup EMU and transfer 
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
+
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
