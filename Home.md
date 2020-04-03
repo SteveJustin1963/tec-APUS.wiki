@@ -14,7 +14,7 @@ The goal of running Forth on the TEC-1 will need a fast serial port and added ma
 ## Observe and Question
 The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8x8 matrix. Adding a serial terminal will expand its visual display. With Forth, coding will be easier but sacrifice some speed. Adding an APU will improve math speed and simplify code. 
 
-## Comparisons of CPU speed
+## Comparisons of CPU
 * Z80, 0.580 MIPS at 4.000 MHz, 1.069 MIPS at 7.3728 MHz 
 * 6502, 0.430 MIPS at 1.000 MHz
 * 6809, 0.420 MIPS at 1.000 MHz
@@ -22,21 +22,22 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 * 8051, 1 instruction /cycle, 50 Mips at 50 MHz
 
 ## Theory - Testable
+* < less than, > greater than
 * MIPS Speed; ASM math < Forth math < Forth + 9511 
 * Code cycles; ASM math > Forth math > Forth + 9511 
 * Code length; ASM math > Forth math > Forth + 9511 
 * Easier use of  https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC
  
 ## Prediction
-* Forth + 9511 has highest MIPS
-* Forth + 9511 has least code length thus code cycles
-* Easiest algorithms using Forth-SCIENTIFIC
+* Forth + 9511 has highest calculation speed
+* Forth + 9511 uses least code and cycles
+* Easier algorithms using Forth-SCIENTIFIC library
  
 ## Method
-1. Using GS design, adapt to TEC-1 and make easyEDA drawing, share
+1. Using Grant Searls design, adapt to TEC-1 and draw on easyEDA drawing, share
 2. Breadboard UART cct only, connect to TEC-1, smoke test
-3. Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then run “echo-Z80”. At this don't expect it to work so will need to integrate and examine with logic analyser.
-4. When serial port work we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
+3. Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then run “echo-Z80”. At this stage don't expect it to work, need to integrate and examine with logic analyser till perfect.
+4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
 5. Breadboard 9511 into circuit, re connect to TEC-1, smoke test
 5. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
 6. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
@@ -45,28 +46,24 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 * Code cycles; ASM math > Forth math > Forth + 9511 
 * Code length; ASM math > Forth math > Forth + 9511 
 
-
 ##  Journal
 1. Used circuit diagram in https://github.com/jhlagado/Forth 
 
-Made https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
+https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 
-Features
 * Invert via 7404 /IORQ to active high pass to 6850 
 * Invert via 7404 /RESET to active high pass to 9511
-
-* Alternative but 4049 is too slow; [BG; 4049 has 2 free, my xtal board none, you can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
+* Alternative but 4049 is too slow; [BG; 4049 has 2 free, my xtal board none, you can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its easy with a BC547 and two resistors] 
 
 2. Breadboard
 * Make breadboard wiring. 
-* there's no pin on pcb, solder jumper lead to back of pcb.
+* there's no /IORQ and CLK jumper pin on TEC-1, solder jumper leads to back of PCB.
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
 3. Serial test
-* Is clock rate too low for baud rate? ask JH what baud rate is needed for test code and what clock speed its based on? The 4049 clock is low, mine around 29khz. 
-* [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as far (??) as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, eg his MS Basic ROM which has similar code]
-
+* My 4049 clock is low around 24khz, too low. Confirm with JH what baud rate is needed.
+* [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as fast as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check Grant Searle pages, eg his MS Basic ROM which has similar code]
 * use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but I ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed. 
 * load https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
 * loopback test, connect TX to RX (white green), typing anything.. echo character back to screen
@@ -77,7 +74,6 @@ Features
 * don't need SNA or TAP, https://www.reviversoft.com/file-extensions/sna , https://www.worldofspectrum.org/formats.html 
 * save bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin
 * powerup EMU and transfer 
-
 
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
@@ -131,7 +127,7 @@ USB Hardware not found
 
 C:\Users\steve>
 
-* Ask BG; I don't know why driver for emu wont load, I reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43) [BG What windows version? ] 7 64 bit, worked yesterday and this morning [What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware?] is that the driver for emu? [The firmware file I uploaded. If you didn't download it then that's not the issue] nope, I didn't, emu boots 0900 and 0800 [Same USB port? Usb2.0? ] yes [And the cable is fine / USB socket not torn off?] still sitting on bench, no mechanical stress [Perhaps unplug it from the pcb? Very unusual. The CPU is running so it must be the USB port or cable] ill uninstall and redoit, it just cant see hw. I noticed at some stage it would not reboot, I had to cycle the pc psu
+* Ask BG; I don't know why driver for emu wont load, I reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43) [BG What windows version? ] 7 64 bit, worked yesterday and this morning [What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware?] is that the driver for emu? [The firmware file I uploaded. If you didn't download it then that's not the issue] nope, I didn't, emu boots 0900 and 0800 [Same USB port? Usb2.0? ] yes [And the cable is fine / USB socket not torn off?] still sitting on bench, no mechanical stress [Perhaps unplug it from the PCB? Very unusual. The CPU is running so it must be the USB port or cable] ill uninstall and redoit, it just cant see hw. I noticed at some stage it would not reboot, I had to cycle the pc psu
 [If it's not in device manager, the software won't talk to it. Try in another PC? You could also probe resistance from the USB cable to the maple board] ok trying [Oh dual power?, Power the emu first] power only coming into emu, try https://freeusbanalyzer.com/ or  http://www.sysnucleus.com/ disconnect usb hub and put emu direct to pc usb, it works! see usb message diver load ok. wtf. put hub back in, and it still works. omg. flaky. skip usb trace, trying hello.z80 again...fail
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/314953.png)
@@ -208,7 +204,7 @@ all other chips need to match ? [if thats genuine, that'll be fine, eeprom emu i
 JH advocates S 7.3728 , shud I stick to that ? or just assume 2x baud [what is his baud?] don't know [on the serial port? the code? doesn't specify? as long as 2x the baud is a real baud, then it's fine. and the extra cpu speed is always welcome
 115k] url? [http://searle.x10host.com/cpm/index.html ,230k is valid on most serial ports, I wonder if they're using the /64 divisor in the code, Yeah they are, you can also use a 1.8432 mhz using the /16 divisor in software for 115k or existing code and it'll be 28800bps] thanks, ok, so what do I do next? [up to you really, if you're set on using that chip
 you can either grab a 7.3xxxxmhz xtal or I can provide the 14mhz or a 1.8mhz one or both! if you're set on the 7.xxx I can order one from RS] so weight this up, 1.8 is going backwards so not that, 14 depends on chp compatibility, 7xx is mid way, ok can I order both 14 and 7xx ? [let me see if RS stocks them ic] got the can type with me, too big, you like smd [yeah, 
-nothing on RS, not the right size anyway, element14 has them https://au.element14.com/w/c/crystals-oscillators/oscillators/prl/results?oscillator-case=smd-3.2mm-x-2.5mm&st=7.3728 6.14$ a piece plus postage] ok can I order then xtal drop in with that freq ? worry 14m later [yeah, you're ok with smd? ] nope. I meant make a whole xtl pcb droppin like you sent me last time. have a mini reflow heat gun but I know ill bugger it. or ill post my xtl pcb back [ok well let me know if you need me to install it or anything ] have you sold out all ur xtl boards ? [no, 2 bare left, the rest are all 4mhz] ill order chip from E14 and post to you then you can send me back a made up one, is that ok ? [yeah thats fine] case size = case=smd-3.2mm-x-2.5mm ?? order 2 and post to you [yes, ok]
+nothing on RS, not the right size anyway, element14 has them https://au.element14.com/w/c/crystals-oscillators/oscillators/prl/results?oscillator-case=smd-3.2mm-x-2.5mm&st=7.3728 6.14$ a piece plus postage] ok can I order then xtal drop in with that freq ? worry 14m later [yeah, you're ok with smd? ] nope. I meant make a whole xtl PCB droppin like you sent me last time. have a mini reflow heat gun but I know ill bugger it. or ill post my xtl PCB back [ok well let me know if you need me to install it or anything ] have you sold out all ur xtl boards ? [no, 2 bare left, the rest are all 4mhz] ill order chip from E14 and post to you then you can send me back a made up one, is that ok ? [yeah thats fine] case size = case=smd-3.2mm-x-2.5mm ?? order 2 and post to you [yes, ok]
 
 put emu in rom socket, boot. load code, so it loads at 0000. monitor is knocked out. what if code calls monitor ? ask ben.... ur notes say it loads code at 0000, uploading code will start there, and this means the monitor stop being there ?
 [Yes] oh, ok, how to write code that calls the monitor ? [Use the EPROM emu in a different socket, with monitor in EPROM socket] 
