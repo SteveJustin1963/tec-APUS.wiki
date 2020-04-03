@@ -81,24 +81,26 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 
 * load driver and transfer ECHO file..worked..pass
 * placed emu into ram...wrong...needs to go in rom socket
-* [BG eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you still need RAM, EMU only emulates eprom, if EMU in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. default to mon1b/2 roms internally, reset line to EMU then after code load it'll restart and load the new rom]
-* reboot, load echo, run putty 9600, shows nothing [JH It should print out "Echo 2020" at the start.] run ECHO, load..yes
-* check USB-TTL cable to 6850 port tx rx ..yes, putty com 11, nothing echo, hold key down, soft piping on speaker and all leds soft flashing 
-* [JH I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] What's the baud rate? [I don't know. Nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?] yep, usb to ttl cable driver loads as com11, changes but it's ok, loop test end of cable on itself worked. no Resistors in the line, straint onto tx tx of 6850, BG emu loaded ok, maybe async needs baud hard set, autoboarding is fancy code [Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue. So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope] yes both [You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good. I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. It will be extremely simple so you could modify it] I press reset on the TEC-1, nothing ? hung code ? [It should do nothing. It doesn't have a monitor] ok [We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
+* [BG eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you still need RAM, EMU only emulates eprom, if EMU in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. Default to MON1B/2 ROMS internally, and with reset line to EMU, after code loads it'll restart and load the new ROM image]
+* reboot, load echo, run putty 9600, shows nothing 
+* [JH It should print out "Echo 2020" at the start. I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] 
+* What's the baud rate? [I don't know, nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?] Yes, USB to TTL cable, driver loads as COM11, loop test cable only worked. I then run straight into tx tx of 6850 with no resistors. EMU loaded ok, maybe async needs baud hard set, autobauding is fancy code 
+* [Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the COMs, number of bits, parity etc but this is probably not the issue. So check out any debugging 6850 for RC2014. 
+* [I'm not convinced the ACIA is working yet. Do you have a logic probe. Better still an oscilloscope, should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good. 
+* [ I'll make a program which just outputs a single character over and over. If you can see that then we move on to input. It will be extremely simple so you could modify it.
+* I press reset on the TEC-1, nothing ? hung code ? [It should do nothing. It doesn't have a monitor. We can add code to display stuff but the idea is to be really simple. 
+* [One possible issue is the RAM_SIZE was set too big. Unless you changed it, it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of RAM, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
+  * ROM_SIZE        equ     $800
+  * RAM_SIZE        equ     $800      
 
-> ROM_SIZE        equ     $800
+* [I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file should have the lines 
+  * memory.rom.from 0x0000
+  * memory.rom.to 0x7ff
+  * memory.ram.from 0x800
+  * memory.ram.to 0x1000
 
-> RAM_SIZE        equ     $800      
+xxx
 
-I would have seen a problem if I had set the emulation file correctly to reflect the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file should have the lines 
-
-> memory.rom.from 0x0000
-
-> memory.rom.to 0x7ff
-
-> memory.ram.from 0x800
-
-> memory.ram.to 0x1000
 
 * This may not solve the problem but it's one source of bugs. ALSO I created another file in the same file. It does one thing: prints "Hello World!" over and over. simple.z80
   * left: main.z80
