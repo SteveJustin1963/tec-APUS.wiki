@@ -153,66 +153,61 @@ lo.z80.bin"
 * will the tec1 will die at high rate ? 
 * [ill try one here see if the tec boots, it won't die, it just wont boot if there's an issue, i'll pop in a 10pec, and test it….Success, 10pec CPU, 70ns sram, emulator board..(works)] 
 
-xxx
-
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89693502_188955612528196_3403526402555772928_n.jpg)
 
-[now we know!] where did you plug that xtl in ? 
+* [now we know!] where did you plug that xtl in ? 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89666142_206106090626606_4776108666577223680_n.jpg)
 
-JH advocates S 7.3728 , shud I stick to that ? or just assume 2x baud [what is his baud?] don't know [on the serial port? the code? doesn't specify? as long as 2x the baud is a real baud, then it's fine. and the extra cpu speed is always welcome
-115k] url? [http://searle.x10host.com/cpm/index.html ,230k is valid on most serial ports, I wonder if they're using the /64 divisor in the code, Yeah they are, you can also use a 1.8432 mhz using the /16 divisor in software for 115k or existing code and it'll be 28800bps] thanks, ok, so what do I do next? [up to you really, if you're set on using that chip
-you can either grab a 7.3xxxxmhz xtal or I can provide the 14mhz or a 1.8mhz one or both! if you're set on the 7.xxx I can order one from RS] so weight this up, 1.8 is going backwards so not that, 14 depends on chp compatibility, 7xx is mid way, ok can I order both 14 and 7xx ? [let me see if RS stocks them ic] got the can type with me, too big, you like smd [yeah, 
-nothing on RS, not the right size anyway, element14 has them https://au.element14.com/w/c/crystals-oscillators/oscillators/prl/results?oscillator-case=smd-3.2mm-x-2.5mm&st=7.3728 6.14$ a piece plus postage] ok can I order then xtal drop in with that freq ? worry 14m later [yeah, you're ok with smd? ] nope. I meant make a whole xtl PCB droppin like you sent me last time. have a mini reflow heat gun but I know ill bugger it. or ill post my xtl PCB back [ok well let me know if you need me to install it or anything ] have you sold out all ur xtl boards ? [no, 2 bare left, the rest are all 4mhz] ill order chip from E14 and post to you then you can send me back a made up one, is that ok ? [yeah thats fine] case size = case=smd-3.2mm-x-2.5mm ?? order 2 and post to you [yes, ok]
+* JH advocates 7.3728 , shud I stick to that ? or just assume 2x baud 
+* [what is his baud?] don't know [on the serial port? the code? doesn't specify? as long as 2x the baud is a real baud, then it's fine. and the extra cpu speed is always welcome 115k] 
+* url? [http://searle.x10host.com/cpm/index.html ,230k is valid on most serial ports, I wonder if they're using the /64 divisor in the code, Yeah they are, you can also use a 1.8432 mhz using the /16 divisor in software for 115k or existing code and it'll be 28800bps] 
+* thanks, ok, so what do I do next? [up to you really, if you're set on using that chip
+you can either grab a 7.3728 Mhz xtal or I can provide the 14mhz or a 1.8mhz one or both! if you're set on the 7.3728 I can order one from RS] 
+* so weight this up, 1.8 is going backwards in speed so not that, 14 depends on chp compatibility, 7 is mid way, ok can I order 7 ? 
+* [let me see if RS stocks them ic’s...yeah, nothing on RS, not the right size anyway, element14 has them https://au.element14.com/w/c/crystals-oscillators/oscillators/prl/results?oscillator-case=smd-3.2mm-x-2.5mm&st=7.3728 6.14$ a piece plus postage] 
+* ok can I order then xtal drop in with that freq ? [yeah, you're ok with smd? ] nope. I meant make a whole xtl PCB droppin like you sent me last time. have a mini reflow heat gun but I know ill bugger it. or ill post my xtl PCB back 
+* [ok well let me know if you need me to install it or anything ] have you sold out all ur xtl boards ? [no, 2 bare left, the rest are all 4mhz] 
+* ill order chip from E14 and post to you then you can send me back a made up one, is that ok ? [yeah thats fine] case size = case=smd-3.2mm-x-2.5mm ?? I have just order 2 and will post to you [yes, ok]
 
-put emu in rom socket, boot. load code, so it loads at 0000. monitor is knocked out. what if code calls monitor ? ask ben.... ur notes say it loads code at 0000, uploading code will start there, and this means the monitor stop being there ?
-[Yes] oh, ok, how to write code that calls the monitor ? [Use the EPROM emu in a different socket, with monitor in EPROM socket] 
-
-ask jh if echo uses monitor calls...hi John, hope ur well. its tough times... ques, bens emu loads at 0000 so in rom socket once code loads it replaces monitor.. my ques is..does echo-Z80 make any monitor calls? [Hi there. Yeah weird times we're living right now. Echo is a replacement for the monitor and starts at zero. It has no dependencies on anything else.
-Whether it works is the problem to work out. It does in emulation but that's all I know so far. this book looks interesting. I hadn't read it before. It's from 1981 
+* put emu in rom socket, boot. loads code, so it loads at 0000. Is monitor is knocked out. what if code calls monitor ? ask ben.... ur notes say it loads code at 0000, uploading code will start there, and this means the monitor stop being there ?
+* [Yes] oh, ok, how to write code that calls the monitor ? [Use the EPROM emu in a different socket, with monitor in EPROM socket] 
+* ask JH if echo uses monitor calls. ques, BG emu loads at 0000 from rom socket, once code loads it replaces monitor.. my ques is..does your echo-Z80 make any monitor calls? 
+* [JH, Echo is a replacement for the monitor and starts at zero. It has no dependencies on anything else.
+Whether it works is the problem to work out. It does in emulation but that's all I know so far. 
+* [this book looks interesting. I hadn't read it before. It's from 1981 
 https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQnFgWzX0AC_text.pdf  
+* [It has an interest circuit in chapter 4 for single stepping the Z80. you wont be able to see the internal registers but it might help trace the program as it goes through the steps of setting up the 6850 ] 
+* I tried clocking the TEC-1 below 19k and it crashes, the spec for Z80 says can handle down to DC steps, but not sure what mine has issue
+* [Interesting. yeah I think you should be able to single step it. I think I did this way back in those days but I cant remember. Another possibility is to use JMON and I could change echo to run in RAM. I think it has single stepping] 
+* I didn't think of that. The idea of single stepping, could also add LEDS on ADD and DATA bus, that book is like a digital school. 
+* [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
 
-It has an interest circuit in chapter 4 for single stepping the Z80. you wont be able to see the internal registers but it might help trace the program as it goes through the steps of setting up the 6850 ] I tried clocking the TEC-1 below 19k and it crashes the spec for z80 says shud handle down to dc steps, but not sure what my issues was. [Interesting. yeah I think you should be able to single step it. I think I did this way back in those days but I cant remember. Another possibility is to use JMON and I could change echo to run in RAM. I think it has single stepping] I didn't think of that. in this idea of single stepping, also add light up the add and data bus with leds, that book is like a digital school. [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
+## Iterate
+* consider replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
+* hand enter hello.z80 hex into TEC-1 and nit sue EMU
 
-
-
-xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
-* next; replace expansion port with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
-
-
-
-* connect breadboard cct to tec1
-* hand enter hello.z80 hex into TEC-1
-
+* BG 7.3728 xtal board and BG Serial received. Was nice to meet you at Altronics Lidcombe that day
 
 
+**************last entry********************
 
-4. Forth test
-* compile Forth, back .bin
-* transfer over EMU
-* run Forth commands in terminal
 
-5. 9511 test
-* compile test 9511 code, make .bin  
-  * https://github.com/SteveJustin1963/tec-APUS/blob/master/9511.asm.
-* transfer over EMU
-* run tests
-
- 
-
+ 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
+5. Breadboard 9511 into circuit, re connect to TEC-1, smoke test
+5. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
+6. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
 
 ## Report, figures, tables
-* Speed test
-  * ASM code
-  * Forth code
-  * 9511 code
+7.  Speed test and tabulate
+* ASM math < Forth math < Forth + 9511 
+* Code cycles; ASM math > Forth math > Forth + 9511 
+* Code length; ASM math > Forth math > Forth + 9511 
  
 ## Results
-* Speed test
-  * ASM code
-  * Forth code
-  * 9511 code
+* ASM math < Forth math < Forth + 9511 
+* Code cycles; ASM math > Forth math > Forth + 9511 
+* Code length; ASM math > Forth math > Forth + 9511 
  
 ## Discuss objectively, scientific significance
  
@@ -221,11 +216,10 @@ xxxxxxxxx last entry  xxxxxxxxxxxxxxxxxxxxxx
 ## Acknowledgements
  
 ## References
-ref1 https://en.wikipedia.org/wiki/Instructions_per_second
+https://en.wikipedia.org/wiki/Instructions_per_second
+ https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
 
-ref2 https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
-
-ref3 https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
+https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
 
 http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
 
@@ -234,15 +228,14 @@ http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
 https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
 
 ## Iterate, new hypotheses or predictions
-other chips to try ?
-
+* The 9511 runs extremely hot, alternatives ?
+* try qubit, p-bit or stochastic processing 
+  * https://github.com/SteveJustin1963/tec-QUBIT
+  * https://github.com/SteveJustin1963/tec-STOCH
 
  
-# Software
+## Software
 https://gist.github.com/jhlagado/1e13592eb960ebf51b1f03d92b513d65?fbclid=IwAR3TMQrLdt7XEVX5LBaR_A39m542dwm0wIp5AXCRv4Ern9mq87VFVXVwxx0
-
-## Chat
-https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=286958434
 
 ## Appendix 1
 
