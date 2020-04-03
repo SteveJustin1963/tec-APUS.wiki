@@ -128,14 +128,16 @@ lo.z80.bin"
 * Ques, any ideas to check if 6850 chip I got is real or fake ? that's the other issue working up to testing then wasting time on a fake 
 * [BG clean it with acetone / nail polish remover, if it all comes off, then its fake, or at least re-branded.
 * [Is your xtal a baud freq?] not sure, my clock 4mhz goes into 6850 direct, JH said his code not dependant on clock, I ques thats weird. putty set to 9600, so maybe his code auto bauds, no idea 
-* [that chip im 99% sure needs a baud Z80 clock, ill look, his design must use the baud xtal...first hit was how to implement it in FPGA, clock must be 1,16 or 64 times the baud freq, so 4mhz will not work, or at least the freq will be so far out of whack the pc wont know whats going on] 
+* [that chip im 99% sure needs a baud Z80 clock, ill look, his design must use the baud xtal...first hit was how to implement it in FPGA, clock must be 1,16 or 64 times the baud freq, so 4mhz will not work, or at least the freq will be so far out of whack the pc wont know whats going on] . GS circuit shows 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89767375_482465632631749_5902936123147026432_n.png)
 
+
+* [yup, thats a baud xtal, 11.059mhz, 1.384mhz, my serial board comes with a 1.384mhz xtal for that exact reason, ] 
+* what should I do considering my TEC1 runs your 4Mhz board. 
+* [John’s stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal] * I ordered your serial board, pls send when you can, but GS design freq is 7.3728, faster than current 4Mhz, is that ok ? 
+* [hmmmm. yes and no, it depends on what chips you have fitted, for example, if your Z80 is a 6PEC it won't run reliably past 6Mhz, likewise for your eprom / sram / logic decoding] 
 xxx
-
-[yup, thats a baud xtal, 11.059mhz, 1.384mhz, my serial board comes with a 1.384mhz xtal for that exact reason, ] what shud I do consider tec1 runs 4mhz [johns stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal] well I order and paid for one, send when you can. ok ill drop one in. but GS design freq is 7.3728, faster than tec1 4m, is that ok ? [hmmmm. yes and no, it depends on what chips you have fitted, for example, if your z80 is a 6PEC it won't run reliably past 6mhz , likewise for your eprom/sram/logic decoding] 
-
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90470483_3003618259658629_4999888711945551872_n.png)
 
 all other chips need to match ? [if thats genuine, that'll be fine, eeprom emu is fast enough for 50mhz] I have a ram in there as well [sram should be fine I think] 
