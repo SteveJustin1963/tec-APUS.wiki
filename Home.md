@@ -50,9 +50,9 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 
 2. Breadboard
 * Make breadboard wiring. 
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
-
 * there's no pin on pcb, solder jumper lead to back of pcb.
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
 * am worried clock is too slow for baud rate. ask JH what baud rate is needed for test code and what clock speed its based on? The 4049 clock is low, mine around 29khz. 
