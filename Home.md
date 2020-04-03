@@ -49,7 +49,7 @@ AM9511 features
 
 3. Serial test
 * compile echo-Z80
-* transfer over EMU
+* transfer over https://github.com/SteveJustin1963/tec-EMU-BG
 * loop test, USB-TTL cable
 
 4. Firth test
@@ -69,52 +69,32 @@ AM9511 features
 2. Breadboard
 * Make breadboard wiring
 * invert /IORQ to make active high into 6850, there's no pin on pcb, solder jumper lead to back of pcb.
-* BG [4049 has 2 free, my xtal board none, u can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
+* [BG; 4049 has 2 free, my xtal board none, u can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
 * worried clock is too slow for baud rate. ask JH what baud rate is needed for test code and what clock speed its based on? The 4049 clock is low, mine around 29khz. 
-* JH [the code doesn't specify. The receiver is interrupt driven and the output will be as far (??) as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, eg his MS Basic ROM which has similar code]
+* [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as far (??) as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, eg his MS Basic ROM which has similar code]
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
 3. Serial test
-* get USB-TTL cable (FT232R or PL2303TA) from ebay
-* 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
-* current limit resistors ignore
-* insert to usb, PnP loads drivers, verify.. pass
-* message COMxx appears, mine says COM11..pass
-* also see device manager and C:cmd C:mode ..pass
-* Loopback test, load putty, link TX-RX (white green) cable, typing .. yes echo character to screen..pass
-* disconnect usb, connect tx rx, 5v ,gnd to 6850. 
-* compiled echo-Z80 
-  * https://github.com/jhlagado/echo-Z80   
-  * SERIALMODE equ 6850
-* compile creates .lst, .hex (intel) http://www.keil.com/support/docs/1584/ 
-* need .bin file, white list the site asm80.com, 
-* select "Download BIN", then main.z80.bin downloads to pc. 
-  * not Download SNA (https://www.reviversoft.com/file-extensions/sna )
-  * not Download TAP (https://www.worldofspectrum.org/formats.html ) 
-* made the bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin..pass
-xxx
-
-* transfer over EMU  https://github.com/SteveJustin1963/tec-ROM-EM-BG
-
+* use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but i ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. see device manager yes its there. see C:cmd C:mode, yes listed. 
+* loopback test, load putty, connect TX to RX (white green), typing anything.. echo character back to screen
+* disconnect usb, connect tx rx, 5v ,gnd to breadboard 6850. 
+* compiled echo-Z80 https://github.com/jhlagado/echo-Z80 with SERIALMODE equ 6850
+* compile creates .lst and .hex file , presume is intel, http://www.keil.com/support/docs/1584/ 
+* need .bin file, select Download BIN, then main.z80.bin downloads to pc after white list the site asm80.com
+* dont need SNA or TAP, https://www.reviversoft.com/file-extensions/sna , https://www.worldofspectrum.org/formats.html 
+* save bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin
+* powerup EMU and transfer 
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
-
-make pins for links
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
-
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
-
 
 * load driver and transfer ECHO file..worked..pass
 * placed emu into ram...wrong...needs to go in rom socket
-[BG - eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you need RAM, the eprom emulator only emulates the eprom, if you fit the emulator in the eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating, (with john's code) you'll need to get in touch with him, unless you have my serial board? not sure how that circuit works, haven't looked at it or the code, maybe start small to confirm the emulator is all good?]  
-* moving to rom socket, loose power means i have to reload the emu again ..yes
-* BG [yeah, it'll default to the mon1b/2 roms internally, that is the monitor running. if you have the reset line soldered to my emulator, and you load a rom to it, it'll restart and load the new rom, ok so whatever you pushed to it, is running, 
-it'll default to the mon1b/2 roms internally ]
-* reboot, load echo, ...good , putty, shows nothing, 
-* ask JH, emu code loaded, 6850 all wired in, putty running 9600, nothing echo back, i press a key down there is soft clicking in spk and leds faintly flash. [JH It should print out "Echo 2020" at the start.] run ECHO, load..yes
+* [BG eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you still need RAM, EMU only emulates eprom, if EMU in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. default to mon1b/2 roms internally, reset line to EMU then after code load it'll restart and load the new rom]
+* reboot, load echo, run putty 9600, shows nothing [JH It should print out "Echo 2020" at the start.] run ECHO, load..yes
 * check USB-TTL cable to 6850 port tx rx ..yes, putty com 11, nothing echo, hold key down, soft piping on speaker and all leds soft flashing 
 * [JH I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] what's the baud rate? [I don't know. Nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?] yep, usb to ttl cable driver loads as com11, changes but it's ok, loop test end of cable on itself worked. no Resistors in the line, straint onto tx tx of 6850, BG emu loaded ok, maybe async needs baud hard set, autoboarding is fancy code [Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the coms, number of bits, parity etc but this is Probably not the issue. So check out any debugging 6850 for rc2014. I'm not convinced the ACIA is working yet. Do you have a logic probe Better still an oscilloscope] yes both [You should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good. I'll make a program tonight which just outputs a single char over and over. If you can see that then we move on to input. It will be extremely simple so you could modify it] I press reset on the tec-1, nothing ? hung code ? [It should do nothing. It doesn't have a monitor] ok [We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of ram, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
 
