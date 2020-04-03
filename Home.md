@@ -9,8 +9,7 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 Forth, 9511, APU, 6850, UART, Z80, Putty, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
  
 ## Introduction
-The goal of running Forth on the TEC-1 will need a serial port and added maths ability to do serious work.
-I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and simple"...and the AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...and is still available and cheap”.  
+The goal of running Forth on the TEC-1 will need a fast serial port and added maths ability to do serious work. Rather than slow bitbang serial, which is possible, I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and simple" with a top throughput of 1mbits/ we will run at 115,200bps...and the old AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...and is still available and cheap” and runs hot as a soldering iron.  
 
 ## Observe and Question
 The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8x8 matrix. Adding a serial terminal will expand its visual display. With Forth, coding will be easier but sacrifice some speed. Adding an APU will improve math speed and simplify code. 
@@ -150,7 +149,7 @@ oh, right, my cro has clock measure built in, set trig so smooth and then it giv
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837910_604757340079419_6422182843006320640_n.png)
 
-[That's my clock board?] pin 6 z80 [But using my oscillator? Or TEC original] ur 4mg xtl [And without the CPU?] pull cpu out ? [Yeah] 3.99977mhz [Very odd! And your TEC is dead?] yep, no go with orig rom an dno go emu [What's on the 7seg?] blank, hit rest, no 0800 or 0900, with cpu in of cors , I thought I cooked the emu, but after try orig rom, weird [Best guess KB IC or address decoder , KB has the clk going to it] which pin ? [ Not sure, in bed. Should be in the schematics? Or maybe not... I remember cap pads for low and high speed clks] pin 5 6 has caps, 7 is bounce mask [Ok It's confusing why the clock is halving, Unless....An address line is shorted. Is the clk still a square wave?] yes with cpu out or in- is square, 5 p-p [Sooooo weird! A xtal doesn't usually just change its freq. Either way, it's not the issue] ok so buzz out the address lines ? ill pull thr ram and rom and put in my NOP chip with the cpu [Sounds like a plan. With NOPs you should see freq /2 4,8 etc, Check RST, NMI, int, halt]
+[That's my clock board?] pin 6 z80 [But using my oscillator? Or TEC original] ur 4mg xtl [And without the CPU?] pull cpu out ? [Yeah] 3.99977mhz [Very odd! And your TEC is dead?] yep, no go with orig rom and no go emu [What's on the 7seg?] blank, hit rest, no 0800 or 0900, with cpu in of cors , I thought I cooked the emu, but after try orig rom, weird [Best guess KB IC or address decoder , KB has the clk going to it] which pin ? [ Not sure, in bed. Should be in the schematics? Or maybe not... I remember cap pads for low and high speed clks] pin 5 6 has caps, 7 is bounce mask [Ok It's confusing why the clock is halving, Unless....An address line is shorted. Is the clk still a square wave?] yes with cpu out or in- is square, 5 p-p [Sooooo weird! A xtal doesn't usually just change its freq. Either way, it's not the issue] ok so buzz out the address lines ? ill pull the ram and rom and put in my NOP chip with the cpu [Sounds like a plan. With NOPs you should see freq /2 4,8 etc, Check RST, NMI, int, halt]
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89913630_1425447987631079_9043715582087659520_n.png)
 
@@ -190,7 +189,7 @@ if I do one upload it will work then kill the driver off, here goes, nope failed
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89767375_482465632631749_5902936123147026432_n.png)
 
-[yup, thats a baud xtal, 11.059mhz, 1.384mhz, my serial board comes with a 1.384mhz xtal for that exact reason, ] wht sud I do consider tec1 runs 4mhz [johns stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal] well I order and paid for one, send when you can. ok ill drop one in. but GS design freq is 7.3728, faster than tec1 4m, is that ok ? [hmmmm. yes and no, it depends on what chips you have fitted, for example, if your z80 is a 6PEC it won't run reliably past 6mhz , likewise for your eprom/sram/logic decoding] 
+[yup, thats a baud xtal, 11.059mhz, 1.384mhz, my serial board comes with a 1.384mhz xtal for that exact reason, ] what shud I do consider tec1 runs 4mhz [johns stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal] well I order and paid for one, send when you can. ok ill drop one in. but GS design freq is 7.3728, faster than tec1 4m, is that ok ? [hmmmm. yes and no, it depends on what chips you have fitted, for example, if your z80 is a 6PEC it won't run reliably past 6mhz , likewise for your eprom/sram/logic decoding] 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90470483_3003618259658629_4999888711945551872_n.png)
 
