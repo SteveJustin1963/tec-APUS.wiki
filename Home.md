@@ -64,12 +64,13 @@ AM9511 features
 
 ## Test Journal
 1. Use GS design, adapt to TEC-1
-* use GS design per Firth readme.md
-* https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
-* check missing lines, done. 
+Use " hardware arrangement designed by Grant Searle. See the circuit diagram below and note how the 6850 ACIA chip is wired up"  https://github.com/jhlagado/firth for 
+
+Make Schem.. https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 
 2. Breadboard
-* wire up, connect to tec-1. 
+Make prototype, and connect to TEC-1.
+ 
   * solder control lines to block of 20 above the speed pot, from jumper points over to block of 20. 
   * 1=/INT (white square), which pins is 2? 
   * read https://github.com/KiCad/kicad-library/issues/1451. 
