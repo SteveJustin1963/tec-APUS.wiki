@@ -80,7 +80,7 @@ https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 
 * load driver and transfer ECHO file..worked..pass
-* placed emu into ram...wrong...needs to go in rom socket
+* placed EMU into RAM...oops, needs to go into ROM socket unless you don’t need RAM
 * [BG eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you still need RAM, EMU only emulates eprom, if EMU in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. Default to MON1B/2 ROMS internally, and with reset line to EMU, after code loads it'll restart and load the new ROM image]
 * reboot, load echo, run putty 9600, shows nothing 
 * [JH It should print out "Echo 2020" at the start. I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] 
