@@ -42,10 +42,10 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 6. Test all 9511 features, 14 floating point instructions, in 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
  
 
-## Test Journal
-1. Use circuit diagram in https://github.com/jhlagado/Forth 
+##  Journal
+1. Used circuit diagram in https://github.com/jhlagado/Forth 
 * https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
-* invert /IORQ to make active high into 6850, 
+* Invert /IORQ to active high pass to 6850 
 * [BG; 4049 has 2 free, my xtal board none, u can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its nothing a BC547 and two resistors couldn't handle] 
 
 2. Breadboard
