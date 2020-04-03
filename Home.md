@@ -190,7 +190,7 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 * BG 7.3728 xtal board and BG Serial received. Was nice to meet you at Altronics Lidcombe that day
 
 
-**************last entry********************
+LAST ENTRY
 
 
 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
