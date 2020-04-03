@@ -191,6 +191,8 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 
 
 **************last entry********************
+
+
 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
 5. Breadboard 9511 into circuit, re connect to TEC-1, smoke test
 * suspect clock rate is way too fast, need a divider circuit. Iterate 
