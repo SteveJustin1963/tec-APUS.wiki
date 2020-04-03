@@ -9,8 +9,12 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 APU, UART, 9511, 6850, Floating-point
  
 ## Introduction
-A PCB add-on for the TEC-1 with Arithmetic Processing Unit using the AM9511 and a 6850 (MC68B50P) Serial I/O Controller (DIP-24) UART.
-"The Am9511 Arithmetic Processing Unit (APU) is a monolithic MOS/LSI device that provides high performance fixed and floating point arithmetic and a variety of floating point trigonometric and mathematical operations. It may be used to enhance the computational capability of a wide variety of processor-oriented systems." (data sheet)” . “The best part of this chip is it’s still available and cheap”.
+
+The goal of running Forth in the TEC-1 will need a serial port and added maths ability to do serious work.
+
+I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and simple"...and the AM9511 Arithmetic Processing Unit...floating point trigonometric and mathematical operations...to enhance a wide variety of processor-oriented systems... and is still available and cheap”.
+
+
 
 ## Observe and Question
 Not only do we need a serial port to talk to tecFORTH aka Johns Firth of Forth, assuming that's the easy part (never is), we want to also speed up math functions in forth as we lose some speed running Forth. Did I mention all the code becomes very small and efficient. 
