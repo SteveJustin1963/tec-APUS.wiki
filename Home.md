@@ -18,8 +18,8 @@ I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and
 ## Observe and Question
 The TEC-1 has a limmited display using the LED readout, LCD DAT display and the 8x8 matrix. Adding a serial terminal will expand its visual display. With Forth, coding will be easier but sacrifice some speed. Adding an APU will improve math speed and simplify code. 
 
-## comparisons of CPU speed (ref1); 
-* Z80, 0.580 MIPS at 4.000 MHz
+## Comparisons of CPU speed (ref1); 
+* Z80, 0.580 MIPS at 4.000 MHz, will be increased to over 7mhz for 
 * 6502, 0.430 MIPS at 1.000 MHz, if this was 4 times fast, then is it better than the Z80? well no, Z80 has a better instruction set, maybe..
 * 6809, 0.420 MIPS at 1.000 MHz, better instruction set for sure, well look at this in https://github.com/SteveJustin1963/tec-6809
 * 8086, 0.330 MIPS at 5.000 MHz, forget it
