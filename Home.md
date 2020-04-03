@@ -134,16 +134,26 @@ lo.z80.bin"
 
 * [yup, thats a baud xtal, 11.059mhz, 1.384mhz, my serial board comes with a 1.384mhz xtal for that exact reason, ] 
 * what should I do considering my TEC1 runs your 4Mhz board. 
-* [John’s stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal] * I ordered your serial board, pls send when you can, but GS design freq is 7.3728, faster than current 4Mhz, is that ok ? 
+* [John’s stuff works on a simulator because its simulated, use my serial board 🙂, or drop in a baud xtal].
+
+* I ordered your serial board, pls send when you can, but GS design freq is 7.3728, faster than current 4Mhz, is that ok ? 
 * [hmmmm. yes and no, it depends on what chips you have fitted, for example, if your Z80 is a 6PEC it won't run reliably past 6Mhz, likewise for your eprom / sram / logic decoding] 
-xxx
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90470483_3003618259658629_4999888711945551872_n.png)
 
-all other chips need to match ? [if thats genuine, that'll be fine, eeprom emu is fast enough for 50mhz] I have a ram in there as well [sram should be fine I think] 
+* Do all other chips need to match ? [if thats genuine, that'll be fine, eeprom emu is fast enough for 50mhz] I have a ram in there as well [sram should be fine I think] 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89374721_196179325152221_1237691110919241728_n.png) 
 
-[70ns should be ok, ~15mhz] so keep the 4mhz main clock and feed baud clk to 6850 indepently? [you can't with that chip, the entire system must run at the same frequency, which is why I prefer a cpld implementation, there is no way for you to run slower clock speeds without breaking serial comms] can you make me a upgraded xtl drop in for that baud freq ? [I have 14.7456mhz xtals here I could pop on a board, which would double the baud of whatever the code you're running is supposed to output] the tec1 will die at high rate ? [ill try one here see if the tec boots, it won't die, it just wont boot if there's an issue, i'll pop in a 10pec, and test it, Success, 10pec CPU, 70ns sram, emulator board..(works)] 
+* [70ns should be ok, ~15mhz] so keep the 4mhz main clock and feed baud clk to 6850 indepently? 
+
+* [you can't with that chip, the entire system must run at the same frequency, which is why I prefer a CPLD implementation, there is no way for you to run slower clock speeds without breaking serial comms]
+* can you make me an upgraded xtal drop in for that baud freq ? 
+* [I have 14.7456mhz xtals here I could pop on a board, which would double the baud of whatever the code you're running is supposed to output] 
+* will the tec1 will die at high rate ? 
+* [ill try one here see if the tec boots, it won't die, it just wont boot if there's an issue, i'll pop in a 10pec, and test it….Success, 10pec CPU, 70ns sram, emulator board..(works)] 
+
+xxx
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89693502_188955612528196_3403526402555772928_n.jpg)
 
