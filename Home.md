@@ -36,7 +36,7 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 ## Method
 1. Using GS design, adapt to TEC-1 and make easyEDA drawing, share
 2. Breadboard, wire up, connect to TEC-1, smoke test
-3. Serial test, JH test UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then loop test “echo-Z80”
+3. Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then loop test “echo-Z80”
 4. Forth test, compile Forth, transfer over EMU, run Forth commands in terminal
 5. 9511 test, compile 9511 test code, transfer over EMU, run test
 6. Test all 9511 features, 14 floating point instructions, in 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
@@ -51,14 +51,13 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 2. Breadboard
 * Make breadboard wiring. 
 * there's no pin on pcb, solder jumper lead to back of pcb.
-
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
-* am worried clock is too slow for baud rate. ask JH what baud rate is needed for test code and what clock speed its based on? The 4049 clock is low, mine around 29khz. 
+3. Serial test
+* Is clock rate too low for baud rate? ask JH what baud rate is needed for test code and what clock speed its based on? The 4049 clock is low, mine around 29khz. 
 * [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as far (??) as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check out the Grant Searle page, eg his MS Basic ROM which has similar code]
 
-3. Serial test
 * use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but i ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed. 
 * load https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
 * loopback test, connect TX to RX (white green), typing anything.. echo character back to screen
@@ -66,7 +65,7 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 * compiled echo-Z80 https://github.com/jhlagado/echo-Z80 with SERIALMODE equ 6850
 * compile creates .lst and .hex file , presume is intel, http://www.keil.com/support/docs/1584/ 
 * need .bin file, select Download BIN, then main.z80.bin downloads to pc after white list the site asm80.com
-* dont need SNA or TAP, https://www.reviversoft.com/file-extensions/sna , https://www.worldofspectrum.org/formats.html 
+* don't need SNA or TAP, https://www.reviversoft.com/file-extensions/sna , https://www.worldofspectrum.org/formats.html 
 * save bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin
 * powerup EMU and transfer 
 
@@ -123,7 +122,7 @@ USB Hardware not found
 
 C:\Users\steve>
 
-* Ask BG; i don't know why driver for emu wont load, i reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43) [BG What windows version? ] 7 64 bit, worked yesterday and this morning [What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware?] is that the driver for emu? [The firmware file I uploaded. If you didn't download it then that's not the issue] nope, i didn't, emu boots 0900 and 0800 [Same USB port? Usb2.0? ] yes [And the cable is fine / USB socket not torn off?] still sitting on bench, no mechanical stress [Perhaps unplug it from the pcb? Very unusual. The CPU is running so it must be the USB port or cable] ill unistall and redoit, it just cant see hw. i noticed at some stage it would not reboot, i had to cycle the pc psu
+* Ask BG; i don't know why driver for emu wont load, i reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43) [BG What windows version? ] 7 64 bit, worked yesterday and this morning [What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware?] is that the driver for emu? [The firmware file I uploaded. If you didn't download it then that's not the issue] nope, i didn't, emu boots 0900 and 0800 [Same USB port? Usb2.0? ] yes [And the cable is fine / USB socket not torn off?] still sitting on bench, no mechanical stress [Perhaps unplug it from the pcb? Very unusual. The CPU is running so it must be the USB port or cable] ill uninstall and redoit, it just cant see hw. i noticed at some stage it would not reboot, i had to cycle the pc psu
 [If it's not in device manager, the software won't talk to it. Try in another PC? You could also probe resistance from the USB cable to the maple board] ok trying [Oh dual power?, Power the emu first] power only coming into emu, try https://freeusbanalyzer.com/ or  http://www.sysnucleus.com/ disconnect usb hub and put emu direct to pc usb, it works! see usb message diver load ok. wtf. put hub back in, and it still works. omg. flaky. skip usb trace, trying hello.z80 again...fail
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/314953.png)
@@ -279,6 +278,8 @@ https://gist.github.com/jhlagado/1e13592eb960ebf51b1f03d92b513d65?fbclid=IwAR3TM
 
 ## Chat
 https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=286958434
+
+
 
 
 
