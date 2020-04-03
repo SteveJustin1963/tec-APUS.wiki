@@ -63,24 +63,20 @@ AM9511 features
 
 
 ## Test Journal
-1. Use GS design, adapt to TEC-1
-Use " hardware arrangement designed by Grant Searle. See the circuit diagram below and note how the 6850 ACIA chip is wired up"  https://github.com/jhlagado/firth for 
+Use GS design, adapt to TEC-1
+Use "hardware arrangement by Grant Searle. See circuit diagram below ..6850 ACIA chip is wired up"  https://github.com/jhlagado/firth 
 
-Make Schem.. https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
+Make schematic https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
 
 2. Breadboard
-Make prototype, and connect to TEC-1.
- 
-  * solder control lines to block of 20 above the speed pot, from jumper points over to block of 20. 
-  * 1=/INT (white square), which pins is 2? 
-  * read https://github.com/KiCad/kicad-library/issues/1451. 
-  * found short cct's between pin 1-2, 3-4, etc. cut stupid links. board damaged. repairing.  
-  * connect tec-APUS to tec-1. lifted tracks. repairing 
-  * i need to plug EMU into the expansion sock and also draw all those pins over to the breadboard, can't do both, need jumper pin rows off top of EMU.
+Make prototype, and connect to TEC-1. 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4213.jpg)
+
+xxxxxxx
+
 
 *  I need to run /IORQ into the 6850 inverted, there's no pin on the pcb, has the 4049 or your 4mhz plug in got a free inverter. The 6850 takes active high. guessing yes. 
 
