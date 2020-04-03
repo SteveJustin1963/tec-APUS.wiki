@@ -9,11 +9,8 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 APU, UART, 9511, 6850, Floating-point
  
 ## Introduction
-
 The goal of running Forth on the TEC-1 will need a serial port and added maths ability to do serious work.
-
 I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and simple"...and the AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...and is still available and cheap”.  
-
 
 ## Observe and Question
 The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8x8 matrix. Adding a serial terminal will expand its visual display. With Forth, coding will be easier but sacrifice some speed. Adding an APU will improve math speed and simplify code. 
@@ -25,30 +22,25 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 * 8086, 0.330 MIPS at 5.000 MHz
 * 8051, 1 instruction /cycle, 50 Mips at 50 MHz
 
-## AM9511 features
-* 14 floating point instructions, 32 bit double precision
-* ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
-
-
-
 ## Theory - Testable
-* Speed;          ASM math < Forth math < Forth +9511 
+* MIPS Speed; ASM math < Forth math < Forth +9511 
 * Code cycles; ASM math > Forth math > Forth +9511 
 * Code length; ASM math > Forth math > Forth +9511 
 * Easier use of  https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC
-
  
 ## Prediction
-* Reduced code execution time (Forth + 9511) < ASM 
-* Reduced RAM use
-
+* Forth +9511 has highest MIPS
+* Forth +9511 has least code length thus code cycles
+* Easiest algorithms using Forth-SCIENTIFIC
  
 ## Method
 1. Using GS design, adapt to TEC-1 and make easyEDA drawing, share
 2. Breadboard, wire up, connect to TEC-1, smoke test
 3. Serial test, JH test UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then loop test “echo-Z80”
 4. Forth test, compile Forth, transfer over EMU, run Forth commands in terminal
-5. 9511 test, compile 9511 test code, transfer over EMU, run test 
+5. 9511 test, compile 9511 test code, transfer over EMU, run test
+6. Test all 9511 features, 14 floating point instructions, in 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
+ 
 
 ## Test Journal
 1. Use circuit diagram in https://github.com/jhlagado/Forth 
