@@ -6,7 +6,7 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
  
  
 ## Abstract
-9511, APU, 6850, UART, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
+Forth, 9511, APU, 6850, UART, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
  
 ## Introduction
 The goal of running Forth on the TEC-1 will need a serial port and added maths ability to do serious work.
