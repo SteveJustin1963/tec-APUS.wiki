@@ -124,7 +124,7 @@ http://www.summitdata.com/blog/uart-flow-control-rtscts-necessary-proper-operati
 s\z80upload.exe" "C:\Users\steve\Documents\Talking Electronics\tec-APUS\echo\hel
 lo.z80.bin"
 
-* Got error, USB Hardware not found…appendix 1 ...fixed [back on track!] Finally, lol, thanks for your  help. 
+* Got error, USB Hardware not found…appendix 1 ...fixed [BG back on track!] Finally, lol, thanks for your help. 
 * Ques, any ideas to check if 6850 chip I got is real or fake ? that's the other issue working up to testing then wasting time on a fake 
 * [BG clean it with acetone / nail polish remover, if it all comes off, then its fake, or at least re-branded.
 * [Is your xtal a baud freq?] not sure, my clock 4mhz goes into 6850 direct, JH said his code not dependant on clock, I ques thats weird. putty set to 9600, so maybe his code auto bauds, no idea 
@@ -185,9 +185,8 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 
 ## Iterate
 * consider replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
-* hand enter hello.z80 hex into TEC-1 and nit sue EMU
-
-* BG 7.3728 xtal board and BG Serial received. Was nice to meet you at Altronics Lidcombe that day
+* hand enter hello.z80 hex into TEC-1 and rather than use EMU
+* [BG 7.3728 xtal board and BG Serial received.] Was nice to meet you at Altronics Lidcombe that day
 
 
 LAST ENTRY
