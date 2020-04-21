@@ -182,11 +182,9 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 * [Interesting. yeah I think you should be able to single step it. I think I did this way back in those days but I cant remember. Another possibility is to use JMON and I could change echo to run in RAM. I think it has single stepping] 
 * I didn't think of that. The idea of single stepping, could also add LEDS on ADD and DATA bus, that book is like a digital school. 
 * [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
-
-## Iterate
-* consider replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380] 
-* hand enter hello.z80 hex into TEC-1 and rather than use EMU
+* consider hand enter hello.z80 hex into TEC-1 and rather than use EMU
 * [BG 7.3728 xtal board and BG Serial received.] Was nice to meet you at Altronics Lidcombe that day
+* replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380]. ends need sandpaper reduction as last hole plastic casing 
 
 
 LAST ENTRY
