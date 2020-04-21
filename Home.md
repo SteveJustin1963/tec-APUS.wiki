@@ -186,6 +186,7 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 * [BG 7.3728 xtal board and BG Serial received.] Was nice to meet you at Altronics Lidcombe that day
 * replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380]. ends need sandpaper reduction as last hole plastic casing full width, when butt together wont fit. if plug in to rhs covers z80 and signal pins, if lhs covers ram and slightly onto rom rocket.
 
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/db1.png)
 
 --------------------21/4/2020---------------------------
 
