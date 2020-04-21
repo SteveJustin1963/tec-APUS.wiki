@@ -184,7 +184,7 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 * [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
 * consider hand enter hello.z80 hex into TEC-1 and rather than use EMU
 * [BG 7.3728 xtal board and BG Serial received.] Was nice to meet you at Altronics Lidcombe that day
-* replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380]. ends need sandpaper reduction as last hole plastic casing 
+* replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380]. ends need sandpaper reduction as last hole plastic casing full width, when butt together wont fit. now plug on board covers signal pins around z80.
 
 
 LAST ENTRY
