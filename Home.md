@@ -187,8 +187,11 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 * replace expansion port pins with  4 x 6 Pin 11mm Stackable Header Socket [Altronics - P5380]. ends need sandpaper reduction as last hole plastic casing full width, when butt together wont fit. if plug in to rhs covers z80 and signal pins--no good, if lhs, covers ram and 3mm over rom socket--better.
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/db1.png)
+* cut tracks on pin header on tec1 so can make jumper points for z80 signals
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478.jpg)
 
---------------------21/4/2020---------------------------
+
+--------------------23/4/2020---------------------------
 
 
 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
