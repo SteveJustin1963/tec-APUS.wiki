@@ -189,9 +189,8 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/db1.png)
 * cut tracks on pin header on tec1 so can make jumper points for z80 signals
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478b.jpg)
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478c.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478d.jpg)
---------------------23/4/2020---------------------------
+XXXXXXXXXX--------------------23/4/2020---------------------------
 
 
 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
