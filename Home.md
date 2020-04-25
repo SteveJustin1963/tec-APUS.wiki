@@ -195,6 +195,11 @@ proto board progress
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4484.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4485.jpg)
 
+* add MAX3232 TTL-RS232 (5v-9v) Converter DB9 pcb, add 2 nuts
+* add header male 2.52 2x10
+* need 12 volt regulator for 9511
+
+
 
 XXXXXXXXXX-------------------- LAST ENTRY ---------------------------
 
