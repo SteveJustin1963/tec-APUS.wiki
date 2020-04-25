@@ -192,6 +192,7 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478d.jpg)
 
 proto board progress
+
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4484b.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4485b.jpg)
 
