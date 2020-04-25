@@ -192,8 +192,8 @@ https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQn
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478d.jpg)
 
 proto board progress
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4484.jpg)
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4485.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4484b.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4485b.jpg)
 
 * add MAX3232 TTL-RS232 (5v-9v) Converter DB9 pcb, add 2 nuts
 * add header male 2.52 2x10
