@@ -198,7 +198,10 @@ proto board progress
 
 * add MAX3232 TTL-RS232 (5v-9v) Converter DB9 pcb, add 2 nuts
 * add header male 2.52 2x10
-* need 12 volt regulator for 9511
+* need 12 volt regulator for 9511, or MT3608 Step-Up Adjustable DC-DC Switching Power Module Boost Converter AU Stock
+AU $5.99. go for later. 
+
+https://easyeda.com/Little_Arc/MT3608
 
 
 
