@@ -243,7 +243,8 @@ XXXXXXXXXX-------------------- LAST ENTRY ---------------------------
  
 ## References
 https://en.wikipedia.org/wiki/Instructions_per_second
- https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
+
+https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
 
 https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
 
@@ -254,6 +255,8 @@ http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
 https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
 
 https://feilipu.me/2017/02/22/characterising-am9511a-1-apu/
+
+https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
 
 ## Iterate, new hypotheses or predictions
 * The 9511 runs extremely hot, alternatives ?
