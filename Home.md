@@ -258,6 +258,8 @@ https://feilipu.me/2017/02/22/characterising-am9511a-1-apu/
 
 https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
 
+https://github.com/SteveJustin1963/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
+
 ## Iterate, new hypotheses or predictions
 * The 9511 runs extremely hot, alternatives ?
 * try qubit, p-bit or stochastic processing 
