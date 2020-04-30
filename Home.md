@@ -253,6 +253,8 @@ http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
 
 https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
 
+https://feilipu.me/2017/02/22/characterising-am9511a-1-apu/
+
 ## Iterate, new hypotheses or predictions
 * The 9511 runs extremely hot, alternatives ?
 * try qubit, p-bit or stochastic processing 
