@@ -1,4 +1,4 @@
-Welcome to the 16.3-tecAPUS wiki!
+Welcome to the 16.3-tec-APUS wiki!
 The tecAPUS Arithmetic and UART addon for the TEC-1.
     
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/mc6850.png)
