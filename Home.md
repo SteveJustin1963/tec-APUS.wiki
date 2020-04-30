@@ -180,7 +180,7 @@ Whether it works is the problem to work out. It does in emulation but that's all
 * [this book looks interesting. I hadn't read it before. It's from 1981 
 https://ia800109.us.archive.org/4/items/BuildYourOwnZ80ComputerSteveCiarcia/mVQnFgWzX0AC_text.pdf  
 * [It has an interest circuit in chapter 4 for single stepping the Z80. you wont be able to see the internal registers but it might help trace the program as it goes through the steps of setting up the 6850 ] 
-* I tried clocking the TEC-1 below 19k and it crashes, the spec for Z80 says can handle down to DC steps, but not sure what mine has issue
+* I tried clocking the TEC-1 below 19k and it crashes, the spec for Z80 says can handle down to DC steps, but not sure why mine has issues
 * [Interesting. yeah I think you should be able to single step it. I think I did this way back in those days but I cant remember. Another possibility is to use JMON and I could change echo to run in RAM. I think it has single stepping] 
 * I didn't think of that. The idea of single stepping, could also add LEDS on ADD and DATA bus, that book is like a digital school. 
 * [I am pretty certain I did some single stepping on my code, pre the TEC-1, older prototypes]
