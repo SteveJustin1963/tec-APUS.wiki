@@ -207,6 +207,8 @@ https://easyeda.com/Little_Arc/MT3608
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478f.jpg)
 
+buzzing out wiring
+
 
 
 
