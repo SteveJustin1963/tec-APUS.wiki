@@ -208,11 +208,9 @@ https://easyeda.com/Little_Arc/MT3608
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478f.jpg)
 
 buzzing out wiring
+3march
 
-
-
-
-XXXXXXXXXX-------------------- LAST ENTRY ---------------------------
+ ==============================
 
 
 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
