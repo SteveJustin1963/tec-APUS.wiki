@@ -222,7 +222,7 @@ https://easyeda.com/editor#id=3d24ea11f2c34d8e9d85bcebfb973e56|ae71a3a950394ad6b
 
 
 
- ==============================
+ =============last entry=================
 
 
 4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
