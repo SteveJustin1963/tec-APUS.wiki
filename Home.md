@@ -207,9 +207,9 @@ https://easyeda.com/Little_Arc/MT3608
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478f.jpg)
 
-3may; buzzing out wiring on proto, its a rat nest. still missing wires.
+3may; buzzing out wiring on proto, its a rat nest. still missing wires. add on edge 5-12v upconverter.
 
-made 3 versions of circuit
+4may; made 3 versions of circuit
 * expansion socket, no 12v, 2x10 header
 https://easyeda.com/editor#id=f38afcc535a449c0b98ccadf3163fde4|168b2ab94c0d4a5989f5c65697ab6b62
 
