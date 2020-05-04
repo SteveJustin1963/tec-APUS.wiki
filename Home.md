@@ -207,8 +207,20 @@ https://easyeda.com/Little_Arc/MT3608
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478f.jpg)
 
-buzzing out wiring
-3march
+3may; buzzing out wiring on proto, its a rat nest. still missing wires.
+
+made 3 versions of circuit
+* expansion socket, no 12v, 2x10 header
+https://easyeda.com/editor#id=f38afcc535a449c0b98ccadf3163fde4|168b2ab94c0d4a5989f5c65697ab6b62
+
+* expansion socket, with 12v, 2x10 header
+https://easyeda.com/editor#id=3f4140b2c93240a8af22c56c6d2cfec7|06d51f6f9d4a4724b41f7f9d1ab8b669
+
+* expansion and z80 socket, with 12v, no 2x10 header
+https://easyeda.com/editor#id=3d24ea11f2c34d8e9d85bcebfb973e56|ae71a3a950394ad6b027669fff718024
+
+
+
 
  ==============================
 
