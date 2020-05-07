@@ -219,8 +219,10 @@ https://easyeda.com/editor#id=3f4140b2c93240a8af22c56c6d2cfec7|06d51f6f9d4a4724b
 * expansion and z80 socket, with 12v, no 2x10 header
 https://easyeda.com/editor#id=3d24ea11f2c34d8e9d85bcebfb973e56|ae71a3a950394ad6b027669fff718024
 
+7 may
 
-
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/7-5.1.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/7-5.2.jpg)
 
  =============last entry=================
 
