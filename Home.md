@@ -82,15 +82,9 @@ MIPS of <, >, less, greater, compare asm code vs forth code vs APU
   - expansion socket is 1000-17FF, 
 - you still need RAM, EMU only emulates eprom, 
 - if EMU is in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. Default to MON1B/2 ROMS internally, and with reset line to EMU, after code loads it'll restart and load the new ROM image" (BG)
-
-* reboot, load echo, run putty 9600, shows nothing 
-* [JH It should print out "Echo 2020" at the start. I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] 
-* What's the baud rate? [I don't know, nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?] Yes, USB to TTL cable, driver loads as COM11, loop test cable only worked. I then run straight into tx tx of 6850 with no resistors. EMU loaded ok, maybe async needs baud hard set, autobauding is fancy code 
-* [Basically the circuit is the same as the Grant Searle one used to boot basic, Not sure what the settings are for the COMs, number of bits, parity etc but this is probably not the issue. So check out any debugging 6850 for RC2014. 
-* [I'm not convinced the ACIA is working yet. Do you have a logic probe. Better still an oscilloscope, should see bits on the line. You can see the code does the right thing in the emulator. Unfortunately that's a simplified scenario. We could write a much simpler program that just wrote to the output some characters. Classic problem of too many things to go wrong, too many variables. And I guess the 6850 is good. 
-* [ I'll make a program which just outputs a single character over and over. If you can see that then we move on to input. It will be extremely simple so you could modify it.
-* I press reset on the TEC-1, nothing ? hung code ? [It should do nothing. It doesn't have a monitor. We can add code to display stuff but the idea is to be really simple. 
-* [One possible issue is the RAM_SIZE was set too big. Unless you changed it, it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of RAM, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
+- reboot, load echo, run putty 9600, shows nothing 
+- "It should print out "Echo 2020", not convinced the ACIA is working yet. use logic probe/oscilloscope, should see bits on the line. code does the right thing in emulator-simplified scenario. could write simpler program just wrote output some characters. too many variables. guess 6850 is good." (JH) 
+- I press reset on the TEC-1, nothing ? hung code ? "It should do nothing. It doesn't have a monitor. We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it, it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of RAM, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
   * ROM_SIZE        equ     $800
   * RAM_SIZE        equ     $800      
 
