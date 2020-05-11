@@ -9,13 +9,18 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 Forth, 9511, APU, 6850, UART, Z80, Putty, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
  
 ## Introduction
-The goal of running Forth on the TEC-1 will need a fast serial port and added maths ability to do serious work. Rather than slow bitbang serial, which is possible, I chose the MC6850 Serial I/O Controller ..."a classic Motorola chips ...old and simple" with up to 1.0 Mbps transmission, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16) ...and the old AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...its still available and cheap” and runs as hot as a dog. 
+with the goal of running Forth on the TEC-1 will need a fast serial port, some added maths support is welcome to more serious work. bitbang serial is an option, not explored yet, chose MC6850 Serial I/O Controller pre GS and JH advice.  
+- its a "a classic Motorola chips ...old and simple" with up to 1.0 Mbps transmission, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16) 
+- and the old AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...its still available and cheap” and runs as hot as a dog. 
 
 ## Observe and Question
-The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8x8 matrix. Adding a serial terminal will expand its visual display. With Forth, coding will be easier but sacrifice some speed. Adding an APU will improve math speed and simplify code. 
+The TEC-1 has a limited display with LED and LCD current maybe VGA or vector display later. a serial terminal expands the output and is needed by forth anyway. Adding a APU should help improve math speed and simplify code. 
 
 ## Comparisons of CPU
-* Z80, 0.580 MIPS at 4.000 MHz, 1.069 MIPS at 7.3728 MHz 
+- published spec Z80, 0.580 MIPS at 4.000 MHz, will use 7.3728 MHz clk so uart is in spec, 
+new mips is 7.3728/4*0.580=1.0691
+
+- other cpus 
 * 6502, 0.430 MIPS at 1.000 MHz
 * 6809, 0.420 MIPS at 1.000 MHz
 * 8086, 0.330 MIPS at 5.000 MHz
