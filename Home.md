@@ -34,12 +34,12 @@ The TEC-1 has a limited display using the LED readout, LCD DAT display and the 8
 * Easier algorithms using Forth-SCIENTIFIC library
  
 ## Method
-1. Using Grant Searls design for uart, adapt to TEC-1, draw easyEDA
-2. Breadboard UART cct only, connect to TEC-1, smoke test
-3. Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then run “echo-Z80”. At this stage don't expect it to work, need to integrate and examine with logic analyser till perfect.
-4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
-5. 9511; consider whole design, find usage examples and adapt to tec1, eg see pin 17 maybe use for /nmi ? 
-* Breadboard 9511 circuit, connect to TEC-1, smoke test
+1. use Grant Searls uart cct 
+2. consider www docs for 9511 cct 
+- easyEDA
+3. bulld proto
+Serial test, JH’s UART test code “echo-Z80”, compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then run “echo-Z80”. At this stage don't expect it to work, need to integrate and examine with logic analyser till perfect.
+4. Breadboard 9511 circuit, connect to TEC-1, smoke test
 6. 9511 test code, compile ASM code, transfer to EMU, run test, iterate develope low level test till all pass.
 7. develope 9511 Forth code, test all features, 
 * 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
@@ -231,19 +231,12 @@ i have made so many mistakes on the wiring its taking more effort to correct the
  =============last entry=================
 
 
-4. When serial port works we can test Forth, compile Forth, transfer over EMU, run Forth commands in terminal.
-5. Breadboard 9511 into circuit, re connect to TEC-1, smoke test
-* suspect clock rate is way too fast, need a divider circuit. Iterate 
-
-6. 9511 test, compile 9511 ASM code, transfer over to EMU, run test
-7. Test 9511 with Forth code, test all features, 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
-8. Speed Test
-  * ASM math < Forth math < Forth + 9511 
-  * Code cycles; ASM math > Forth math > Forth + 9511 
-  * Code length; ASM math > Forth math > Forth + 9511 
+4. test serial 
+5. 9511 test
+6. Speed Test
 
 ## Report, figures, tables
-8. Speed Test
+7. Speed Test
 * ASM math < Forth math < Forth + 9511 
 * Code cycles; ASM math > Forth math > Forth + 9511 
 * Code length; ASM math > Forth math > Forth + 9511 
