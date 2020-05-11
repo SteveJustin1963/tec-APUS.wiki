@@ -23,6 +23,8 @@ new mips is 7.3728/4*0.580=1.0691
 * 6809, 0.420 MIPS at 1.000 MHz
 * 8086, 0.330 MIPS at 5.000 MHz
 * 8051, 1 instruction /cycle, 50 Mips at 50 MHz
+- the avr range of mcu like attiny etc are all risc based, usually get one instruction per clk cycle
+
 
 ## Theory - Testable
 * < less than, > greater than
