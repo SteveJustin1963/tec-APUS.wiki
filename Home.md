@@ -224,6 +224,10 @@ https://easyeda.com/editor#id=3d24ea11f2c34d8e9d85bcebfb973e56|ae71a3a950394ad6b
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/7-5.1.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/7-5.2.jpg)
 
+11 may
+
+i have made so many mistakes on the wiring its taking more effort to correct them than just start again. so cut all orange wires. aaahhh! debating if just order a pcb, but my rule of thumb is always make a prototype before committing to pcb.
+
  =============last entry=================
 
 
