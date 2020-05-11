@@ -32,7 +32,7 @@ MIPS of <, >, less, greater, compare asm code vs forth code vs APU
  
 ## Prediction
 - am predicting Forth + 9511 is the fastest, forth next, asm last
-- predict using https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC will be easier than just forth+asm calls
+- predict using https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC will be easier than just forth+asm calls. the library needs extending if 9511 avail.
 
  
 ## Method
