@@ -9,12 +9,10 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 Forth, 9511, APU, 6850, UART, Z80, Putty, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
  
 ## Introduction
-with the goal of running Forth on the TEC-1 will need a fast serial port, some added maths support is welcome to more serious work. bitbang serial is an option, not explored yet, chose MC6850 Serial I/O Controller pre GS and JH advice.  
-- its a "a classic Motorola chips ...old and simple" with up to 1.0 Mbps transmission, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16) 
-- and the old AM9511 APU - Arithmetic Processing Unit...32bit floating point operations...its still available and cheap” and runs as hot as a dog. 
+with the goal of running Forth on the TEC-1 will need a fast serial port, some added maths support is welcome for simplified work. bitbang serial is an option, but not explored here, chose MC6850 Serial I/O per GS and JH. its a "a classic Motorola chips ...old and simple" with up to 1.0 Mbps transmission, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16). the old AM9511 APU - Arithmetic Processing Unit...has 32 bit floating point operations...still available and cheap” and runs so hot (2watts) u can cook a hotdog. am going to try that. or a thermocouple to get some power back ?
 
 ## Observe and Question
-The TEC-1 has a limited display with LED and LCD current maybe VGA or vector display later. a serial terminal expands the output and is needed by forth anyway. Adding a APU should help improve math speed and simplify code. 
+The TEC-1 need to expand on its basic displays LED /LCD, maybe https://github.com/SteveJustin1963/tec-Vectrex or https://github.com/SteveJustin1963/tec-VGA later, adding serial port to terminal becomes a nice ascii display and used by forth. Adding the APU could improve math speed, maybe. 
 
 ## Comparisons of CPU
 - published spec Z80, 0.580 MIPS at 4.000 MHz, will use 7.3728 MHz clk so uart is in spec, 
