@@ -49,21 +49,18 @@ MIPS of <, >, less, greater, compare asm code vs forth code vs APU
   * Code length; ASM math > Forth math > Forth + 9511 
 
 ##  Journal
-1. Used circuit diagram in https://github.com/jhlagado/Forth 
-
-https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
-
-* Invert via 7404 /IORQ to active high pass to 6850 
-* Invert via 7404 /RESET to active high pass to 9511
-* Alternative but 4049 is too slow; [BG; 4049 has 2 free, my xtal board none, you can solder 4049 to my board and lift the gates you need (dip metal legs). keep all outputs lifted too and all unused either soldered to the board or vcc/gnd. or its easy with a BC547 and two resistors] 
-
-2. Breadboard
-* Make breadboard wiring. 
-* there's no /IORQ and CLK jumper pin on TEC-1, solder jumper leads to back of PCB.
-* modify EMU with jumper pins
+- use cct in https://github.com/jhlagado/Forth 
+- https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
+- need 4049 to invert /IORQ to E of 6850 and /RESET to RESET of 9511
+- original tec1 cct using 4049 has 2 free, xtal board has none, "you can solder a 4049 to my board and lift the gates you need (dip metal legs). keep all outputs and all unused lifted too either soldered to the board or vcc/gnd. or its easy with a BC547 and two resistors (BG).
+- tried breadboard, push all the parts and wire in
+- there's no /IORQ and CLK jumper pin on tec1, soldered leads to back of PCB
+- need to route more wires off tec1 onto breadboard, so added 2 x12 rows jumper pins to top of emu
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4209.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
+
+
 
 3. Serial test
 * My 4049 clock is low around 24khz, too low, 4mhz board not a standard baud rate speed. Need baud rate xtal. Confirm with JH baud rate is needed and BG for xtal.
