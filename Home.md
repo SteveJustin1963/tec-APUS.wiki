@@ -36,15 +36,13 @@ MIPS of <, >, less, greater, compare asm code vs forth code vs APU
 
  
 ## Method
-- use Grant Searls uart cct and www docs for 9511 cct 
-- make an easyEDA cct
-- bulld proto, smoke test
-- test serial with JH code “echo-Z80” 
-  - compile, transfer via https://github.com/SteveJustin1963/tec-EMU-BG . Loop test, USB-TTL cable, then run “echo-Z80”. At this stage don't expect it to work, need to integrate and examine with logic analyser till perfect.
-4. Breadboard 9511 circuit, connect to TEC-1, smoke test
-6. 9511 test code, compile ASM code, transfer to EMU, run test, iterate develope low level test till all pass.
-7. develope 9511 Forth code, test all features, 
-* 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR 
+- use Grant Searls uart cct and on pc side use usb-ttl com port cable, on pcb side can run ttl on board. if have a proper rs232 port on pc then run that into max232 on pcb 
+- use www docs for 9511 cct 
+- combine cct in easyEDA
+- build proto then smoke test
+- install https://github.com/SteveJustin1963/tec-EMU-BG onto tec1 to transfer code
+- do serial loop test with JH code “echo-Z80” "At this stage don't expect it to work, need to integrate and examine with logic analyser till perfect." JH
+- 9511 test code then code to test all math functions 
 8. Speed Test
   * ASM math < Forth math < Forth + 9511 
   * Code cycles; ASM math > Forth math > Forth + 9511 
