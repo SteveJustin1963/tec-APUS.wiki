@@ -60,27 +60,29 @@ MIPS of <, >, less, greater, compare asm code vs forth code vs APU
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4217.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4218.jpg)
 
-
-
-3. Serial test
-* My 4049 clock is low around 24khz, too low, 4mhz board not a standard baud rate speed. Need baud rate xtal. Confirm with JH baud rate is needed and BG for xtal.
-* [JH; the code doesn't specify. The receiver is interrupt driven and the output will be as fast as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check Grant Searle pages, eg his MS Basic ROM which has similar code]. Baud rate set by xtal and divisor. 
-* use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR), can use current limit resistors but I ignored. insert into USB, PnP then auto loads drivers,  message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed. 
-* load install Putty, https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
-* loopback test, connect TX to RX (white green), typing anything.. echo character back to screen
-* disconnect USB, connect TX RX, 5V ,GND to breadboard 6850. 
-* compiled echo-Z80 https://github.com/jhlagado/echo-Z80 with SERIALMODE equ 6850
-* compile creates .lst and .hex file , presume is intel, http://www.keil.com/support/docs/1584/ 
-* need .bin file, select Download BIN, then main.z80.bin downloads to pc after white list the site asm80.com
-* don't need SNA or TAP, https://www.reviversoft.com/file-extensions/sna , https://www.worldofspectrum.org/formats.html 
-* save bin file https://github.com/SteveJustin1963/tec-APUS/blob/master/6850%20test/echo.bin
-* powerup EMU and transfer 
+- my 4049 clock is too low at 24khz, and the 4mhz xtl is not a standard baud rate speed, so dividing it with /64 etc wont give the right number for a terminal to work. 
+- "the code doesn't specify clk speed. The receiver is interrupt driven and output will be as fast as possible. Are you using the xtal clock? I think 4 MHz should be able to achieve 56k baud. Check Grant Searle pages, eg his MS Basic ROM which has similar code" (JH). 
+- "Baud rate is set by xtal and divisor" (BG) 
+- use USB-TTL cable (FT232R or PL2303TA inside cable) from ebay. has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignores RTS, CTS, DSR), ignore current limit resistors. plug into pc usb then pnp auto loads drivers, message COMxx appears, mine says COM11. check device manager if listed. yes. Run C:\cmd then C:\mode, yes listed.
+ 
+- run terminal app https://www.putty.org/ or https://www.chiark.greenend.org.uk/~sgtatham/putty/
+- do loopback test on cable, link TX to RX (white green), typing anything.. echo character back, pass
+- disconnect USB, connect TX RX, 5V ,GND to breadboard 6850. 
+- compiled echo-Z80 https://github.com/jhlagado/echo-Z80 with SERIALMODE equ 6850
+- compile creates .lst and .hex file ,presume is intel, http://www.keil.com/support/docs/1584/ 
+- need .bin file, select Download BIN, then file "main.z80.bin" downloads to pc, must white list the site asm80.com
+- powerup EMU
 
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 
-* load driver and transfer ECHO file..worked..pass
-* placed EMU into RAM...oops, needs to go into ROM socket unless you don’t need RAM
-* [BG eprom socket is 0000-07FF, RAM is 800-0FFF, expansion socket is 1000-17FF, you still need RAM, EMU only emulates eprom, if EMU in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. Default to MON1B/2 ROMS internally, and with reset line to EMU, after code loads it'll restart and load the new ROM image]
+- load driver for emu then transfer ECHO file..pass
+- i place EMU board into RAM...oops, needs to go into ROM socket unless i don’t need RAM
+  - "eprom socket is 0000-07FF, 
+  - RAM is 800-0FFF, 
+  - expansion socket is 1000-17FF, 
+- you still need RAM, EMU only emulates eprom, 
+- if EMU is in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. Default to MON1B/2 ROMS internally, and with reset line to EMU, after code loads it'll restart and load the new ROM image" (BG)
+
 * reboot, load echo, run putty 9600, shows nothing 
 * [JH It should print out "Echo 2020" at the start. I'm operating in the dark and so are you, So following the Grant Searle circuit and using a xtal clock. Still nothing. I guess we need even simpler software. It sounds like the interrupt is working, And something is moving on the bus that is clicking the speaker, If the output doesn't work then you won't be able to echo the input, So the thing to work on is getting the initial text to print out, ie. Echo 2020.] 
 * What's the baud rate? [I don't know, nothing I've seen mentions the baud rate. In theory handshaking should be handling it. So you've connected to a USB?] Yes, USB to TTL cable, driver loads as COM11, loop test cable only worked. I then run straight into tx tx of 6850 with no resistors. EMU loaded ok, maybe async needs baud hard set, autobauding is fancy code 
