@@ -14,10 +14,9 @@ with the goal of running Forth on the TEC-1 will need a fast serial port, some a
 ## Observe and Question
 The TEC-1 need to expand on its basic displays LED /LCD, maybe https://github.com/SteveJustin1963/tec-Vectrex or https://github.com/SteveJustin1963/tec-VGA later, adding serial port to terminal becomes a nice ascii display and used by forth. Adding the APU could improve math speed, maybe. 
 
-## Comparisons of CPU
+* Comparisons of CPU
 - published spec Z80, 0.580 MIPS at 4.000 MHz, will use 7.3728 MHz clk so uart is in spec, 
 new mips is 7.3728/4*0.580=1.0691
-
 - other cpus 
 * 6502, 0.430 MIPS at 1.000 MHz
 * 6809, 0.420 MIPS at 1.000 MHz
@@ -27,16 +26,14 @@ new mips is 7.3728/4*0.580=1.0691
 
 
 ## Theory - Testable
-* < less than, > greater than
-* MIPS Speed; ASM math < Forth math < Forth + 9511 
-* Code cycles; ASM math > Forth math > Forth + 9511 
-* Code length; ASM math > Forth math > Forth + 9511 
-* Easier use of  https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC
+APU takes load of z80 code so with 9511 published speeds, side by side caparison will be evident.  
+MIPS of <, >, less, greater, compare asm code vs forth code vs APU
+
  
 ## Prediction
-* Forth + 9511 has highest calculation speed
-* Forth + 9511 uses least code and cycles
-* Easier algorithms using Forth-SCIENTIFIC library
+- am predicting Forth + 9511 is the fastest, forth next, asm last
+- predict using https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC will be easier than just forth+asm calls
+
  
 ## Method
 1. use Grant Searls uart cct 
