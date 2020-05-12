@@ -221,6 +221,8 @@ https://easyeda.com/editor#id=3d24ea11f2c34d8e9d85bcebfb973e56|ae71a3a950394ad6b
 
 i have made so many mistakes on the wiring its taking more effort to correct them than start again. so i cut off all orange wires. aaahhh! debating if just order a pcb, but my rule of thumb is always make a prototype before committing to pcb. will rewire this time power first in red and black on component side, as multi drop then data in orange avoiding star wiring. 
 
+12 may
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/12may.png)
  =============last entry=================
 
 
