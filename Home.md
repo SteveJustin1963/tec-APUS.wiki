@@ -224,6 +224,8 @@ i have made so many mistakes on the wiring its taking more effort to correct the
 12 may
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/12may-2.png)
 
+23 may. been sick back to it now. adding d and a lines.
+
  =============last entry=================
 
 
