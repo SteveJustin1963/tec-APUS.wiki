@@ -226,6 +226,9 @@ i have made so many mistakes on the wiring its taking more effort to correct the
 
 23 may. been sick back to it now. adding d and a lines.
 Is the IO range A0-A7? to go higher need the A reg? is that right ?. had A8 wired to 9511, shud i drop it down to A7 ?
+
+https://maker.pro/pic/projects/z80-project-part-4-basic-io-and-writing-your-first-program
+
  =============last entry=================
 
 
