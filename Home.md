@@ -200,9 +200,9 @@ https://easyeda.com/Little_Arc/MT3608
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4478f.jpg)
 
-3may; buzzing out wiring on proto, its a rat nest. still missing wires. add on edge 5-12v upconverter.
+3 may; buzzing out wiring on proto, its a rat nest. still missing wires. add on edge 5-12v upconverter.
 
-4may; made 3 versions of circuit
+4 may; made 3 versions of circuit
 * expansion socket, no 12v, 2x10 header
 https://easyeda.com/editor#id=f38afcc535a449c0b98ccadf3163fde4|168b2ab94c0d4a5989f5c65697ab6b62
 
@@ -229,7 +229,8 @@ Is the IO range A0-A7? to go higher need the A reg? is that right ?. had A8 wire
 
 https://maker.pro/pic/projects/z80-project-part-4-basic-io-and-writing-your-first-program
 
-29may. ff. r1=0. why.
+29 may. ff. r1=0. why.
+
  =============last entry=================
 
 
