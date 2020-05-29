@@ -48,6 +48,9 @@ MIPS of <, >, less, greater, compare asm code vs forth code vs APU
   * Code cycles; ASM math > Forth math > Forth + 9511 
   * Code length; ASM math > Forth math > Forth + 9511 
 
+Problem, what will be the time base to measure against? how is this coded ?
+
+
 ##  Journal
 - use cct in https://github.com/jhlagado/Forth 
 - https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
