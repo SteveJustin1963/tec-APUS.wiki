@@ -231,6 +231,8 @@ https://maker.pro/pic/projects/z80-project-part-4-basic-io-and-writing-your-firs
 
 29 may. ff. r1=0. why.
 
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/shrt1.png)
+
  =============last entry=================
 
 
