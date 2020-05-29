@@ -229,6 +229,7 @@ Is the IO range A0-A7? to go higher need the A reg? is that right ?. had A8 wire
 
 https://maker.pro/pic/projects/z80-project-part-4-basic-io-and-writing-your-first-program
 
+29may. ff. r1=0. why.
  =============last entry=================
 
 
