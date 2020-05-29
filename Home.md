@@ -230,6 +230,7 @@ Is the IO range A0-A7? to go higher need the A reg? is that right ?. had A8 wire
 https://maker.pro/pic/projects/z80-project-part-4-basic-io-and-writing-your-first-program
 
 29 may. ff. r1=0. why. shd be 4k7.
+found it, 5v each side.. now fixed
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/shrt1.png)
 
