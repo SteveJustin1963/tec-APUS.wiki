@@ -238,8 +238,14 @@ found it, 5v each side.. now fixed
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/shrt1.png)
 
 30 may
-
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/30may-1.png)
+
+2 june
+FINISHED wiring
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/fin-1.png)
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/fin-2.png)
+
  =============last entry=================
 
 
