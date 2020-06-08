@@ -246,6 +246,12 @@ FINISHED wiring
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/fin-2.png)
 
+8jun
+tec-1 expansion port finished wiring. had them reversed on first ver, now swapped as ribbon goes on top not under.
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/8jun.png)
+
+
+
  =============last entry=================
 
 
