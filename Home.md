@@ -251,7 +251,7 @@ tec-1 expansion port finished wiring. had them reversed on first ver, now swappe
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/8jun.png)
 
-need to mount tec-1 badly
+need to mount tec-1 badly. screwed to wood over hang. test with all chips in and slow clock 4049. see tec1 group vid 6jly2020. fail. took out 2 chips, tec1 running.
 
  =============last entry=================
 
