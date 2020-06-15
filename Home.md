@@ -256,11 +256,13 @@ need to mount tec-1 badly. screwed to wood with over hang coz pins stick out und
 12jun
 
 have tried both programs in https://github.com/jhlagado/echo-Z80 with baud 115200 and cant get anything to come back in putty. am using baud rate chip 7.3728mhz, ideas next ? asm80 makes a 64k bin files, thats way to big. when i decompile it with oshonsoft, its got asm code as well as lots of nop. bens emu is hardwired for org 0000 ?
-
+<pre><code>
 SERIALMODE: EQU 6850
 0000 ROM_SIZE: EQU $800
 0000 RAM_SIZE: EQU $800 …See More
-Edit or delete this
+</code></pre>
+
+
 
 this shud make a 2k bin not 64k ?
 
