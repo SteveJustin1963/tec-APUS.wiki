@@ -251,7 +251,36 @@ tec-1 expansion port finished wiring. had them reversed on first ver, now swappe
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/8jun.png)
 
-need to mount tec-1 badly. screwed to wood over hang. test with all chips in and slow clock 4049. see tec1 group vid 6jly2020. fail. took out 2 chips, tec1 running.
+need to mount tec-1 badly. screwed to wood with over hang coz pins stick out under 2cm. test with all chips in and slow clock 4049. fail. see tec1 group vid 6jly2020. took out 2 chips, tec1 running. put 6850 in, boots ok. 
+
+12jun
+
+have tried both programs in https://github.com/jhlagado/echo-Z80 with baud 115200 and cant get anything to come back in putty. am using baud rate chip 7.3728mhz, ideas next ? asm80 makes a 64k bin files, thats way to big. when i decompile it with oshonsoft, its got asm code as well as lots of nop. bens emu is hardwired for org 0000 ?
+
+SERIALMODE: EQU 6850
+0000 ROM_SIZE: EQU $800
+0000 RAM_SIZE: EQU $800 …See More
+Edit or delete this
+
+this shud make a 2k bin not 64k ?
+
+Břīåñ CHIHД ; I've been using ASM80 to debug and z80asm to compile. It creates a binary file with the actual size. I also use hexdump to give me the size in hex. I use a mac.
+
+Hans Otten; ASM80 seems to dump all 64K as bin. Compile, download the hex file from the workspace and convert that to bin. Results in 89 byte bin file for hello.z80, load address 0000h
+
+14 june
+
+Martin Malý <tickets@webscript.uservoice.com>
+I guess you are looking for the .binfrom and .binto directives. See https://manual.asm80.com/directives
+
+.binfrom addr
+
+Starting address for binary download, default is 0. (Only valid for "Download BIN" function in IDE)
+
+.binto addr
+
+Last address for binary download (this address WILL NOT BE INCLUDED in binary file) Default is 65536. (Only valid for "Download BIN" function in IDE)
+
 
  =============last entry=================
 
