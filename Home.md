@@ -283,6 +283,12 @@ Starting address for binary download, default is 0. (Only valid for "Download BI
 
 Last address for binary download (this address WILL NOT BE INCLUDED in binary file) Default is 65536. (Only valid for "Download BIN" function in IDE)
 
+26 june
+
+need breakout pins to run datascope
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4857.jpg)
+
 
  =============last entry=================
 
