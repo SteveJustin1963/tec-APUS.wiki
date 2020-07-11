@@ -336,12 +336,7 @@ Sounds good, so as long as the chip maps to the right ports of should work
 
 It's basically the Grant Searl solution. You can also look at the loader in Searls msbasic rom. It sets up a sort of bios based on the 6850 serial io
 
-
-thanks
-
-
-Chat Conversation End
-Type a message...
+ 
 ---
 making another board with copper ontop and going deadbug style, so i can get at the tracks, last cct to cramped up, fuk
 
