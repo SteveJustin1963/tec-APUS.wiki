@@ -409,5 +409,48 @@ if I do one upload it will work then kill the driver off, here goes, nope failed
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89721962_219255152463685_5231738086035030016_n.png)
 
+i commenrted this out to try and compile at 0800, will this owrk ?
+
+
+hello.z80 is the file
+
+
+
+I think this is for the 6850, ports 80 and 81. I should work
+
+
+yes thats right
+
+
+
+The code originally came from asm80 manual
+
+
+So you should be able to see it run on asm80 if you have the emulation file set up
+
+
+See https://manual.asm80.com/generic-emulators
+Generic Emulators
+Barebone emulator, or “generic emulator”, is a customizable emulator of CPU + memory + serial terminal. You can configure it by simple config file. Let’s long story short…
+manual.asm80.com
+
+
+it worked in the emulator, then i commented out the orgs and re compiled at org 0800. i hand loaded it into the tec1, and hit run at 0800
+
+
+
+Sounds good, so as long as the chip maps to the right ports of should work
+
+
+It's basically the Grant Searl solution. You can also look at the loader in Searls msbasic rom. It sets up a sort of bios based on the 6850 serial io
+
+
+thanks
+
+
+Chat Conversation End
+Type a message...
+
+
 ------end ## Appendix 1---
 
