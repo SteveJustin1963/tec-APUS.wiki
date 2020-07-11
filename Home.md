@@ -297,6 +297,8 @@ tried this code
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/110720b.png)
 
+trace is https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/trace110720b.sr
+looking art data bus, and checked tx out and pin 6 on uart all low, no pulses
 
  =============last entry=================
 
