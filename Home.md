@@ -342,6 +342,10 @@ thanks
 
 Chat Conversation End
 Type a message...
+---
+making another board with copper ontop and going deadbug style, so i can get at the tracks, last cct to cramped up, fuk
+
+
  =============last entry=================
 
 
