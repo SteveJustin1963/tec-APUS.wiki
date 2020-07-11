@@ -291,6 +291,8 @@ need breakout pins to run datascope
 
 11 july
 
+![[] (https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/110720a.png)
+
 
  =============last entry=================
 
