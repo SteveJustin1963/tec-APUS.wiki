@@ -293,6 +293,10 @@ need breakout pins to run datascope
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/110720a.jpg)
 
+tried this code
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/110720b.png)
+
 
  =============last entry=================
 
