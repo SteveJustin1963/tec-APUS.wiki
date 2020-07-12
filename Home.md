@@ -301,7 +301,7 @@ trace is https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/trace11072
 PulseView - sigrok
 
 looking art data bus, and checked tx out and pin 6 on uart all low, no pulses
-i commenrted this out to try and compile at 0800, will this owrk ?
+i commented this out to try and compile at 0800, will this work ?
 
 
 hello.z80 is the file
@@ -340,6 +340,11 @@ It's basically the Grant Searl solution. You can also look at the loader in Sear
 ---
 making another board with copper ontop and going deadbug style, so i can get at the tracks, last cct to cramped up, fuk
 
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/120720a.png)
+
+now tec-1 wont even boot goes haywire
+
+ordered another 6850 this time not china but uk. buzz out wiring tomorrow.
 
  =============last entry=================
 
