@@ -9,7 +9,14 @@ The tecAPUS Arithmetic and UART addon for the TEC-1.
 Forth, 9511, APU, 6850, UART, Z80, Putty, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
  
 ## Introduction
-with the goal of running Forth on the TEC-1 will need a fast serial port, some added maths support is welcome for simplified work. bitbang serial https://github.com/SteveJustin1963/tec-BANG is an option, but not explored here, chose MC6850 Serial I/O per GS and JH. its a "a classic Motorola chips ...old and simple" with up to 1.0 Mbps transmission, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16). the old AM9511 APU - Arithmetic Processing Unit...has 32 bit floating point operations...still available and cheap” and runs so hot (2 watts) u can cook a hotdog. am going to try that. or a thermocouple to get some power back ?
+The TEC-1 needs a serial port especialy when Forth runs, adding maths support may help as well. 
+Options for serial are 
+bitbang serial 
+https://github.com/SteveJustin1963/tec-BANG 
+
+chose MC6850 Serial I/O per GS and JH posts. 
+
+Description; its a "a classic Motorola chips ...old and simple" with up to 1.0 Mbps transmission, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16). the old AM9511 APU - Arithmetic Processing Unit...has 32 bit floating point operations...still available and cheap” and runs so hot (2 watts) u can cook a hotdog. am going to try that. or a thermocouple to get some power back ?
 
 ## Observe and Question
 The TEC-1 need to expand on its basic displays LED /LCD, maybe https://github.com/SteveJustin1963/tec-Vectrex or https://github.com/SteveJustin1963/tec-VGA later, adding serial port to terminal becomes a nice ascii display and used by forth. Adding the APU could improve math speed, maybe. 
