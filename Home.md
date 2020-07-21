@@ -351,6 +351,13 @@ now tec-1 wont even boot goes haywire
 
 ordered another 6850 this time not china but uk. buzz out wiring tomorrow.
 
+21july
+
+found another error int to pin17 z80. 
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/109933646_2747741138792587_6169882162472138810_n.jpg)
+
+
+
  =============last entry=================
 
 
