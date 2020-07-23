@@ -366,10 +366,10 @@ found another error /int to pin17 z80.
 22july
 found 4 errors, fixed
 
-ordered a CM603 Gold / Ceramic Pravetz ACIA Interface Adapter 1MHz IC MC6850P Motorola
-Never Used “Pulls from Unused Military Equipment”
-advert says 
+ordered a CM603 Gold / Ceramic Pravetz ACIA Interface Adapter 1MHz IC MC6850P Motorola. Never Used “Pulls from Unused Military Equipment”. 
+US $8.79 / AU $12.36
 
+advert says 
 Genuine Vintage 80's Production
 Made by DSO "Priborostroene Pravetz, Bulgaria", 
 the same factory, that produced the famous Pravetz Personal Computer 
