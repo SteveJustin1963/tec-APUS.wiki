@@ -349,13 +349,22 @@ making another board with copper ontop and going deadbug style, so i can get at 
 
 now tec-1 wont even boot goes haywire
 
-ordered another 6850 this time not china but uk. buzz out wiring tomorrow.
+ordered another 6850 this time not china but uk. https://www.ebay.com.au/usr/zanco-electronics. Price:GBP 4.24 / AU $7.60
+Leek, United Kingdom
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/uk.jpg)
+
+
+
 
 21july
-
+buzz out wiring
 found another error /int to pin17 z80. 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/109933646_2747741138792587_6169882162472138810_n.jpg)
+
+22july
+found 4 errors, fixed
 
 
 
