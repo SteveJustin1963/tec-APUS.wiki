@@ -375,7 +375,7 @@ Made by DSO "Priborostroene Pravetz, Bulgaria",
 the same factory, that produced the famous Pravetz Personal Computer 
 (Bulgarian clones of Apple-II and IBM PC/XT) during the communist era.
 
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/bul.jpg)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/bul2.jpg)
 
  =============last entry=================
 
