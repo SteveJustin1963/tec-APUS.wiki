@@ -31,7 +31,7 @@ new mips is 7.3728/4*0.580=1.0691
 
 
 ## Theory - Testable
-APU takes load of z80 code so with 9511 published speeds, side by side caparison will be evident.  
+an APU can/could take load off z80 code, 9511 published speeds caparied to raw code can be evident.  
 MIPS of <, >, less, greater, compare asm code vs forth code vs APU
 
  
