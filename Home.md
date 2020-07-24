@@ -305,7 +305,7 @@ tried this code
 trace is https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/trace110720b.sr
 PulseView - sigrok
 
-looking art data bus, and checked tx out and pin 6 on uart all low, no pulses
+looking at data bus, and checked tx out and pin 6 on uart all low, no pulses
 i commented this out to try and compile at 0800, will this work ?
 
 
