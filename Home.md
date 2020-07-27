@@ -395,6 +395,8 @@ Stephen Justin John Hardy; i redid the circuit dead bug, still cant make either 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/109804981_2753154521584582_7665994768432068855_n.jpg)
 
+John reply see Appendix 2, try new code
+
  =============last entry=================
 
 
@@ -504,6 +506,8 @@ if I do one upload it will work then kill the driver off, here goes, nope failed
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89721962_219255152463685_5231738086035030016_n.png)
 
+
+## Appendix 2
 
 9:17 PM
 hi John, hope ur well, Melb is a tough place these days... can i ask u...i redid the circuit dead bug, still cant make either echo-Z80 program to work, hoping for even more simple test code. plz 🙂
@@ -893,6 +897,10 @@ fixed
 
 great
 
+in the repo https://github.com/tec1group/software-repo/tree/master/misc
+
+
+
 
 Chat Conversation End
 Type a message...
@@ -902,5 +910,5 @@ Type a message...
 
 
 
-------end ## Appendix 1---
+----------------
 
