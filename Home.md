@@ -452,6 +452,7 @@ https://gist.github.com/jhlagado/1e13592eb960ebf51b1f03d92b513d65?fbclid=IwAR3TM
 
 ## Appendix 1
 
+
 * Ask BG; I don't know why the driver for emu wont load, I reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43) [BG What windows version? ] 7 64 bit, worked yesterday and this morning [What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware?] is that the driver for emu? [The firmware file I uploaded. If you didn't download it then that's not the issue] nope, I didn't, emu boots 0900 and 0800 [Same USB port? Usb2.0? ] yes [And the cable is fine / USB socket not torn off?] still sitting on bench, no mechanical stress [Perhaps unplug it from the PCB? Very unusual. The CPU is running so it must be the USB port or cable] ill uninstall and redoit, it just can't see hw. I noticed at some stage it would not reboot, I had to cycle the pc psu
 [If it's not in device manager, the software won't talk to it. Try on another PC? You could also probe resistance from the USB cable to the maple board] ok trying [Oh dual power?, Power the emu first] power only coming into emu, try https://freeusbanalyzer.com/ or  http://www.sysnucleus.com/ disconnect usb hub and put emu direct to pc usb, it works! see usb message diver load ok. wtf. put hub back in, and it still works. omg. flaky. skip usb trace, trying hello.z80 again...fail
 
@@ -637,6 +638,10 @@ thanks
 
 
 I just discovered that you can format code in Facebook
+
+================================
+; file name is simple-echo.z80
+
 .engine mycomputer
 
 ; NON COMMERCIAL USE ONLY
@@ -774,6 +779,8 @@ GREETING:      .cstr     "Type something\r\n"
 .END
 
 
+========================================
+;file name mycomputer.emu
 
 cpu Z80
 
@@ -789,7 +796,7 @@ serial.control 0x80
 serial.interrupt 1
 
 terminal.caps 0
-
+===============================
 
 cool howd u do that ?
 
