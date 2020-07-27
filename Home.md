@@ -389,7 +389,7 @@ http://searle.x10host.com/z80/SimpleZ80.html
 
 found missing /IORQ to u4-3 and u4-2 to u2-14; added. put 6850 in boot ok not crazy. run music prog; ok.
 
-
+connect tx rd gnd. keyp enter test code
 
  =============last entry=================
 
