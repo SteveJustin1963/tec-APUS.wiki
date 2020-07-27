@@ -391,6 +391,9 @@ found missing /IORQ to u4-3 and u4-2 to u2-14; added. put 6850 in boot ok not cr
 
 connect tx rd gnd. keypad enter "hello world" code; nothing
 
+Stephen Justin John Hardy; i redid the circuit dead bug, still cant make either program to work, hoping for even more simple test code. plz :-)
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/109804981_2753154521584582_7665994768432068855_n.jpg)
 
  =============last entry=================
 
