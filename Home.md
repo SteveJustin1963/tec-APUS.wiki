@@ -387,7 +387,7 @@ https://github.com/SteveJustin1963/tec-APUS/blob/master/docs/How%20these%20commu
 review
 http://searle.x10host.com/z80/SimpleZ80.html
 
-found missing /IORQ to u4-3 and u4-2 to u2-14; added
+found missing /IORQ to u4-3 and u4-2 to u2-14; added. put 6850 in boot ok not crazy. run music prog; ok.
 
 
 
