@@ -380,10 +380,14 @@ https://www.zdnet.com/article/how-these-communist-era-apple-ii-clones-helped-sha
 https://github.com/SteveJustin1963/tec-APUS/blob/master/docs/How%20these%20communist-era%20Apple%20II%20clones%20helped%20shape%20central%20Europe's%20IT%20sector%20_%20ZDNet.pdf
 
 
-
-
-
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/bul2.jpg)
+
+27july
+
+review
+http://searle.x10host.com/z80/SimpleZ80.html
+
+
 
  =============last entry=================
 
