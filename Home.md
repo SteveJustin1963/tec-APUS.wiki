@@ -640,6 +640,7 @@ thanks
 I just discovered that you can format code in Facebook
 
 ================================
+
 ; file name is simple-echo.z80
 
 .engine mycomputer
@@ -780,6 +781,7 @@ GREETING:      .cstr     "Type something\r\n"
 
 
 ========================================
+
 ;file name mycomputer.emu
 
 cpu Z80
@@ -792,10 +794,10 @@ memory.ram.to 0xffff
 serial 6850
 serial.data 0x81
 serial.control 0x80
-
 serial.interrupt 1
-
 terminal.caps 0
+; end
+
 ===============================
 
 cool howd u do that ?
