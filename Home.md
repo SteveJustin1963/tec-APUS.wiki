@@ -708,6 +708,7 @@ rts0:           POP      HL
                 RETI
 
 ;------------------------------------------------------------------------------
+
 RXA:
 waitForChar:    LD       A,(serBufUsed)
                 CP       $00
@@ -735,6 +736,7 @@ rts1:
                 RET                      ; Char ready in A
 
 ;------------------------------------------------------------------------------
+
 TXA:            PUSH     AF              ; Store character
 conout1:        IN       A,($80)         ; Status byte       
                 BIT      1,A             ; Set Zero flag if still transmitting character       
@@ -744,6 +746,7 @@ conout1:        IN       A,($80)         ; Status byte
                 RET
 
 ;------------------------------------------------------------------------------
+
 CKINCHAR        LD       A,(serBufUsed)
                 CP       $0
                 RET
@@ -756,6 +759,7 @@ PRINT:          LD       A,(HL)          ; Get character
                 JR       PRINT           ; Continue until $00
                 RET
 ;------------------------------------------------------------------------------
+
 INIT:
                LD        HL,TEMPSTACK    ; Temp stack
                LD        SP,HL           ; Set up a temporary stack
