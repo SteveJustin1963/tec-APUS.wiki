@@ -397,6 +397,12 @@ Stephen Justin John Hardy; i redid the circuit dead bug, still cant make either 
 
 John reply see Appendix 2, try new code
 
+
+16aug
+try with a 7.3728 xtal
+ 
+
+
  =============last entry=================
 
 
