@@ -399,7 +399,8 @@ John reply see Appendix 2, try new code
 
 
 16aug
-try with a 7.3728 xtal
+try with a 7.3728 xtal, simple-echo, dont work
+
  
 
 
