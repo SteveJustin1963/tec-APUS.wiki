@@ -401,7 +401,8 @@ John reply see Appendix 2, try new code
 16aug
 try with a 7.3728 xtal, simple-echo, dont work. need to write my own test code.
 
- 
+20sept
+building 555 cct to control /M1, /WAIT to step thru instructions
 
 
  =============last entry=================
