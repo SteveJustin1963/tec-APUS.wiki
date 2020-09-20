@@ -404,6 +404,8 @@ try with a 7.3728 xtal, simple-echo, dont work. need to write my own test code.
 20sept
 building 555 cct to control /M1, /WAIT to step thru instructions
 
+https://z80project.wordpress.com/2014/02/16/single-step-instruction-circuit/
+
 
  =============last entry=================
 
