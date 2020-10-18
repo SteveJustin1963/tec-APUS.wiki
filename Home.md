@@ -407,6 +407,7 @@ building 555 cct to control /M1, /WAIT to step thru instructions
 https://z80project.wordpress.com/2014/02/16/single-step-instruction-circuit/
 
 18oct
+
 testing simple-echo.z80  
 what is the terminal baud rate?
 
