@@ -355,6 +355,11 @@ https://z80project.wordpress.com/2014/02/16/single-step-instruction-circuit/
 testing simple-echo.z80  
 what is the terminal baud rate?
 
+
+2.11
+6850 pin 7 no pulse
+74138 ping 4 pulse yes, they should be the same on both
+
  =============last entry=================
 
 
