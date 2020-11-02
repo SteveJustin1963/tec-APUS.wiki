@@ -722,11 +722,16 @@ what is the terminal baud rate?
 74138 pin 4 pulse yes, 
 they should be the same on both.
 
-read this
+reading this
 
 https://electronics.stackexchange.com/questions/164027/z80-simple-computer-troubleshooting-iorq-pin-not-going-low
 
 asked fb group if ok to hang multiple things off the one /iorq line
+
+reading this
+
+http://www.z80.info/1653.htm
+
 
 
 
