@@ -716,21 +716,20 @@ what is the terminal baud rate?
 
 
 2nov
-/IORQ check
+/IORQ check, 6850 pin 14 , 74138 pin 4 pulse yes, same now, corrected wiring
 
-6850 pin 7 no pulse, 
-74138 pin 4 pulse yes, 
-they should be the same on both.
 
 reading this
 
 https://electronics.stackexchange.com/questions/164027/z80-simple-computer-troubleshooting-iorq-pin-not-going-low
 
+http://www.z80.info/1653.htm
+
 asked fb group if ok to hang multiple things off the one /iorq line
 
-reading this
+ 
 
-http://www.z80.info/1653.htm
+
 
 
 
