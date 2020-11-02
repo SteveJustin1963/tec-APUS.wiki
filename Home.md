@@ -1,6 +1,8 @@
 ##  Journal
-- use cct in https://github.com/jhlagado/Forth 
+- use cct in https://github.com/jhlagado/firth
+
 - https://easyeda.com/editor#id=6a84959be4ed48d0b693eae5d268a4dd
+
 - need 4049 to invert /IORQ to E of 6850 and /RESET to RESET of 9511
 - original tec1 cct using 4049 has 2 free, xtal board has none, "you can solder a 4049 to my board and lift the gates you need (dip metal legs). keep all outputs and all unused lifted too either soldered to the board or vcc/gnd. or its easy with a BC547 and two resistors (BG).
 - tried breadboard, push all the parts and wire in
