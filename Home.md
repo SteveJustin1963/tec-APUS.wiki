@@ -1,3 +1,6 @@
+oldest at top
+news at last entry
+
 ##  Journal
 - use cct in https://github.com/jhlagado/firth
 
@@ -356,9 +359,11 @@ testing simple-echo.z80
 what is the terminal baud rate?
 
 
-2.11
-6850 pin 7 no pulse
-74138 ping 4 pulse yes, they should be the same on both
+2.nov
+
+6850 pin 7 no pulse, 
+74138 pin 4 pulse yes, 
+they should be the same on both.
 
  =============last entry=================
 
