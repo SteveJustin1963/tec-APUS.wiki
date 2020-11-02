@@ -1,5 +1,3 @@
-chronological 
-
 ##  Journal
 - use cct in https://github.com/jhlagado/firth
 
