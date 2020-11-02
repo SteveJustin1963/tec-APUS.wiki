@@ -1,5 +1,4 @@
-oldest at top
-news at last entry
+newest entry at "last entry" bottom.. use ctrl f seach
 
 ##  Journal
 - use cct in https://github.com/jhlagado/firth
