@@ -1,4 +1,4 @@
-newest entry at "last entry" bottom.. use ctrl f seach
+newest entry at last entry bottom.. use ctrl f search
 
 ##  Journal
 - use cct in https://github.com/jhlagado/firth
