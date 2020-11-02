@@ -1,4 +1,4 @@
-newest entry at last entry bottom.. use ctrl f search
+chronological 
 
 ##  Journal
 - use cct in https://github.com/jhlagado/firth
@@ -73,7 +73,66 @@ http://www.summitdata.com/blog/uart-flow-control-rtscts-necessary-proper-operati
 s\z80upload.exe" "C:\Users\steve\Documents\Talking Electronics\tec-APUS\echo\hel
 lo.z80.bin"
 
-* Got error, USB Hardware not found…appendix 1 ...fixed [BG back on track!] Finally, lol, thanks for your help. 
+* Got error, USB Hardware not found…
+* Ask BG; I don't know why the driver for emu wont load, I reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43) [BG What windows version? ] 7 64 bit, worked yesterday and this morning [What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware?] is that the driver for emu? [The firmware file I uploaded. If you didn't download it then that's not the issue] nope, I didn't, emu boots 0900 and 0800 [Same USB port? Usb2.0? ] yes [And the cable is fine / USB socket not torn off?] still sitting on bench, no mechanical stress [Perhaps unplug it from the PCB? Very unusual. The CPU is running so it must be the USB port or cable] ill uninstall and redoit, it just can't see hw. I noticed at some stage it would not reboot, I had to cycle the pc psu
+[If it's not in device manager, the software won't talk to it. Try on another PC? You could also probe resistance from the USB cable to the maple board] ok trying [Oh dual power?, Power the emu first] power only coming into emu, try https://freeusbanalyzer.com/ or  http://www.sysnucleus.com/ disconnect usb hub and put emu direct to pc usb, it works! see usb message diver load ok. wtf. put hub back in, and it still works. omg. flaky. skip usb trace, trying hello.z80 again...fail
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/314953.png)
+
+remove hub, same problem, put back in, power up emu, no boot, soft click in speaker, blue light flash then off on emu, no rom load, all leds off, pull all out, replace emu with standard rom, and standard power, 12v...pass, pull rom, put emu back with no connections, no usb, and standard power, 12v...pass..boots 0800, pull emu out, sit on bench and connect usb to pc, see if driver loads...nope.. not sure this is right.. ignore, put emu back with usb... "usb not recognised"..fail..don't trust anymore..BG to test..send back ? this is the microcontroller on the EMU, later hack in to see what's going on..
+
+![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/IMG_4236.jpg)
+
+see https://github.com/OliviliK/STM32F103/wiki/F103CB
+
+pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else, buzz out usb sock...pass, power up 12v, now works. wtf. ic sockets and push in wires fall out, rewire breadboard, at least it's spring clamps the wire tip
+
+ask [BG]; I cant get my standard rom to boot, I think i've cooked something. if I pull the rom aram clock runs4mz, put back in clock is 2.00538. Do you have a diagnostic I can run on the emu to see if it's ok ? If you are willing [do you have an EPROM? Rom should have no effect on the clock. How's your 5v looking? ] yes got 5v, changed another rom, ram and z80, all no effect, must have burnt something out. with them clock drops to half weird. [What are you measuring with] the clock ? [Yeah]
+oh, right, my cro has clock measure built in, set trig so smooth and then it gives value [And you're sure it's halving? Confirmed visually? Via waveform]
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837910_604757340079419_6422182843006320640_n.png)
+
+[That's my clock board?] pin 6 z80 [But using my oscillator? Or TEC original] ur 4mg xtl [And without the CPU?] pull cpu out ? [Yeah] 3.99977mhz [Very odd! And your TEC is dead?] yep, no go with orig rom and no go emu [What's on the 7seg?] blank, hit rest, no 0800 or 0900, with cpu in of cors , I thought I cooked the emu, but after try orig rom, weird [Best guess KB IC or address decoder , KB has the clk going to it] which pin ? [ Not sure, in bed. Should be in the schematics? Or maybe not... I remember cap pads for low and high speed clks] pin 5 6 has caps, 7 is bounce mask [Ok It's confusing why the clock is halving, Unless....An address line is shorted. Is the clk still a square wave?] yes with cpu out or in- is square, 5 p-p [Sooooo weird! A xtal doesn't usually just change its freq. Either way, it's not the issue] ok so buzz out the address lines ? i'll pull the ram and rom and put in my NOP chip with the cpu [Sounds like a plan. With NOPs you should see freq /2 4,8 etc, Check RST, NMI, int, halt]
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89913630_1425447987631079_9043715582087659520_n.png)
+
+[Should all be high .Nice!] omg...the clock wire I soldered to the back to take to the 6850; its insulation was impaled by another pin from the z80, I removed the spike thru and glued the wire not moved around, and the clock jumped up to 4mhz!! the nop shows freq doubling. seems good [thumbs up] new day.. mornin, it boots rom from emu but it wont register in device manager. I cycle the connection to the usb [ via a usb extender- I don't touch the emu end] in and out and watch device mgr, it appeared only once in 50 tries and no more. [have you probed continuity between the middle two pins of the usb cable end, and the pins labeled DP and DM? ] not yet, i'll try [and have you added any wiring to your tec which could affect the eprom socket?] all wires stripped off, its vanilla [ok] buzz the line in usb... all ok. I eliminated the usb hub so direct usb cable to pc. got this.. 
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89789539_1132245403805066_3364674021021974528_n.png) 
+
+then tried upload got this...
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89487915_543395129938896_6445054823757774848_n.png)
+ 
+going to work now so have to leave it here. as always BIG thankyou for ur help!! later....[It's On a usb2 port, not 3?] yes
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90432001_624784698078698_1472059470442921984_n.png)
+
+no usb 3 in this motherboard [it could  have been damaged, or the usb port is broken, or cable is bad, either way, send it back and I'll take a look, or if you can desolder that mcu board, I can send another programmed board] {thanks} so usb 1.1 no good, must be 2.0 and never 3.0, just now driver selfloaded ok, then I tried send file said ok. JH code took over, then reboot TEC-1 by psu cycle, but now cant repeat it, weird, now this
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837914_637419460374686_4924841966698496000_n.png)
+
+[have you tried another usb cable?] not yet. do that now, just took out external hub [ok] can't find another so instead I uninstall "unknown driver" reinstall per ur .rar, then reboot and look
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89734863_210309730063959_5004646303053905920_n.png)
+
+if I do one upload it will work then kill the driver off, here goes, nope failed 
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89692128_198631294752868_507530491457437696_n.png)
+
+[I'd suggest swap cables as a good first step, data cable, not charge cable! no data lines on a charge cable] ok.. all 4 pins active. found one in junk box, near new. trying...look mum
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89789089_143927083603501_6027488954960314368_n.png)
+
+[happy face, throw that other one away!] acid test see if repeatable, ok, 5 times both usb ports on pc. 
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89721962_219255152463685_5231738086035030016_n.png)
+...now fixed [BG back on track!] Finally, lol, thanks for your help. 
+
+
+
+
+===
 * Ques, any ideas to check if 6850 chip I got is real or fake ? that's the other issue working up to testing then wasting time on a fake 
 * [BG clean it with acetone / nail polish remover, if it all comes off, then its fake, or at least re-branded.
 * [Is your xtal a baud freq?] not sure, my clock 4mhz goes into 6850 direct, JH said his code not dependant on clock, I ques thats weird. putty set to 9600, so maybe his code auto bauds, no idea 
@@ -341,95 +400,8 @@ Stephen Justin John Hardy; i redid the circuit dead bug, still cant make either 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/109804981_2753154521584582_7665994768432068855_n.jpg)
 
-John reply see Appendix 2, try new code
+John reply see, try new code
 
-
-16aug
-try with a 7.3728 xtal, simple-echo, dont work. need to write my own test code.
-
-20sept
-building 555 cct to control /M1, /WAIT to step thru instructions
-
-https://z80project.wordpress.com/2014/02/16/single-step-instruction-circuit/
-
-18oct
-
-testing simple-echo.z80  
-what is the terminal baud rate?
-
-
-2.nov
-
-6850 pin 7 no pulse, 
-74138 pin 4 pulse yes, 
-they should be the same on both.
-
-read this
-
-https://electronics.stackexchange.com/questions/164027/z80-simple-computer-troubleshooting-iorq-pin-not-going-low
-
- =============last entry=================
-
-
-## Appendix 1
-
-
-* Ask BG; I don't know why the driver for emu wont load, I reload driver, says uptodate, but error says not working, Windows has stopped this device because it has reported problems. (Code 43) [BG What windows version? ] 7 64 bit, worked yesterday and this morning [What's it say in device manager? Did you change the firmware file at all? Yes you changed the firmware?] is that the driver for emu? [The firmware file I uploaded. If you didn't download it then that's not the issue] nope, I didn't, emu boots 0900 and 0800 [Same USB port? Usb2.0? ] yes [And the cable is fine / USB socket not torn off?] still sitting on bench, no mechanical stress [Perhaps unplug it from the PCB? Very unusual. The CPU is running so it must be the USB port or cable] ill uninstall and redoit, it just can't see hw. I noticed at some stage it would not reboot, I had to cycle the pc psu
-[If it's not in device manager, the software won't talk to it. Try on another PC? You could also probe resistance from the USB cable to the maple board] ok trying [Oh dual power?, Power the emu first] power only coming into emu, try https://freeusbanalyzer.com/ or  http://www.sysnucleus.com/ disconnect usb hub and put emu direct to pc usb, it works! see usb message diver load ok. wtf. put hub back in, and it still works. omg. flaky. skip usb trace, trying hello.z80 again...fail
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/314953.png)
-
-remove hub, same problem, put back in, power up emu, no boot, soft click in speaker, blue light flash then off on emu, no rom load, all leds off, pull all out, replace emu with standard rom, and standard power, 12v...pass, pull rom, put emu back with no connections, no usb, and standard power, 12v...pass..boots 0800, pull emu out, sit on bench and connect usb to pc, see if driver loads...nope.. not sure this is right.. ignore, put emu back with usb... "usb not recognised"..fail..don't trust anymore..BG to test..send back ? this is the microcontroller on the EMU, later hack in to see what's going on..
-
-![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/IMG_4236.jpg)
-
-see https://github.com/OliviliK/STM32F103/wiki/F103CB
-
-pull all out, replace emu with standard rom, and standard power, 12v...fail !!!! omg.. something else, buzz out usb sock...pass, power up 12v, now works. wtf. ic sockets and push in wires fall out, rewire breadboard, at least it's spring clamps the wire tip
-
-ask [BG]; I cant get my standard rom to boot, I think i've cooked something. if I pull the rom aram clock runs4mz, put back in clock is 2.00538. Do you have a diagnostic I can run on the emu to see if it's ok ? If you are willing [do you have an EPROM? Rom should have no effect on the clock. How's your 5v looking? ] yes got 5v, changed another rom, ram and z80, all no effect, must have burnt something out. with them clock drops to half weird. [What are you measuring with] the clock ? [Yeah]
-oh, right, my cro has clock measure built in, set trig so smooth and then it gives value [And you're sure it's halving? Confirmed visually? Via waveform]
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837910_604757340079419_6422182843006320640_n.png)
-
-[That's my clock board?] pin 6 z80 [But using my oscillator? Or TEC original] ur 4mg xtl [And without the CPU?] pull cpu out ? [Yeah] 3.99977mhz [Very odd! And your TEC is dead?] yep, no go with orig rom and no go emu [What's on the 7seg?] blank, hit rest, no 0800 or 0900, with cpu in of cors , I thought I cooked the emu, but after try orig rom, weird [Best guess KB IC or address decoder , KB has the clk going to it] which pin ? [ Not sure, in bed. Should be in the schematics? Or maybe not... I remember cap pads for low and high speed clks] pin 5 6 has caps, 7 is bounce mask [Ok It's confusing why the clock is halving, Unless....An address line is shorted. Is the clk still a square wave?] yes with cpu out or in- is square, 5 p-p [Sooooo weird! A xtal doesn't usually just change its freq. Either way, it's not the issue] ok so buzz out the address lines ? i'll pull the ram and rom and put in my NOP chip with the cpu [Sounds like a plan. With NOPs you should see freq /2 4,8 etc, Check RST, NMI, int, halt]
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89913630_1425447987631079_9043715582087659520_n.png)
-
-[Should all be high .Nice!] omg...the clock wire I soldered to the back to take to the 6850; its insulation was impaled by another pin from the z80, I removed the spike thru and glued the wire not moved around, and the clock jumped up to 4mhz!! the nop shows freq doubling. seems good [thumbs up] new day.. mornin, it boots rom from emu but it wont register in device manager. I cycle the connection to the usb [ via a usb extender- I don't touch the emu end] in and out and watch device mgr, it appeared only once in 50 tries and no more. [have you probed continuity between the middle two pins of the usb cable end, and the pins labeled DP and DM? ] not yet, i'll try [and have you added any wiring to your tec which could affect the eprom socket?] all wires stripped off, its vanilla [ok] buzz the line in usb... all ok. I eliminated the usb hub so direct usb cable to pc. got this.. 
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89789539_1132245403805066_3364674021021974528_n.png) 
-
-then tried upload got this...
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89487915_543395129938896_6445054823757774848_n.png)
- 
-going to work now so have to leave it here. as always BIG thankyou for ur help!! later....[It's On a usb2 port, not 3?] yes
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/90432001_624784698078698_1472059470442921984_n.png)
-
-no usb 3 in this motherboard [it could  have been damaged, or the usb port is broken, or cable is bad, either way, send it back and I'll take a look, or if you can desolder that mcu board, I can send another programmed board] {thanks} so usb 1.1 no good, must be 2.0 and never 3.0, just now driver selfloaded ok, then I tried send file said ok. JH code took over, then reboot TEC-1 by psu cycle, but now cant repeat it, weird, now this
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89837914_637419460374686_4924841966698496000_n.png)
-
-[have you tried another usb cable?] not yet. do that now, just took out external hub [ok] can't find another so instead I uninstall "unknown driver" reinstall per ur .rar, then reboot and look
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89734863_210309730063959_5004646303053905920_n.png)
-
-if I do one upload it will work then kill the driver off, here goes, nope failed 
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89692128_198631294752868_507530491457437696_n.png)
-
-[I'd suggest swap cables as a good first step, data cable, not charge cable! no data lines on a charge cable] ok.. all 4 pins active. found one in junk box, near new. trying...look mum
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89789089_143927083603501_6027488954960314368_n.png)
-
-[happy face, throw that other one away!] acid test see if repeatable, ok, 5 times both usb ports on pc. 
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/89721962_219255152463685_5231738086035030016_n.png)
-
-
-## Appendix 2
 
 9:17 PM
 hi John, hope ur well, Melb is a tough place these days... can i ask u...i redid the circuit dead bug, still cant make either echo-Z80 program to work, hoping for even more simple test code. plz 🙂
@@ -723,126 +695,37 @@ serial.interrupt 1
 terminal.caps 0
 ; end
 
-===============================
-
-cool howd u do that ?
-
-
-i can just compile that listing?
-
-
-
-You prefix code with ```
-
-
-and close it with ```
-
-
-Mary had a little lamb
-
-
-Yes those listings will just work
-
-
-put them in files simple-echo.z80 and mycomputer.emu
-
-
-are u ok i cut and past this chat in fb tec-1 page?
-
-
-
-Yes hold on I'm going to post it
-
-
-thanks. u find i asked the first question there
-
-
-2hr ago
-
-
-
-Oh right
-
-
-then please answer it. It seems not to work in posts 🙄
-
-
-just works in messenger
-
-
-not sure what u mean
-
-
-
-I can't post code on Facebook in posts or comments using this trick. It only works here in messenger
-
-
-oh i see the```
-
-
-try
-
-
-code // your code here
-
-
-https://www.facebook.com/help/work/541260132750354?helpref=search
-
-
-nope no diff
-
-
-
-I'll need to read that article, may workplace works differently from normal facebook
-
-
-
-
-you posted in git or fb ?
-
-
-
-Just then Facebook
-
-
-ok
-
-
-.emu is not there, shall i add i
-
-
-
-Yes good idea
-
-
-oh it add .txt to the end ttjhats wrong
-
-
-
-We really should put it on GitHub, FB is a bit crude for this
-
-
-ok\
-
-
-fixed
-
-
-
-great
+========
+chat with JH; cool howd u do that ? i can just compile that listing? You prefix code with ``` and close it with ```
+Yes those listings will just work put them in files simple-echo.z80 and mycomputer.emu 
 
 in the repo https://github.com/tec1group/software-repo/tree/master/misc
+============
 
 
+16aug
+try with a 7.3728 xtal, simple-echo, dont work. need to write my own test code.
+
+20sept
+building 555 cct to control /M1, /WAIT to step thru instructions
+
+https://z80project.wordpress.com/2014/02/16/single-step-instruction-circuit/
+
+18oct
+
+testing simple-echo.z80  
+what is the terminal baud rate?
 
 
-Chat Conversation End
-Type a message...
+2nov
+
+6850 pin 7 no pulse, 
+74138 pin 4 pulse yes, 
+they should be the same on both.
+
+read this
+
+https://electronics.stackexchange.com/questions/164027/z80-simple-computer-troubleshooting-iorq-pin-not-going-low
 
 
-
-
-
-
-----------------
 
