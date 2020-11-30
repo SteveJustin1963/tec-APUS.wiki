@@ -1,22 +1,17 @@
-
-## Inspiration
-
-* John Hardy and Grant Searl 
-* https://github.com/feilipu/yaz180
-* and others
-
-
- 
  
 ## Abstract
 Forth, 9511, APU, 6850, UART, Z80, Putty, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
  
 ## Introduction
-The TEC-1 needs a serial port especialy when Forth runs, adding maths support may help as well. 
-Options for serial are 
-bitbang serial without hardware
-https://github.com/SteveJustin1963/tec-BANG 
+
+The TEC-1 can take serial input on the DAT board and output to any free latch port with bitbang code, doing this can slow the system. passing load to a circuit will make transfers easier, setup serial session in software and such as Forth. the second part apu, can take maths load off the system 
+
 or use a dedicated serial or other SIA or IO chip or IO, in this case thewill try the MC6850. Description; its a "a classic Motorola chips ...old and simple" with up to 1.0 Mbps transmission, with a 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16). the old AM9511 APU - Arithmetic Processing Unit...has 32 bit floating point operations...still available and cheap” and runs so hot (2 watts) u can cook a hotdog. am going to try that. or a thermocouple to get some power back ?
+
+* John Hardy and Grant Searl 
+* https://github.com/feilipu/yaz180
+
+
 
 ## Observe and Question
 The TEC-1 can expand its IO with serial IO, not only for data transfer but also as ASCII display. 
@@ -104,6 +99,8 @@ https://github.com/SteveJustin1963/z88dk/tree/master/libsrc/_DEVELOPMENT/target/
 * try qubit, p-bit or stochastic processing 
   * https://github.com/SteveJustin1963/tec-QUBIT
   * https://github.com/SteveJustin1963/tec-STOCH
+
+https://github.com/SteveJustin1963/tec-BANG 
 
  
 ## Software
