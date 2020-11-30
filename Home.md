@@ -25,73 +25,36 @@ and also because of Forth, use an old but still available APU. the AM9511
 
 ## Observe and Question
 
-The TEC-1 has a few IO centric addons such as 
-* https://github.com/SteveJustin1963/tec-SIO-BC
-* https://github.com/SteveJustin1963/tec-IO
-* https://github.com/SteveJustin1963/tec-RELAY
-* https://github.com/SteveJustin1963/tec-DAT
-  * serial input with bitbang
-  * ASCII display output
-* future; https://github.com/SteveJustin1963/tec-Vectrex 
-* future; https://github.com/SteveJustin1963/tec-VGA  
+The TEC-1 has some IO addons such as;
+* https://github.com/SteveJustin1963/tec-IO, ports
+* https://github.com/SteveJustin1963/tec-RELAY, io relays
+* https://github.com/SteveJustin1963/tec-DAT; crude serial input and ASCII display output, data audio encoded/decode 
+* https://github.com/SteveJustin1963/tec-SERIAL-BG; serial io
+* https://github.com/SteveJustin1963/tec-SIO-BC, serial io
 
-but there is no universal serial system 
-adding serial port to terminal becomes a display 
-
-
-
-
-* Comparisons of CPU
-- published spec Z80, 0.580 MIPS at 4.000 MHz, will use 7.3728 MHz clk so uart is in spec, 
-new mips is 7.3728/4*0.580=1.0691
-- other cpus 
-* 6502, 0.430 MIPS at 1.000 MHz
-* 6809, 0.420 MIPS at 1.000 MHz
-* 8086, 0.330 MIPS at 5.000 MHz
-* 8051, 1 instruction /cycle, 50 Mips at 50 MHz
-- the avr range of mcu like attiny etc are all risc based, usually get one instruction per clk cycle
+adding tec-APUS adds functionality 
+* port controlled uart
+* port controlled apu, /int signal ready
 
 
 ## Theory - Testable
-an APU can/could take load off z80 code, 9511 published speeds caparied to raw code can be evident.  
-MIPS of <, >, less, greater, compare asm code vs forth code vs APU
-
+forth serial IDE
+maths faster
  
 ## Prediction
-- am predicting Forth + 9511 is the fastest, forth next, asm last
-- predict using https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC will be easier than just forth+asm calls. the library needs extending if 9511 avail.
-
+* high baud rate can behave like a display
+* coding easier for https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC 
  
 ## Method
-- use Grant Searls uart cct and on pc side use usb-ttl com port cable, on pcb side can run ttl on board. if have a proper rs232 port on pc then run that into max232 on pcb 
-- use www docs for 9511 cct 
-- combine cct in easyEDA
-- build proto then smoke test
-- install https://github.com/SteveJustin1963/tec-EMU-BG onto tec1 to transfer code
-- do serial loop test with JH code “echo-Z80” "At this stage don't expect it to work, need to integrate and examine with logic analyser till perfect." JH
-- 9511 test code then code to test all math functions 
-8. Speed Test
-  * ASM math < Forth math < Forth + 9511 
-  * Code cycles; ASM math > Forth math > Forth + 9511 
-  * Code length; ASM math > Forth math > Forth + 9511 
+* use Grant Searls cct + usb-ttl cable
+* use https://github.com/SteveJustin1963/tec-EMU-BG 
+* test JH “echo-Z80” 
+* 9511 code test
 
-Problem, what will be the time base to measure against? how is this coded ?
-
-
-4. test serial 
-5. 9511 test
-6. Speed Test
 
 ## Report, figures, tables
-7. Speed Test
-* ASM math < Forth math < Forth + 9511 
-* Code cycles; ASM math > Forth math > Forth + 9511 
-* Code length; ASM math > Forth math > Forth + 9511 
  
 ## Results
-* ASM math < Forth math < Forth + 9511 
-* Code cycles; ASM math > Forth math > Forth + 9511 
-* Code length; ASM math > Forth math > Forth + 9511 
  
 ## Discuss objectively, scientific significance
  
@@ -100,7 +63,6 @@ Problem, what will be the time base to measure against? how is this coded ?
 ## Acknowledgements
  
 ## References
-* 
 
 https://github.com/feilipu/yaz180
 
