@@ -1,8 +1,8 @@
  
 ## Abstract
 * Forth, 
-* APU, 9511
 * UART, 6850
+* APU, 9511
   * Floating-point 32 bit double precision
   * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
 
