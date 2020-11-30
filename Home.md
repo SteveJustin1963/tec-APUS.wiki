@@ -1,6 +1,12 @@
  
 ## Abstract
-Forth, 9511, APU, 6850, UART, Z80, Putty-serial terminal software, Floating-point 32 bit double precision, ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
+* Forth, 
+* APU, 9511
+* UART, 6850
+  * Floating-point 32 bit double precision
+  * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
+
+* serial terminal software, Putty
  
 ## Introduction
 
