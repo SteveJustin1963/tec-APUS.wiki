@@ -1,33 +1,36 @@
  
 ## Abstract
-* Forth, 
+* Forth, HEX transfer
 * UART, 6850
 * APU, 9511
   * Floating-point 32 bit double precision
   * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
 
-* serial terminal software, Putty
+* Putty; serial terminal software,
  
 ## Introduction
 
-The TEC-1 can take serial input on the DAT board and output to any free latch port with bitbang code or hex transfer code. using a uart circuit takes load of z80, helps apps like hex transfer and Forth. adding a the apu can take maths load off z80.
+The TEC-1 can take serial input via https://github.com/SteveJustin1963/tec-DAT and output to any free latch port using bitbang code or hex transfer code. BUt using a UART circuit takes load of the z80, helps apps like hex transfer and Forth. adding a the APU takes maths load off the z80, latency is not considered.
 
 per John Hardy and Grant Searl, will use the MC6850... "a classic Motorola chips ...old and simple" 
 * up to 1.0 Mbps transmission 
 * 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16). 
 
-also because of Forth, i also want to add a APU (Arithmetic Processing Unit) so i chose an old AM9511  
+and also because of Forth, use an old but still available APU. the AM9511  
 * 32 bit floating point operations
 * still available and cheap
-* sadly runs hot at 2 watts. perhaps add a thermocouple to get power back.
-
-
-
+* sadly runs hot at 2 watts. add a thermocouple to recover power, temp sense to track heat.
 
 
 
 ## Observe and Question
-The TEC-1 can expand its IO with serial IO, not only for data transfer but also as ASCII display. 
+The TEC-1 has IO add ons such as 
+* https://github.com/SteveJustin1963/tec-SIO-BC
+* https://github.com/SteveJustin1963/tec-IO
+* https://github.com/SteveJustin1963/tec-RELAY
+* 
+
+with serial IO, not only for data transfer but also as ASCII display. 
 The other displays already on the TEC1 is the LCD from the tec-DAT. Further projects can add https://github.com/SteveJustin1963/tec-Vectrex or https://github.com/SteveJustin1963/tec-VGA  adding serial port to terminal becomes a  display and used by forth. Adding the APU could improve math speed, maybe. 
 
 * Comparisons of CPU
