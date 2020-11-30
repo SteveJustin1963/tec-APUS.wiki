@@ -24,14 +24,22 @@ and also because of Forth, use an old but still available APU. the AM9511
 
 
 ## Observe and Question
-The TEC-1 has IO add ons such as 
+
+The TEC-1 has a few IO centric addons such as 
 * https://github.com/SteveJustin1963/tec-SIO-BC
 * https://github.com/SteveJustin1963/tec-IO
 * https://github.com/SteveJustin1963/tec-RELAY
-* 
+* https://github.com/SteveJustin1963/tec-DAT
+  * serial input with bitbang
+  * ASCII display output
+* future; https://github.com/SteveJustin1963/tec-Vectrex 
+* future; https://github.com/SteveJustin1963/tec-VGA  
 
-with serial IO, not only for data transfer but also as ASCII display. 
-The other displays already on the TEC1 is the LCD from the tec-DAT. Further projects can add https://github.com/SteveJustin1963/tec-Vectrex or https://github.com/SteveJustin1963/tec-VGA  adding serial port to terminal becomes a  display and used by forth. Adding the APU could improve math speed, maybe. 
+but there is no universal serial system 
+adding serial port to terminal becomes a display 
+
+
+
 
 * Comparisons of CPU
 - published spec Z80, 0.580 MIPS at 4.000 MHz, will use 7.3728 MHz clk so uart is in spec, 
