@@ -828,8 +828,8 @@ http://www.z80.info/1653.htm
 
 asked fb group if ok to hang multiple things off the one /iorq line
 
- 
-
+7feb2021 
+ask jh how to run firth in ram from 800-3000, 6 stacked 2k ram chips. what is the correct config for constants.z80 file ? 
 
 
 
