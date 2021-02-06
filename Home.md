@@ -329,40 +329,42 @@ https://easyeda.com/editor#id=3d24ea11f2c34d8e9d85bcebfb973e56|ae71a3a950394ad6b
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/7-5.1.jpg)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/7-5.2.jpg)
 
-11 may
+* 11 may
 
 i have made so many mistakes on the wiring its taking more effort to correct them than start again. so i cut off all orange wires. aaahhh! debating if just order a pcb, but my rule of thumb is always make a prototype before committing to pcb. will rewire this time power first in red and black on component side, as multi drop then data in orange avoiding star wiring. 
 
-12 may
+* 12 may
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/12may-2.png)
 
-23 may. been sick back to it now. adding d and a lines.
+* 23 may. 
+been sick back to it now. adding d and a lines.
 Is the IO range A0-A7? to go higher need the A reg? is that right ?. had A8 wired to 9511, shud i drop it down to A7 ?
 
 https://maker.pro/pic/projects/z80-project-part-4-basic-io-and-writing-your-first-program
 
-29 may. ff. r1=0. why. shd be 4k7.
+* 29 may. 
+ff. r1=0. why. shd be 4k7.
 found it, 5v each side.. now fixed
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/shrt1.png)
 
-30 may
+* 30 may
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/30may-1.png)
 
-2 june
+* 2 june
 FINISHED wiring
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/fin-1.png)
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/fin-2.png)
 
-8jun
+* 8jun
 tec-1 expansion port finished wiring. had them reversed on first ver, now swapped as ribbon goes on top not under.
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/8jun.png)
 
 need to mount tec-1 badly. screwed to wood with over hang coz pins stick out under 2cm. test with all chips in and slow clock 4049. fail. see tec1 group vid 6jly2020. took out 2 chips, tec1 running. put 6850 in, boots ok. 
 
-12jun
+* 12jun
 
 have tried both programs in https://github.com/jhlagado/echo-Z80 with baud 115200 and cant get anything to come back in putty. am using baud rate chip 7.3728mhz, ideas next ? asm80 makes a 64k bin files, thats way to big. when i decompile it with oshonsoft, its got asm code as well as lots of nop. bens emu is hardwired for org 0000 ?
 <pre><code>
@@ -371,15 +373,13 @@ SERIALMODE: EQU 6850
 0000 RAM_SIZE: EQU $800 …See More
 </code></pre>
 
-
-
 this shud make a 2k bin not 64k ?
 
 Břīåñ CHIHД ; I've been using ASM80 to debug and z80asm to compile. It creates a binary file with the actual size. I also use hexdump to give me the size in hex. I use a mac.
 
 Hans Otten; ASM80 seems to dump all 64K as bin. Compile, download the hex file from the workspace and convert that to bin. Results in 89 byte bin file for hello.z80, load address 0000h
 
-14 june
+* 14 june
 
 Martin Malý <tickets@webscript.uservoice.com>
 I guess you are looking for the .binfrom and .binto directives. See https://manual.asm80.com/directives
@@ -392,13 +392,13 @@ Starting address for binary download, default is 0. (Only valid for "Download BI
 
 Last address for binary download (this address WILL NOT BE INCLUDED in binary file) Default is 65536. (Only valid for "Download BIN" function in IDE)
 
-26 june
+* 26 june
 
 need breakout pins to run datascope
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4857-2.jpg)
 
-11 july
+* 11 july
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/110720a.jpg)
 
@@ -415,20 +415,13 @@ i commented this out to try and compile at 0800, will this work ?
 
 hello.z80 is the file
 
-
-
 I think this is for the 6850, ports 80 and 81. I should work
-
 
 yes thats right
 
-
-
 The code originally came from asm80 manual
 
-
 So you should be able to see it run on asm80 if you have the emulation file set up
-
 
 See https://manual.asm80.com/generic-emulators
 Generic Emulators
@@ -461,13 +454,13 @@ Leek, United Kingdom
 
 
 
-21july
+* 21july
 buzz out wiring
 found another error /int to pin17 z80. 
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/109933646_2747741138792587_6169882162472138810_n.jpg)
 
-22july
+* 22july
 found 4 errors, fixed
 
 ordered a CM603 Gold / Ceramic Pravetz ACIA Interface Adapter 1MHz IC MC6850P Motorola. Never Used “Pulls from Unused Military Equipment”. 
@@ -486,7 +479,7 @@ https://github.com/SteveJustin1963/tec-APUS/blob/master/docs/How%20these%20commu
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/bul2.jpg)
 
-27july
+* 27july
 
 review
 http://searle.x10host.com/z80/SimpleZ80.html
@@ -501,37 +494,24 @@ Stephen Justin John Hardy; i redid the circuit dead bug, still cant make either 
 
 John reply see, try new code
 
-
 9:17 PM
 hi John, hope ur well, Melb is a tough place these days... can i ask u...i redid the circuit dead bug, still cant make either echo-Z80 program to work, hoping for even more simple test code. plz 🙂
 
-
-
 Is this using the 6850 or Ben's serial circuit?
-
 
 yes 6850
 
-
 grant cct
-
 
 its about time i wrote some code, sorry
 
-
-
 It's just problem of not having both hardware and software on the same system. I haven't got anything working in hardware here. I think we need to go back to what Searle has written
-
 
 ok no worries. ill park this, and read into GS work for clues.
 
-
-
 this zip file contains initmini.asm which is a BIOS layer for his MSBASIC port, it basically talks to the 6850
 
-
 Hmm Facebook is broken, hold on
-
 
 http://searle.x10host.com/z80/sbc_NascomBasic.zip
 searle.x10host.com
@@ -541,53 +521,33 @@ In theory it should print out
 Z80 SBC By Grant Searle 
 Cold or warm start (C or W)?
 
-
 and then jump to COLDSTART or $0153 depending on the keystroke
-
 
 Cold and Warm are just places in the basic.asm file, around $0150 in memory but you can ignore that part
 
-
 so i cut and past that part
-
-
 
 yes
 
-
 you can see there are two .asm files, you really only need the stuff in the inimini.asm file
-
 
 ok. ill try
 
-
-
 we can test it in asm.80 first
-
 
 ok
 
-
-
 But code like this never just works. You need to try to read it.
-
 
 Is it as simple as just writing to the port to switch it on and then telling its output of boat do I need to have a lengthy setup procedure for the chat
 
-
-
 From memory the Grant Searle circuit uses ports $80 and $81 and an interrupt
-
 
 sorry typo
 
-
-
 It really should work immediately
 
-
 I'll try to emulate it in asm80 and share the set up. I did this once before
-
 
 yes asm80 works
 
@@ -802,21 +762,21 @@ in the repo https://github.com/tec1group/software-repo/tree/master/misc
 ============
 
 
-16aug
+* 16aug
 try with a 7.3728 xtal, simple-echo, dont work. need to write my own test code.
 
-20sept
+* 20sept
 building 555 cct to control /M1, /WAIT to step thru instructions
 
 https://z80project.wordpress.com/2014/02/16/single-step-instruction-circuit/
 
-18oct
+* 18oct
 
 testing simple-echo.z80  
 what is the terminal baud rate?
 
 
-2nov
+* 2nov
 /IORQ check, 6850 pin 14 , 74138 pin 4 pulse yes, same now, corrected wiring
 
 
@@ -828,7 +788,7 @@ http://www.z80.info/1653.htm
 
 asked fb group if ok to hang multiple things off the one /iorq line
 
-7feb2021 
+* 7feb2021 
 ask jh how to run firth in ram from 800-3000, 6 stacked 2k ram chips. what is the correct config for constants.z80 file ? 
 
 
