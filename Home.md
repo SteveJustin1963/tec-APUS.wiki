@@ -6,21 +6,18 @@
   * Floating-point 32 bit double precision
   * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
 
-* Putty; serial terminal software,
+ 
  
 ## Introduction
 
-The TEC-1 can take serial input via https://github.com/SteveJustin1963/tec-DAT and output to any free latch port using bitbang code or hex transfer code. BUt using a UART circuit takes load of the z80, helps apps like hex transfer and Forth. adding a the APU takes maths load off the z80, latency is not considered.
-
-per John Hardy and Grant Searl, will use the MC6850... "a classic Motorola chips ...old and simple" 
+use MC6850 add serial to TEC-1 
 * up to 1.0 Mbps transmission 
 * 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16). 
 
-and also because of Forth, use an old but still available APU. the AM9511  
+and AM9511 to do math
 * 32 bit floating point operations
 * still available and cheap
-* sadly runs hot at 2 watts. add a thermocouple to recover power, temp sense to track heat.
-
+* sadly runs hot at 2 watts. 
 
 
 ## Observe and Question
@@ -86,7 +83,8 @@ https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/dev
 https://github.com/SteveJustin1963/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
 
 ## Iterate, new hypotheses or predictions
-* The 9511 runs extremely hot, alternatives ?
+* The 9511 runs extremely hot, alternatives ? or add a thermocouple to recover power loss, temp sense to track heat.
+
 * try qubit, p-bit or stochastic processing 
   * https://github.com/SteveJustin1963/tec-QUBIT
   * https://github.com/SteveJustin1963/tec-STOCH
