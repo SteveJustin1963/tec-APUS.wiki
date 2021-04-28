@@ -47,6 +47,7 @@ maths faster
  
 ## Method
 * use Grant Searls cct + usb-ttl cable
+use cct in https://github.com/jhlagado/firth for MC6850
 * use https://github.com/SteveJustin1963/tec-EMU-BG 
 * test JH “echo-Z80” 
 * 9511 code test
