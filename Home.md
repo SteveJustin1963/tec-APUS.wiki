@@ -1,15 +1,4 @@
- 
-## Abstract
-* Forth, HEX transfer
-* UART, 6850
-* APU, 9511
-  * Floating-point 32 bit double precision
-  * ADD, SUB, MUL, DIV, SIN, COS, TAN, ASIN, ACOS, ATAN, LOG, LN, EXP, PWR
-
- 
- 
-## Introduction
-
+## Intro 
 use MC6850 add serial to TEC-1 
 * up to 1.0 Mbps transmission 
 * 7.3728 xtal can run 115,200 bps (/64) or 460,800 bps (/16). 
@@ -19,28 +8,11 @@ and AM9511 to do math
 * still available and cheap
 * sadly runs hot at 2 watts. 
 
+The TEC-1 has existing IO addons such as; tec-IO, tec-RELAY, tec-DAT with serial, tec-SERIAL-BG, tec-SIO-BC
 
-## Observe and Question
+and now another ...tec-APUS serial with maths 
 
-The TEC-1 has some IO addons such as;
-* https://github.com/SteveJustin1963/tec-IO, ports
-* https://github.com/SteveJustin1963/tec-RELAY, io relays
-* https://github.com/SteveJustin1963/tec-DAT; crude serial input and ASCII display output, data audio encoded/decode 
-* https://github.com/SteveJustin1963/tec-SERIAL-BG; serial io
-* https://github.com/SteveJustin1963/tec-SIO-BC, serial io
-
-adding tec-APUS adds functionality 
-* port controlled uart
-* port controlled apu, /int signal ready
-
-
-## Theory - Testable
-forth serial IDE
-maths faster
- 
-## Prediction
-* high baud rate can behave like a display
-* coding easier for https://github.com/SteveJustin1963/tec-Forth-SCIENTIFIC 
+we want to see if 9511 adds maths improvement, and if can use with forth and also tec-Forth-SCIENTIFIC 
  
 ## Method
 * use Grant Searls cct + usb-ttl cable
