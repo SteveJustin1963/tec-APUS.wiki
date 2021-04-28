@@ -15,57 +15,13 @@ and now another ...tec-APUS serial with maths
 we want to see if 9511 adds maths improvement, and if can use with forth and also tec-Forth-SCIENTIFIC 
  
 ## Method
-* use Grant Searls cct + usb-ttl cable
-use cct in https://github.com/jhlagado/firth for MC6850
+* copy Grant Searls circuit for 6850  https://github.com/jhlagado/firth 
 * use https://github.com/SteveJustin1963/tec-EMU-BG 
 * test JH “echo-Z80” 
-* 9511 code test
+* dev circuit for 9511 and code test
 
 
-## Report, figures, tables
- 
-## Results
- 
-## Discuss objectively, scientific significance
- 
-## Conclusion
- 
-## Acknowledgements
- 
-## References
 
-https://github.com/feilipu/yaz180
-
-https://en.wikipedia.org/wiki/Instructions_per_second
-
-https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
-
-https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
-
-http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
-
-http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
-
-https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
-
-https://feilipu.me/2017/02/22/characterising-am9511a-1-apu/
-
-https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
-
-https://github.com/SteveJustin1963/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
-
-## Iterate, new hypotheses or predictions
-* The 9511 runs extremely hot, alternatives ? or add a thermocouple to recover power loss, temp sense to track heat.
-
-* try qubit, p-bit or stochastic processing 
-  * https://github.com/SteveJustin1963/tec-QUBIT
-  * https://github.com/SteveJustin1963/tec-STOCH
-
-https://github.com/SteveJustin1963/tec-BANG 
-
- 
-## Software
-https://gist.github.com/jhlagado/1e13592eb960ebf51b1f03d92b513d65?fbclid=IwAR3TMQrLdt7XEVX5LBaR_A39m542dwm0wIp5AXCRv4Ern9mq87VFVXVwxx0
 
 
 
@@ -764,4 +720,39 @@ asked fb group if ok to hang multiple things off the one /iorq line
 thinking ill test serial by running firth...ask jh how to run firth in ram from 800-3000, 6 stacked 2k ram chips. what is the correct config for constants.z80 file ? 
 
 JH; Hi Stephen I have a series of constants declared in a file. I guess it could be moved up into ram but there's still the serial communicated. Right now that's expecting a routine at 38h because of interrupt mode 1. Forth is written to start at 0 because that's where reset puts the PC but if you can jump to 800 then the code could be moved there. I can test all this but what about the interrupt vector problem? There are ways around then but interrupt mode 2 is fairly complicated.
+
+
+
+## References
+
+https://github.com/feilipu/yaz180
+
+https://en.wikipedia.org/wiki/Instructions_per_second
+
+https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
+
+https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
+
+http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
+
+http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
+
+https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
+
+https://feilipu.me/2017/02/22/characterising-am9511a-1-apu/
+
+https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
+
+https://github.com/SteveJustin1963/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
+
+## Iterate, new hypotheses or predictions
+* The 9511 runs extremely hot, alternatives ? or add a thermocouple to recover power loss, temp sense to track heat.
+
+* try qubit, p-bit or stochastic processing 
+  * https://github.com/SteveJustin1963/tec-QUBIT
+  * https://github.com/SteveJustin1963/tec-STOCH
+
+https://github.com/SteveJustin1963/tec-BANG 
+
  
+
