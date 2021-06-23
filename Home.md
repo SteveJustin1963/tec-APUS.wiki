@@ -1,4 +1,10 @@
-
+## todo 
+* motherboard
+  * cascade another 74138 for low order ios, if needed
+  * check io map, account for current used io's, allocate so no clashes
+  * address and select line for 4k rom not 2k, try to fit forth, adjust ram select
+* 9511; divide clock 6 for 9511, 7.3728/6 = 1.2288, oe use /m1 as slow clock
+=============
 
 The TEC-1 other IO options like 
 * https://github.com/SteveJustin1963/tec-IO
@@ -696,14 +702,38 @@ i dont know clock rating of chip version i have, artiles says use low rate 1 ish
 redesign cct
 
 23 jun2021
-dedesigned cct
-to CJ
-HI, took ur advice and used port select more so redid sch, but i think i stuffed up 9511 decode with 2 port selects, not sure code will work, pls see attach, if u can help me,
+re-designed cct
 
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/202146837_4045648838862754_979472911366617873_n.jpg)
 
 
+SJ to ask CJ
+HI, took ur advice and used port select more so redid sch, but i think i stuffed up 9511 decode with 2 port selects, not sure code will work, pls see attach, if u can help me,
 
+
+HI, took ur advice and used port select more so redid sch, but i think i stuffed up 9511 decode with 2 port selects, not sure code will work, pls see attach, if u can help me,
+You sent Today at 3:16 PM
+You sent Today at 3:20 PM
+ill post in group as well
+3:49 PM
+Craig Jones
+Craig sent Today at 3:49 PM
+I haven't got my 9511's yet (still waiting...) so I didn't look at how to connect it yet! Let's see what the group says, (if anything, not many takers on hardware questions). Got my serial LCD prototype going, not ready to announce to group yet, still got some documentation to do.
+Craig Jones
+Craig sent Today at 3:49 PM
+You sent Today at 3:50 PM
+wow
+You sent Today at 3:52 PM
+the way i tried i put 2 io select lines on the one 9511. correct me, cant call 2 io lines at once?
+You sent Today at 3:52 PM
+back top drawing board
+Craig Jones
+Craig sent Today at 4:00 PM
+You can't use two i/o selects at the same time, C/D should connect to A0, what you need is a select that is enabled for 2 addresses; a0=0 and a0=1. look at the serial circuit I sent you, have a look at the 138 and see that I have connected a,b,c to a1,a2, and a3. this gives 8 cs lines each with two addresses, the 6850 has the same deal.
+4:40 PM
+Craig Jones
+Craig sent Today at 4:40 PM
+The other way to do it is like the LCD on the DAT board, connect CD to a higher address like A7.
 
 ## References
 
