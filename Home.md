@@ -1,4 +1,17 @@
 
+
+The TEC-1 other IO options like 
+* https://github.com/SteveJustin1963/tec-IO
+* https://github.com/SteveJustin1963/tec-RELAY
+* https://github.com/SteveJustin1963/tec-DAT
+* https://github.com/SteveJustin1963/tec-EMU-BG
+* https://github.com/SteveJustin1963/tec-SERIAL-BG
+* https://github.com/SteveJustin1963/tec-SIO-BC
+* https://github.com/SteveJustin1963/tec-BIT-BANG
+* https://github.com/SteveJustin1963/tec-SERIAL-LOAD
+* serial in https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
+
+
 ## loading code
 we will https://github.com/SteveJustin1963/tec-EMU-BG
 the usb part needs to load a driver
