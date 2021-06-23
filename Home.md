@@ -696,7 +696,7 @@ JH; Hi Stephen I have a series of constants declared in a file. I guess it could
 
 9511
 
-i dont know clock rating of chip version i have, artiles says use low rate 1 ish Mhz
+i dont know clock rating of chip version i have, artiles says use low rate 1 ish Mhz, use /M1 as slow clock
 
 12may2021
 redesign cct
@@ -715,25 +715,35 @@ HI, took ur advice and used port select more so redid sch, but i think i stuffed
 You sent Today at 3:16 PM
 You sent Today at 3:20 PM
 ill post in group as well
+
 3:49 PM
 Craig Jones
 Craig sent Today at 3:49 PM
-I haven't got my 9511's yet (still waiting...) so I didn't look at how to connect it yet! Let's see what the group says, (if anything, not many takers on hardware questions). Got my serial LCD prototype going, not ready to announce to group yet, still got some documentation to do.
+
+I haven't got my 9511's yet (still waiting...) 
+so I didn't look at how to connect it yet! Let's see what the group says, (if anything, not many takers on hardware questions). Got my serial LCD prototype going, not ready to announce to group yet, still got some documentation to do.
+
+
 Craig Jones
 Craig sent Today at 3:49 PM
+
 You sent Today at 3:50 PM
 wow
+
 You sent Today at 3:52 PM
 the way i tried i put 2 io select lines on the one 9511. correct me, cant call 2 io lines at once?
 You sent Today at 3:52 PM
 back top drawing board
+
 Craig Jones
 Craig sent Today at 4:00 PM
-You can't use two i/o selects at the same time, C/D should connect to A0, what you need is a select that is enabled for 2 addresses; a0=0 and a0=1. look at the serial circuit I sent you, have a look at the 138 and see that I have connected a,b,c to a1,a2, and a3. this gives 8 cs lines each with two addresses, the 6850 has the same deal.
-4:40 PM
-Craig Jones
-Craig sent Today at 4:40 PM
-The other way to do it is like the LCD on the DAT board, connect CD to a higher address like A7.
+-You cannot use two i/o selects at the same time, 
+-C/D should connect to A0, 
+- what you need is a select that is enabled for 2 addresses; a0=0 and a0=1. 
+- look at the serial circuit I sent you, 
+- have a look at the 138 and see that I have connected a,b,c to a1,a2, and a3. 
+- this gives 8 cs lines each with two addresses, the 6850 has the same deal.
+- The other way to do it is like the LCD on the DAT board, connect CD to a higher address like A7.
 
 ## References
 
