@@ -3,7 +3,7 @@
   * cascade another 74138 for low order ios, if needed
   * check io map, account for current used io's, allocate so no clashes
   * address and select line for 4k rom not 2k, try to fit forth, adjust ram select
-* 9511; divide clock 6 for 9511, 7.3728/6 = 1.2288, oe use /m1 as slow clock
+* 9511; divide clock 6 for 9511, 7.3728/6 = 1.2288, ore use /m1 as slow clk, thats approx 1/8 of main clk.
 =============
 
 The TEC-1 other IO options like 
