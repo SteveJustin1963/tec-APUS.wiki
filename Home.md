@@ -1,10 +1,3 @@
-## todo 
-* motherboard
-  * cascade another 74138 for low order ios, if needed
-  * check io map, account for current used io's, allocate so no clashes
-  * address and select line for 4k rom not 2k, try to fit forth, adjust ram select
-* 9511; divide clock 6 for 9511, 7.3728/6 = 1.2288, ore use /m1 as slow clk, thats approx 1/8 of main clk.
-=============
 
 The TEC-1 other IO options like 
 * https://github.com/SteveJustin1963/tec-IO
@@ -721,6 +714,14 @@ Craig sent Today at 4:00 PM
 - have a look at the 138 and see that I have connected a,b,c to a1,a2, and a3. 
 - this gives 8 cs lines each with two addresses, the 6850 has the same deal.
 - The other way to do it is like the LCD on the DAT board, connect CD to a higher address like A7.
+
+## todo 
+* motherboard
+  * cascade another 74138 for low order ios, if needed
+  * check io map, account for current used io's, allocate so no clashes
+  * address and select line for 4k rom not 2k, try to fit forth, adjust ram select
+* 9511; divide clock 6 for 9511, 7.3728/6 = 1.2288, ore use /m1 as slow clk, thats approx 1/8 of main clk.
+
 
 5 july order 5x pcbs
 
