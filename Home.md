@@ -17,23 +17,6 @@ The TEC-1 other IO options like
 * https://github.com/SteveJustin1963/tec-SERIAL-LOAD
 * serial in https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
 
-
-## loading code
-we will https://github.com/SteveJustin1963/tec-EMU-BG
-the usb part needs to load a driver
-
-![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
-
-- load driver for emu then transfer ECHO file..pass
-- reove rom and place EMU board into socket
-- the "eprom socket is 0000-07FF, 
-- RAM is 800-0FFF, 
-- expansion socket is 1000-17FF, 
-
-
-- you still need RAM, EMU only emulates eprom, 
-- if EMU is in eprom socket, it will place your code from 0000, when you code in the assembler, you'll usually want to tell it where your code is originating. Default to MON1B/2 ROMS internally, and with reset line to EMU, after code loads it'll restart and load the new ROM image" (BG)
-- reboot, load echo, run putty 9600, shows nothing 
 - "It should print out "Echo 2020", not convinced the ACIA is working yet. use logic probe/oscilloscope, should see bits on the line. code does the right thing in emulator-simplified scenario. could write simpler program just wrote output some characters. too many variables. guess 6850 is good." (JH) 
 - I press reset on the TEC-1, nothing ? hung code ? "It should do nothing. It doesn't have a monitor. We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it, it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of RAM, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
   * ROM_SIZE        equ     $800
@@ -45,12 +28,6 @@ the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file sh
   * memory.rom.to     0x7FF
   * memory.ram.from 0x800
   * memory.ram.to     0x1000
-
-* [This may not solve the problem but it's one source of bugs. Also I created another file in the same folder. It does one thing: prints "Hello World!" over and over. simple.z80
-  * left:   main.z80
-  * right: hello.z80" 
-
-
 
 
 
