@@ -745,6 +745,9 @@ Craig sent Today at 4:00 PM
 - this gives 8 cs lines each with two addresses, the 6850 has the same deal.
 - The other way to do it is like the LCD on the DAT board, connect CD to a higher address like A7.
 
+5 july order 5x pcbs
+
+
 ## References
 
 https://github.com/feilipu/yaz180
