@@ -1,4 +1,6 @@
-
+`1 2 3 4
+4 5 6 7
+`
 The TEC-1 other IO options like 
 * https://github.com/SteveJustin1963/tec-IO
 * https://github.com/SteveJustin1963/tec-RELAY
@@ -523,7 +525,7 @@ notWrap:        LD       (serInPtr),HL
                 JR       C,rts0
                 LD       A,RTS_HIGH
                 OUT      ($80),A
-rts0:           POP      HL
+rts0:           POP      `HL`
                 POP      AF
                 EI
                 RETI
