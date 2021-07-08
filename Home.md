@@ -1,5 +1,5 @@
  
-The TEC-1 other IO options like 
+The TEC-1 has other IO options aka; 
 * https://github.com/SteveJustin1963/tec-IO
 * https://github.com/SteveJustin1963/tec-RELAY
 * https://github.com/SteveJustin1963/tec-DAT
@@ -9,6 +9,8 @@ The TEC-1 other IO options like
 * https://github.com/SteveJustin1963/tec-BIT-BANG
 * https://github.com/SteveJustin1963/tec-SERIAL-LOAD
 * serial in https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
+
+## Journal
 
 - "It should print out "Echo 2020", not convinced the ACIA is working yet. use logic probe/oscilloscope, should see bits on the line. code does the right thing in emulator-simplified scenario. could write simpler program just wrote output some characters. too many variables. guess 6850 is good." (JH) 
 - I press reset on the TEC-1, nothing ? hung code ? "It should do nothing. It doesn't have a monitor. We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it, it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of RAM, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
