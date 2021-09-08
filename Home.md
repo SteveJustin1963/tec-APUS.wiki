@@ -9,7 +9,7 @@ The TEC-1 has other IO options aka;
 * https://github.com/SteveJustin1963/tec-BIT-BANG
 * https://github.com/SteveJustin1963/tec-SERIAL-LOAD
 * serial in https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
-* https://www.facebook.com/groups/623556744820045/posts/1139514603224254/?__cft__[0]=AZX7Dk4sGo4shwa5KK-mRcQGbUg3obYNTP6pMIcHFJCoCxHFAtRJmFX-4Ti42dODAHqwkyq5r_HD9E2nHCa1kjMyvlixEuSq18xnyOL0RVcVQ9uKS1ujAFpyolpYhMQo9TDjGBm-PSnNgZ8w3kg71-p2&__tn__=R]-R
+* https://www.facebook.com/groups/623556744820045/posts/1139514603224254/
 
 
 
