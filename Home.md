@@ -29,20 +29,6 @@ the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file sh
 
 
 
-* Is the breadboard reliable? It has loose connections, inserting wires disturbes previous connections. If pin ends if different thickness it splays clamp to different width, causing thinner pins to be intermittent
-* making veroboard version
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/IMG_4233.jpg)
- 
-* In GS design, CTS is GND, I am not using MAX232 but direct USB-TTL cable, output from 6850 RTS is floating. need to pull? 
-
-http://www.summitdata.com/blog/uart-flow-control-rtscts-necessary-proper-operation-wireless-modules/
-
-* says; "throughput that is lower than the throughput of the UART (baud rate, parity, and stop bits) setting or the risk of potential data loss or module reset is accepted by the developer, then the CTS input line can be pulled to 0v/Gnd [GS design] and RTS output line allowed to float ".. ok leave floating.
-
-* retest same code, same result, no output.
-
-![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/143650.png)
 
 * trying hello.z80
 * C:\Users\steve>"C:\Users\steve\Documents\Talking Electronics\tec-EMU-BG\rar-file
