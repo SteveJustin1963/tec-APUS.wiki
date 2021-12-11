@@ -703,7 +703,30 @@ Craig sent Today at 4:00 PM
 * 9511; divide clock 6 for 9511, 7.3728/6 = 1.2288, ore use /m1 as slow clk, thats approx 1/8 of main clk.
 
 
-5 july order 5x pcbs
+5 july order 10x pcbs
+
+
+10 dec 2021
+## SJ and CJ
+
+mint nice work
+
+Craig Jones; My job is getting it to run on the TEC/SC so I have to learn how to program it myself, I'm not a Forth guy either so it's going to be a steep learning curve! I think Ken and John have squeezed a lot into the 2k space of the original TEC ROM.
+
+i hope it works out, me too new learning ahead. i hope mint will run thru a serial port
+
+Craig Jones; Yes, It only runs through a serial port, The whole idea is to get it to run on an old TEC-1, 2k rom 2k ram.
+Of course you need to add a serial port to the original TEC, it will support either bit bang like the SC or 6850 ACIA. your APU board would be perfect!
+
+cool and the maths chip as well so mint can do higher maths i hope
+
+Craig Jones; Of course! it's all part of the fun!😂😉
+
+the port addressing needs a new circuit per CH advice, if u can pencil me a cct ill make new boards, or ill take a stab
+
+Craig Jones; Yes, we will have to do a mod on the TEC board to gain some IO,  I will talk to CH and get his thoughts.
+I am about a day away from trying the APU, so don't get too excited about another rev until we get it fully working!
+
 
 
 ## References
