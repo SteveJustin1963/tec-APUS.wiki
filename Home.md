@@ -706,10 +706,38 @@ Craig sent Today at 4:00 PM
 5 july order 10x pcbs
 
 
-10 dec 2021
-## SJ and CJ
+000000000000
+You sent
+craig jones got the 9511 working with ur code. yay.
+You sent
+ok
+John
+John Hardy
+Really? That code I wrote ages ago for the Apu coprocessor?
+You sent
+yep. i am amazed. ur stuff is good
+John
+Lol it's hard to believe. He got my Mint code working the same way so there you go
+John
+John Hardy
+Code isn't supposed to work that way 😉 there should be lots of debugging first
+You sent
+Wed 8:05 PM
+You sent
+“the tec-1 has never had an undetected error” 😂
+John
+John Hardy
+Only 100% detected errors
+Write to John Hardy
 
-10 dec 2021
+0000000000000
+
+
+
+
+
+
+
 
 
 ## References
