@@ -695,45 +695,18 @@ Craig sent Today at 4:00 PM
 - this gives 8 cs lines each with two addresses, the 6850 has the same deal.
 - The other way to do it is like the LCD on the DAT board, connect CD to a higher address like A7.
 
-## todo 
-* motherboard
-  * cascade another 74138 for low order ios, if needed
-  * check io map, account for current used io's, allocate so no clashes
-  * address and select line for 4k rom not 2k, try to fit forth, adjust ram select
-* 9511; divide clock 6 for 9511, 7.3728/6 = 1.2288, ore use /m1 as slow clk, thats approx 1/8 of main clk.
-
-
-5 july order 10x pcbs
-
-
 000000000000
-You sent
-craig jones got the 9511 working with ur code. yay.
-You sent
-ok
-John
-John Hardy
-Really? That code I wrote ages ago for the Apu coprocessor?
-You sent
-yep. i am amazed. ur stuff is good
-John
-Lol it's hard to believe. He got my Mint code working the same way so there you go
-John
-John Hardy
-Code isn't supposed to work that way 😉 there should be lots of debugging first
-You sent
-Wed 8:05 PM
-You sent
-“the tec-1 has never had an undetected error” 😂
-John
-John Hardy
-Only 100% detected errors
-Write to John Hardy
+
+to JH. craig jones got the 9511 working with ur code. yay.
+John Hardy. Really? That code I wrote ages ago for the Apu coprocessor?
+sj, yep. i am amazed. ur stuff is good
+John. Lol it's hard to believe. He got my Mint code working the same way so there you go.
+Code isn't supposed to work that way 😉 there should be lots of debugging first. 
 
 0000000000000
 
 
-Craig Jones
+Craig Jones. 
 I plan on using a 74HC688 for the APU (like RC2014 boards) because the decoding is a little different that usual, this will mean that it can be decoded anywhere in the bottom 256 I/O addresses.
 Yes, I agree, all addons should have on-board decoding to allow the option of decoding at different addresses. It's not crazy but there is a limit to the number of devices that the Z80 can drive, this is why some Z80 systems have buffered address and data lines, it's not so much of a problem with CMOS processors (which we all should be using). 
 It's a 8 bit comparator, you put A0-A7 on the 'P' side and pullup or pull down the inputs on the 'Q' side, when they both match the one output goes low - decoding 1 address in 256.
