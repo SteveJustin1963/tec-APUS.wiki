@@ -646,7 +646,7 @@ JH; Hi Stephen I have a series of constants declared in a file. I guess it could
 
 9511
 
-i dont know clock rating of chip version i have, artiles says use low rate 1 ish Mhz, use /M1 as slow clock
+i dont know clock rating of chip version i have, articles says use low rate 1Mhz-ish, may can use the /M1 as slow clock
 
 12may2021
 redesign cct
@@ -707,9 +707,14 @@ Code isn't supposed to work that way 😉 there should be lots of debugging firs
 
 
 Craig Jones. 
-I plan on using a 74HC688 for the APU (like RC2014 boards) because the decoding is a little different that usual, this will mean that it can be decoded anywhere in the bottom 256 I/O addresses.
-Yes, I agree, all addons should have on-board decoding to allow the option of decoding at different addresses. It's not crazy but there is a limit to the number of devices that the Z80 can drive, this is why some Z80 systems have buffered address and data lines, it's not so much of a problem with CMOS processors (which we all should be using). 
-It's a 8 bit comparator, you put A0-A7 on the 'P' side and pullup or pull down the inputs on the 'Q' side, when they both match the one output goes low - decoding 1 address in 256.
+I plan on using a 74HC688 for the APU (like RC2014 boards) because the decoding is a little different that usual, 
+this will mean that it can be decoded anywhere in the bottom 256 I/O addresses.
+Yes, I agree, all addons should have on-board decoding to allow the option of decoding at different addresses. 
+It's not crazy but there is a limit to the number of devices that the Z80 can drive, 
+this is why some Z80 systems have buffered address and data lines, 
+it's not so much of a problem with CMOS processors (which we all should be using). 
+It's a 8 bit comparator, you put A0-A7 on the 'P' side and pullup or pull down the inputs on the 'Q' side, 
+when they both match the one output goes low - decoding 1 address in 256.
 Leave off A0 and you decode 2 consecutive addresses in 256, and so on.
 
 000000000000
