@@ -714,8 +714,17 @@ Leave off A0 and you decode 2 consecutive addresses in 256, and so on.
 
 000000000000
 
+14th Feb
+You sent
+hi Craig can I use the code u have for the 9511 work ?
 
+Craig Jones
+I know you are chomping at the bit to get this going, I am going as fast as I can!😅😄. 
+I have used Phillip Stevens Z80 conversion of the Lawrence Livermore Labs Floating Point Library from Herb Johnson, so now I can enter numbers via the terminal and use this library to do a Floating Point calculation and display the result on the terminal. 
+Phillip also has code to use the APU, but it's a bit complicated so I will start with something simpler. 
+This is where I am up too so far. https://github.com/feilipu/LLL-Floating-Point
 
+0000000000
 
 
 
