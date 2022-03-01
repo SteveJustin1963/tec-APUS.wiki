@@ -6,8 +6,10 @@
 
 - "It should print out "Echo 2020", not convinced the ACIA is working yet. use logic probe/oscilloscope, should see bits on the line. code does the right thing in emulator-simplified scenario. could write simpler program just wrote output some characters. too many variables. guess 6850 is good." (JH) 
 - I press reset on the TEC-1, nothing ? hung code ? "It should do nothing. It doesn't have a monitor. We can add code to display stuff but the idea is to be really simple. One possible issue is the RAM_SIZE was set too big. Unless you changed it, it was set to 64K - ROM_SIZE. It should have been much lower like 2K. This is an issue because the stack pointer is set to the end of RAM, i.e that would be a crash. Set it for a 2K ROM and 2K RAM. i.e.  
-  `* ROM_SIZE        equ     00
-  `* RAM_SIZE        equ     00  `    
+```
+ROM_SIZE        equ     00
+RAM_SIZE        equ     00  `    
+```
 
 * [I would have seen a problem if I had set the emulation file correctly to reflect 
 the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file should have the lines 
