@@ -9,7 +9,7 @@
 .binto 0130h
 ```
 
-### OshonSoft IDE
+## OshonSoft IDE
 - to trim code length insert this
 ```
 Define RAMEND = 4095
@@ -17,7 +17,7 @@ Define RAMEND = 4095
 compile to .obj (binary) which (normally) is the same as .hex file
 
 
-### EPROM emulator 
+## EPROM emulator 
 - you can use an EEPROM, fast to erase and reprogram but you can use a EMU form Ben
 - https://github.com/SteveJustin1963/tec-EMU-BG 
 - a https://github.com/OliviliK/STM32F103/wiki/F103CB piggy backs onto the EMU
@@ -30,7 +30,7 @@ compile to .obj (binary) which (normally) is the same as .hex file
 - the micro usb connector on the EMU is VERY easy to break off, do not stress the joint.
 - open a DOS box (C:\cmd) then load your code with Bens .bat file run. The bat file calls a python script to load all the code. 
 
-### Cable
+## Cable
 - the tec-APUS uses TTL serial not RS-232, use a usb to serial-TTL cable
 - it has a TTL to USB bridging chip inside eg FT232R or PL2303TA and also emulates a virtual com port via a PnP driver load. 
 - When the USB end goes into pc's USB, it will activate PnP and windows will auto install drivers and creates a virtual com port 
@@ -49,7 +49,7 @@ Green=TXD
 - do loopback test on the cable, short TX to RX (white-green), typing anything.. It should echo back at any baud speed.
 
 
-### Terminal
+## Terminal
 Then run a terminal app to generate ascii text such as
 - https://www.putty.org/    
 - https://www.chiark.greenend.org.uk/~sgtatham/putty/
@@ -64,7 +64,7 @@ Then run a terminal app to generate ascii text such as
  
  
 
-### other io ports for the tec-1
+## other io ports for the tec-1
 - https://github.com/SteveJustin1963/tec-IO
 - https://github.com/SteveJustin1963/tec-RELAY
 - https://github.com/SteveJustin1963/tec-DAT
@@ -78,7 +78,11 @@ Then run a terminal app to generate ascii text such as
 
 
 
-### References
+
+## Ref
+- https://github.com/SteveJustin1963/tec-MINT
+- https://github.com/jhlagado/firth
+- https://github.com/yesco/ALForth
 - https://github.com/feilipu/yaz180
 - https://en.wikipedia.org/wiki/Instructions_per_second
 - https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
