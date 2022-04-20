@@ -14,9 +14,10 @@ Define RAMEND = 4095
 compile to .obj (binary) which (normally) is the same as .hex file
 
 
-### EPROM emulation
-- you can use EEPROM, fast to erase and reprogram
-- or use Bens EROM emulator https://github.com/SteveJustin1963/tec-EMU-BG 
+### EPROM emulator 
+- you can use an EEPROM, fast to erase and reprogram but you can use a EMU form Ben
+- https://github.com/SteveJustin1963/tec-EMU-BG 
+- a https://github.com/OliviliK/STM32F103/wiki/F103CB piggy backs onto the EMU
 - its default boots to tec-1 monitor or your uploaded your own code from pc then runs from 0000.
 - when you upload your code it executes it right away, a system reset goes back to the monitor.
 - The EMU board plugs into the ROM socket
@@ -31,7 +32,16 @@ compile to .obj (binary) which (normally) is the same as .hex file
 - run C:\mode to check for the com port number. 
 - or convert TTL to real RS-232 levels with a converter chip ie MAX232, u can install it to the tecAPUS pcb 
 - connect the TTL or rs232 lines of tx, rx, gnd lines to the tec-APUS and other end to usb or db9 or db25 pin port.
-- On the USB to TTL cable, the TTL end presents Red=+5V, Black=GND, White=RXD, Green=TXD, but RTS, CTS, DSR are not there on a cheap cables, from the chip inside the lines are not presented and are not needed for the PCB. Some current limit resistors are on the tx and rx lines for protection. You can do loopback test on the cable, so short out TX to RX (white green), typing anything.. It should echo back.
+- On the USB to TTL cable, the TTL end presents 
+```
+Red=+5V
+Black=GND
+White=RXD
+Green=TXD
+```
+- but RTS, CTS, DSR are not there on a cheap cables, from the chip inside the lines are not presented and are not needed for this project. 
+- Some current limit resistors are a good idea on tx and rx lines but not needed. 
+- do loopback test on the cable, short TX to RX (white-green), typing anything.. It should echo back at any baud speed.
 
 
 ### Terminal
@@ -40,10 +50,8 @@ Then run a terminal app to generate ascii text such as
 - https://www.chiark.greenend.org.uk/~sgtatham/putty/
 - tera term, best
 
-uses https://github.com/OliviliK/STM32F103/wiki/F103CB
 
-## 5 to 12v step up
-https://easyeda.com/Little_Arc/MT3608
+
 
 ## code
 Grant Searl solution. look at the loader in Searls msbasic rom. It sets up a sort of bios based on the 6850 serial io
