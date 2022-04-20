@@ -1,6 +1,9 @@
-# IDE
-### asm80.com  
-- to reduce code size use
+
+## ASM80 
+- http://asm80.com runs generic but is a customizable emulator for CPU + memory + serial terminal. see config file. 
+- https://manual.asm80.com/directives. 
+- default compiles to bin to 64K size. 
+- Reduce by using 
 ```
 .binfrom 0000h
 .binto 0130h
@@ -22,7 +25,9 @@ compile to .obj (binary) which (normally) is the same as .hex file
 - when you upload your code it executes it right away, a system reset goes back to the monitor.
 - The EMU board plugs into the ROM socket
 - code is uploaded via USB cable from your pc. when inserted it will activate PnP and auto install drivers for the EMU. 
-- there maybe extra steps to get it to work in win10, but win7 will work first go. USB connections and health are touchy, the micro usb connector is easy to break off, do not stress the joint.
+- there maybe extra steps to get it to work in win10, but win7 will work first go. 
+- USB connections and ports must be healthy
+- the micro usb connector on the EMU is VERY easy to break off, do not stress the joint.
 - open a DOS box (C:\cmd) then load your code with Bens .bat file run. The bat file calls a python script to load all the code. 
 
 ### Cable
@@ -50,44 +55,30 @@ Then run a terminal app to generate ascii text such as
 - https://www.chiark.greenend.org.uk/~sgtatham/putty/
 - tera term, best
 
+## code ideas
+- Grant Searl solution. look at the loader in Searls msbasic rom. It sets up a sort of bios based on the 6850 serial io
 
 
-
-## code
-Grant Searl solution. look at the loader in Searls msbasic rom. It sets up a sort of bios based on the 6850 serial io
-
-## ASM80 Emulators
-- Barebone emulator, or “generic emulator”, is a customizable emulator of CPU + memory + serial terminal. You can configure it by simple config file. 
-- compiles tp bin as 64K. reduce by using .binfrom and .binto directives. See https://manual.asm80.com/directives.
-```
-.binfrom addr
-.binto addr
-```
-
-## ordered a CM603 Gold / Ceramic Pravetz 
-ACIA Interface Adapter 1MHz IC MC6850P Motorola. Never Used “Pulls from Unused Military Equipment”. 
-US $8.79 / AU $12.36
-
-
-
+## alternative older parts
+- CM603 Gold / Ceramic Pravetz ACIA Interface Adapter 1MHz IC MC6850P Motorola. about $12
  
  
 
-### other io
-* https://github.com/SteveJustin1963/tec-IO
-* https://github.com/SteveJustin1963/tec-RELAY
-* https://github.com/SteveJustin1963/tec-DAT
-* https://github.com/SteveJustin1963/tec-EMU-BG
-* https://github.com/SteveJustin1963/tec-SERIAL-BG
-* https://github.com/SteveJustin1963/tec-SIO-BC
-* https://github.com/SteveJustin1963/tec-BIT-BANG and the CJ port mod
-* https://github.com/SteveJustin1963/tec-SERIAL-LOAD
-* serial in https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
-* https://www.facebook.com/groups/623556744820045/posts/1139514603224254/
+### other io ports for the tec-1
+- https://github.com/SteveJustin1963/tec-IO
+- https://github.com/SteveJustin1963/tec-RELAY
+- https://github.com/SteveJustin1963/tec-DAT
+- https://github.com/SteveJustin1963/tec-EMU-BG
+- https://github.com/SteveJustin1963/tec-SERIAL-BG
+- https://github.com/SteveJustin1963/tec-SIO-BC
+- https://github.com/SteveJustin1963/tec-BIT-BANG and the CJ port mod
+- https://github.com/SteveJustin1963/tec-SERIAL-LOAD
+- serial in https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
+- https://www.facebook.com/groups/623556744820045/posts/1139514603224254/
 
 
 
-## References
+### References
 - https://github.com/feilipu/yaz180
 - https://en.wikipedia.org/wiki/Instructions_per_second
 - https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
