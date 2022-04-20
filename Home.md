@@ -1,32 +1,31 @@
-## IDE
-### asm80.com
--reduce code size  
+# IDE
+### asm80.com  
+- to reduce code size use
 ```
 .binfrom 0000h
 .binto 0130h
 ```
+
 ### OshonSoft IDE
-- trim code length insert 
+- to trim code length insert this
 ```
 Define RAMEND = 4095
 ```
-compile to .obj (binary) which normaly is the same as .hex file
+compile to .obj (binary) which (normally) is the same as .hex file
 
 
 ### EPROM emulation
-- instead of burning a ROM, use Bens ROM emulator
-- https://github.com/SteveJustin1963/tec-EMU-BG 
-- its boots with tec-1 monitor code 
-- or your uploaded your own code, runs from 0000
-- when you upload it executes it right away, a system reset goes back to the monitor.
+- you can use EEPROM, fast to erase and reprogram
+- or use Bens EROM emulator https://github.com/SteveJustin1963/tec-EMU-BG 
+- its default boots to tec-1 monitor or your uploaded your own code from pc then runs from 0000.
+- when you upload your code it executes it right away, a system reset goes back to the monitor.
 - The EMU board plugs into the ROM socket
-- code is uploaded via USB cable from your pc.
-- When the USB cable end goes into the pc, it will activate PnP and windows shud auto install drivers for the EMU. 
-- there maybe extra steps to get it to work in win10, but win7 will work.
-- then load your code with Bens .bat file run in a DOS box, it calls a python script to load the code. run C:\cmd from dos.
+- code is uploaded via USB cable from your pc. when inserted it will activate PnP and auto install drivers for the EMU. 
+- there maybe extra steps to get it to work in win10, but win7 will work first go. USB connections and health are touchy, the micro usb connector is easy to break off, do not stress the joint.
+- open a DOS box (C:\cmd) then load your code with Bens .bat file run. The bat file calls a python script to load all the code. 
 
 ### Cable
-- unless you have a raw serial or com port, use a usb to serial-TTL cable
+- the tec-APUS uses TTL serial not RS-232, use a usb to serial-TTL cable
 - it has a TTL to USB bridging chip inside eg FT232R or PL2303TA and also emulates a virtual com port via a PnP driver load. 
 - When the USB end goes into pc's USB, it will activate PnP and windows will auto install drivers and creates a virtual com port 
 - run C:\mode to check for the com port number. 
