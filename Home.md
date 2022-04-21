@@ -1,3 +1,23 @@
+## Ver 7
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/x1.jpg)
+
+- https://easyeda.com/editor#id=8384393150b147a79c794b78886917d1|c5e3f76b1960488e92af095fc1e68dca
+- 2 errors on 6850 cct now corrected 
+- pcb files updated for fix
+
+- last batch of pcbs had this error; easy to fix
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/errata-1.png)
+
+## Ver 6
+## Ver 5
+## Ver 4
+## Ver 3
+## Ver 2
+## Ver 1
+
+
+
 
 ## ASM80 
 - http://asm80.com runs generic but is a customizable emulator for CPU + memory + serial terminal. see config file. 
