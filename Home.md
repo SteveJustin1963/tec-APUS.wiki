@@ -76,12 +76,29 @@ Design is work in progress, a better io decode cct is needed, see Craigs notes b
 
 
 ## Ver 6
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-6.png)
+
 ## Ver 5
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-5.png)
+
 ## Ver 4
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-4.png)
+
 ## Ver 3
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-3.png)
+
 ## Ver 2
+
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-2.png)
+
 ## Ver 1
 
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-1a.png)
+![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-1b.png)
 
 
 
