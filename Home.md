@@ -182,21 +182,22 @@ Then run a terminal app to generate ascii text such as
 
 
 
-## Ref
-- https://github.com/SteveJustin1963/tec-MINT
-- https://github.com/jhlagado/firth
-- https://github.com/yesco/ALForth
-- https://github.com/feilipu/yaz180
-- https://en.wikipedia.org/wiki/Instructions_per_second
-- https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
-- https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
+### Ref
+
 - http://www.andreadrian.de/oldcpu/Z80_number_cruncher.html
 - http://www.cpushack.com/2010/09/23/arithmetic-processors-then-and-now/
-- https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
+- https://archive.is/2015.07.14-173053/http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
+- https://en.wikipedia.org/wiki/Instructions_per_second
 - https://feilipu.me/2017/02/22/characterising-am9511a-1-apu/
-- https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
+- https://github.com/crsjones/Southern-Cross-Computer-z80/tree/main/ExpansionBoards/SC-APU
+- https://github.com/crsjones/Southern-Cross-Computer-z80/tree/main/ExpansionBoards/SC-Serial
+- https://github.com/feilipu/yaz180
+- https://github.com/jhlagado/firth
+- https://github.com/RC2014Z80/RC2014/tree/master/Hardware/APU%20RC2014
+- https://github.com/SteveJustin1963/tec-MINT
 - https://github.com/SteveJustin1963/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
-
-
-
-
+- https://github.com/yesco/ALForth
+- https://github.com/z88dk/z88dk/tree/master/libsrc/_DEVELOPMENT/target/yaz180/device/am9511a
+- https://retrocomputing.stackexchange.com/questions/6835/why-did-ti-8x-calculator-series-use-the-z80-processor
+- https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
+- https://www.tindie.com/products/semachthemonkey/rc2014-am9511a-apu-arithmetic-processor/
