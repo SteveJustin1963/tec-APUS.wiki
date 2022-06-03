@@ -105,9 +105,10 @@ Design is work in progress, a better io decode cct is needed, see Craigs notes b
 ![fin-1](https://user-images.githubusercontent.com/58069246/171794668-1f3b8012-5cc5-4149-8588-dcf845952250.png)
 
 ## Ver 0.8
-![120720a](https://user-images.githubusercontent.com/58069246/171794754-10b2162e-6230-460b-b6b1-ebd805c65a23.png)
 ![IMG_4233](https://user-images.githubusercontent.com/58069246/171794788-c822c967-27e1-41ca-8b49-57c909bb38bd.jpg)
 
+## Ver 0.7
+![120720a](https://user-images.githubusercontent.com/58069246/171794754-10b2162e-6230-460b-b6b1-ebd805c65a23.png)
 
 ## ASM80 
 - http://asm80.com runs generic but is a customizable emulator for CPU + memory + serial terminal. see config file. 
