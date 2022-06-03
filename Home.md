@@ -100,6 +100,13 @@ Design is work in progress, a better io decode cct is needed, see Craigs notes b
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-1a.png)
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/tec-APUS-1b.png)
 
+## Ver 0.9
+![fin-2](https://user-images.githubusercontent.com/58069246/171794676-d7530566-e6b8-4f0a-97ee-fc255f3c4004.png)
+![fin-1](https://user-images.githubusercontent.com/58069246/171794668-1f3b8012-5cc5-4149-8588-dcf845952250.png)
+
+## Ver 0.8
+![120720a](https://user-images.githubusercontent.com/58069246/171794754-10b2162e-6230-460b-b6b1-ebd805c65a23.png)
+![IMG_4233](https://user-images.githubusercontent.com/58069246/171794788-c822c967-27e1-41ca-8b49-57c909bb38bd.jpg)
 
 
 ## ASM80 
